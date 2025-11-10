@@ -23,6 +23,9 @@ public interface IAppDbContext
     DbSet<Internship> Internships { get; }
     DbSet<InternshipTechnology> internshipTechnologies { get; }
     DbSet<ApplicationStatus> applicationStatuses { get; }
+    DbSet<StudentInternship> studentInternships{ get; }
+    DbSet<FavoriteInternship> favoriteInternships{ get; }
+    DbSet<Review> reviews{ get; }
 
 
     Task<int> SaveChangesAsync(CancellationToken ct);

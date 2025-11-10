@@ -19,8 +19,11 @@ public partial class DatabaseContext : DbContext, IAppDbContext
     public DbSet<RefreshTokenEntity> RefreshTokens => Set<RefreshTokenEntity>();
     public DbSet<CompanyProfile> CompanyProfiles => Set<CompanyProfile>();
     public DbSet<Internship> Interships => Set<Internship>();
-    public DbSet<InternshipTechnology> internshipTechnologies => Set<InternshipTechnology>();
-    public DbSet<ApplicationStatus> applicationStatuses => Set<ApplicationStatus>();
+    public DbSet<InternshipTechnology> InternshipTechnologies => Set<InternshipTechnology>();
+    public DbSet<ApplicationStatus> ApplicationStatuses => Set<ApplicationStatus>();
+    public DbSet<StudentInternship> StudentInternships=> Set<StudentInternship>();
+    public DbSet<FavoriteInternship> FavoriteInternships=> Set<FavoriteInternship>();
+    public DbSet<Review> Reviews=> Set<Review>();
     
 
     
