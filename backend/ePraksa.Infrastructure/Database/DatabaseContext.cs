@@ -11,6 +11,7 @@ public partial class DatabaseContext : DbContext, IAppDbContext
     public DbSet<StudentProfile> StudentProfiles => Set<StudentProfile>();
     public DbSet<StudentEducation> StudentEducations => Set<StudentEducation>();
     public DbSet<StudentTechnology> StudentTechnologies => Set<StudentTechnology>();
+    public DbSet<Document> Documents => Set<Document>();
     public DbSet<Technology> Technologies => Set<Technology>();
 
     public DbSet<RefreshTokenEntity> RefreshTokens => Set<RefreshTokenEntity>();
