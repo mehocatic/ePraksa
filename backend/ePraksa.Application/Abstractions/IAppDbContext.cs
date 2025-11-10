@@ -1,3 +1,5 @@
+using ePraksa.Domain.Entities.Companies;
+using ePraksa.Domain.Entities.Internships;
 using ePraksa.Domain.Entities.Shared;
 using ePraksa.Domain.Entities.Students;
 
@@ -14,8 +16,13 @@ public interface IAppDbContext
     DbSet<StudentTechnology> StudentTechnologies { get; }
     DbSet<Document> Documents { get; }
 
+
     DbSet<StudentEducation> StudentEducations { get; }
     DbSet<Technology> Technologies { get; }
+    DbSet<CompanyProfile> companyProfiles{ get; }
+    DbSet<Internship> Internships { get; }
+    DbSet<InternshipTechnology> internshipTechnologies { get; }
+
 
     Task<int> SaveChangesAsync(CancellationToken ct);
 }

@@ -1,4 +1,6 @@
 using ePraksa.Application.Abstractions;
+using ePraksa.Domain.Entities.Companies;
+using ePraksa.Domain.Entities.Internships;
 using ePraksa.Domain.Entities.Shared;
 using ePraksa.Domain.Entities.Students;
 
@@ -15,6 +17,9 @@ public partial class DatabaseContext : DbContext, IAppDbContext
     public DbSet<Technology> Technologies => Set<Technology>();
 
     public DbSet<RefreshTokenEntity> RefreshTokens => Set<RefreshTokenEntity>();
+    public DbSet<CompanyProfile> CompanyProfiles => Set<CompanyProfile>();
+    public DbSet<Internship> Interships => Set<Internship>();
+    public DbSet<InternshipTechnology> internshipTechnologies => Set<InternshipTechnology>();
     
 
     
