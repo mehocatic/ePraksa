@@ -5,6 +5,7 @@ namespace ePraksa.Infrastructure.Database;
 public partial class DatabaseContext : DbContext, IAppDbContext
 {
     public DbSet<User> Users => Set<User>();
+    public DbSet<City> Cities => Set<City>();
 
     public DbSet<RefreshTokenEntity> RefreshTokens => Set<RefreshTokenEntity>();
 
