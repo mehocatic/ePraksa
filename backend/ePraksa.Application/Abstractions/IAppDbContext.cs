@@ -1,12 +1,18 @@
+using ePraksa.Domain.Entities.Shared;
+using ePraksa.Domain.Entities.Students;
+
 namespace ePraksa.Application.Abstractions;
 
 // Application layer
 public interface IAppDbContext
 {
-    DbSet<ProductEntity> Products { get; }
-    DbSet<ProductCategoryEntity> ProductCategories { get; }
-    DbSet<ePraksaUserEntity> Users { get; }
+    
     DbSet<RefreshTokenEntity> RefreshTokens { get; }
+    DbSet<User> Users { get; }
+    DbSet<City> Cities { get; }
+    DbSet<StudentProfile> StudentProfiles { get; }
+    DbSet<StudentEducation> StudentEducations { get; }
+    DbSet<Technology> Technologies { get; }
 
     Task<int> SaveChangesAsync(CancellationToken ct);
 }

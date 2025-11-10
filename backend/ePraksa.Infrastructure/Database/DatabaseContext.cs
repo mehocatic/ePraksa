@@ -1,12 +1,17 @@
 using ePraksa.Application.Abstractions;
+using ePraksa.Domain.Entities.Shared;
+using ePraksa.Domain.Entities.Students;
 
 namespace ePraksa.Infrastructure.Database;
 
 public partial class DatabaseContext : DbContext, IAppDbContext
 {
-    public DbSet<ProductCategoryEntity> ProductCategories => Set<ProductCategoryEntity>();
-    public DbSet<ProductEntity> Products => Set<ProductEntity>();
-    public DbSet<ePraksaUserEntity> Users => Set<ePraksaUserEntity>();
+    public DbSet<User> Users => Set<User>();
+    public DbSet<City> Cities => Set<City>();
+    public DbSet<StudentProfile> StudentProfiles => Set<StudentProfile>();
+    public DbSet<StudentEducation> StudentEducations => Set<StudentEducation>();
+    public DbSet<Technology> Technologies => Set<Technology>();
+
     public DbSet<RefreshTokenEntity> RefreshTokens => Set<RefreshTokenEntity>();
 
     private readonly TimeProvider _clock;

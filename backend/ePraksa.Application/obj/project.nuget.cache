@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Uv2bm2TqlLI=",
+  "dgSpecHash": "ixYHDFing34=",
   "success": true,
-  "projectFilePath": "C:\\Users\\meho\\Downloads\\ePraksa_TEMPLATE-main (1)\\ePraksa_TEMPLATE-main\\ePraksa.Backend\\ePraksa.Application\\ePraksa.Application.csproj",
+  "projectFilePath": "C:\\Users\\meho\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\meho\\.nuget\\packages\\fluentvalidation\\12.0.0\\fluentvalidation.12.0.0.nupkg.sha512",
     "C:\\Users\\meho\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.0.0\\fluentvalidation.dependencyinjectionextensions.12.0.0.nupkg.sha512",

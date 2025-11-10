@@ -5457,11 +5457,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\meho\\Downloads\\ePraksa_TEMPLATE-main (1)\\ePraksa_TEMPLATE-main\\ePraksa.Backend\\ePraksa.API\\ePraksa.API.csproj",
+      "projectUniqueName": "C:\\Users\\meho\\ePraksa\\backend\\ePraksa.API\\ePraksa.API.csproj",
       "projectName": "ePraksa.API",
-      "projectPath": "C:\\Users\\meho\\Downloads\\ePraksa_TEMPLATE-main (1)\\ePraksa_TEMPLATE-main\\ePraksa.Backend\\ePraksa.API\\ePraksa.API.csproj",
+      "projectPath": "C:\\Users\\meho\\ePraksa\\backend\\ePraksa.API\\ePraksa.API.csproj",
       "packagesPath": "C:\\Users\\meho\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\meho\\Downloads\\ePraksa_TEMPLATE-main (1)\\ePraksa_TEMPLATE-main\\ePraksa.Backend\\ePraksa.API\\obj\\",
+      "outputPath": "C:\\Users\\meho\\ePraksa\\backend\\ePraksa.API\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -5482,14 +5482,14 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\meho\\Downloads\\ePraksa_TEMPLATE-main (1)\\ePraksa_TEMPLATE-main\\ePraksa.Backend\\ePraksa.Application\\ePraksa.Application.csproj": {
-              "projectPath": "C:\\Users\\meho\\Downloads\\ePraksa_TEMPLATE-main (1)\\ePraksa_TEMPLATE-main\\ePraksa.Backend\\ePraksa.Application\\ePraksa.Application.csproj"
+            "C:\\Users\\meho\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj": {
+              "projectPath": "C:\\Users\\meho\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj"
             },
-            "C:\\Users\\meho\\Downloads\\ePraksa_TEMPLATE-main (1)\\ePraksa_TEMPLATE-main\\ePraksa.Backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\meho\\Downloads\\ePraksa_TEMPLATE-main (1)\\ePraksa_TEMPLATE-main\\ePraksa.Backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj"
+            "C:\\Users\\meho\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\meho\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj"
             },
-            "C:\\Users\\meho\\Downloads\\ePraksa_TEMPLATE-main (1)\\ePraksa_TEMPLATE-main\\ePraksa.Backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
-              "projectPath": "C:\\Users\\meho\\Downloads\\ePraksa_TEMPLATE-main (1)\\ePraksa_TEMPLATE-main\\ePraksa.Backend\\ePraksa.Shared\\ePraksa.Shared.csproj"
+            "C:\\Users\\meho\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
+              "projectPath": "C:\\Users\\meho\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj"
             }
           }
         }
