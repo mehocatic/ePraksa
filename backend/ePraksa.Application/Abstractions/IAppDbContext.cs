@@ -1,3 +1,4 @@
+using ePraksa.Domain.Entities.Companies;
 using ePraksa.Domain.Entities.Shared;
 using ePraksa.Domain.Entities.Students;
 
@@ -12,6 +13,7 @@ public interface IAppDbContext
     DbSet<City> Cities { get; }
     DbSet<StudentProfile> StudentProfiles { get; }
     DbSet<StudentTechnology> StudentTechnologies { get; }
+    DbSet<CompanyProfile> companyProfiles{ get; }
     DbSet<Document> Documents { get; }
 
     DbSet<StudentEducation> StudentEducations { get; }
