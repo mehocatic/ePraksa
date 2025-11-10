@@ -1,3 +1,4 @@
+using ePraksa.Domain.Entities.Communication;
 using ePraksa.Domain.Entities.Companies;
 using ePraksa.Domain.Entities.Internships;
 using ePraksa.Domain.Entities.Shared;
@@ -26,6 +27,8 @@ public interface IAppDbContext
     DbSet<StudentInternship> studentInternships{ get; }
     DbSet<FavoriteInternship> favoriteInternships{ get; }
     DbSet<Review> reviews{ get; }
+    DbSet<ChatMessage> chatMessages{ get; }
+    DbSet<Notification> notifications{ get; }
 
 
     Task<int> SaveChangesAsync(CancellationToken ct);
