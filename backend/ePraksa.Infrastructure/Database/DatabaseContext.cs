@@ -20,6 +20,7 @@ public partial class DatabaseContext : DbContext, IAppDbContext
     public DbSet<CompanyProfile> CompanyProfiles => Set<CompanyProfile>();
     public DbSet<Internship> Interships => Set<Internship>();
     public DbSet<InternshipTechnology> internshipTechnologies => Set<InternshipTechnology>();
+    public DbSet<ApplicationStatus> applicationStatuses => Set<ApplicationStatus>();
     
 
     
