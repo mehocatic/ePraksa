@@ -11,6 +11,7 @@ public interface IAppDbContext
     DbSet<User> Users { get; }
     DbSet<City> Cities { get; }
     DbSet<StudentProfile> StudentProfiles { get; }
+    DbSet<StudentEducation> StudentEducations { get; }
 
     Task<int> SaveChangesAsync(CancellationToken ct);
 }

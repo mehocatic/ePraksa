@@ -9,6 +9,7 @@ public partial class DatabaseContext : DbContext, IAppDbContext
     public DbSet<User> Users => Set<User>();
     public DbSet<City> Cities => Set<City>();
     public DbSet<StudentProfile> StudentProfiles => Set<StudentProfile>();
+    public DbSet<StudentEducation> StudentEducations => Set<StudentEducation>();
 
     public DbSet<RefreshTokenEntity> RefreshTokens => Set<RefreshTokenEntity>();
 
