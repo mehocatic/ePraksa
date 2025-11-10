@@ -12,6 +12,8 @@ public interface IAppDbContext
     DbSet<City> Cities { get; }
     DbSet<StudentProfile> StudentProfiles { get; }
     DbSet<StudentTechnology> StudentTechnologies { get; }
+    DbSet<Document> Documents { get; }
+
     DbSet<StudentEducation> StudentEducations { get; }
     DbSet<Technology> Technologies { get; }
 
