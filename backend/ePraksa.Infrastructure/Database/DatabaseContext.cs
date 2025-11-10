@@ -1,4 +1,5 @@
 using ePraksa.Application.Abstractions;
+using ePraksa.Domain.Entities.Communication;
 using ePraksa.Domain.Entities.Companies;
 using ePraksa.Domain.Entities.Internships;
 using ePraksa.Domain.Entities.Shared;
@@ -24,6 +25,8 @@ public partial class DatabaseContext : DbContext, IAppDbContext
     public DbSet<StudentInternship> StudentInternships=> Set<StudentInternship>();
     public DbSet<FavoriteInternship> FavoriteInternships=> Set<FavoriteInternship>();
     public DbSet<Review> Reviews=> Set<Review>();
+    public DbSet<ChatMessage> ChatMessages=> Set<ChatMessage>();
+    public DbSet<Notification> Notifications=> Set<Notification>();
     
 
     

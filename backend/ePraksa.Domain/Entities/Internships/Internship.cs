@@ -22,7 +22,7 @@ namespace ePraksa.Domain.Entities.Internships
         public bool IsActive { get; set; }
 
         public ICollection<InternshipTechnology> Technologies { get; set; } = new List<InternshipTechnology>();
-        //public ICollection<StudentInternship> Applications { get; set; } = new List<StudentInternship>();
-        //public ICollection<FavoriteInternship> Favorites { get; set; } = new List<FavoriteInternship>();
+        public ICollection<StudentInternship> Applications { get; set; } = new List<StudentInternship>();
+        public ICollection<FavoriteInternship> Favorites { get; set; } = new List<FavoriteInternship>();
     }
 }
