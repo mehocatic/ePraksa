@@ -11,6 +11,10 @@
       "RelativeMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|solutionrelative:epraksa.infrastructure\\database\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|c:\\users\\aisa redzic\\desktop\\epraksa\\backend\\epraksa.domain\\entities\\interships\\companyprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|solutionrelative:epraksa.domain\\entities\\interships\\companyprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|c:\\users\\aisa redzic\\desktop\\epraksa\\backend\\epraksa.domain\\entities\\shared\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|solutionrelative:epraksa.domain\\entities\\shared\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -26,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -35,6 +39,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "CompanyProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Interships\\CompanyProfile.cs",
+              "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Interships\\CompanyProfile.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Interships\\CompanyProfile.cs",
+              "RelativeToolTip": "ePraksa.Domain\\Entities\\Interships\\CompanyProfile.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:14:00.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Document.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Shared\\Document.cs",
               "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Shared\\Document.cs",
@@ -42,8 +59,7 @@
               "RelativeToolTip": "ePraksa.Domain\\Entities\\Shared\\Document.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-10T18:59:11.445Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-10T18:59:11.445Z"
             },
             {
               "$type": "Document",
@@ -53,7 +69,7 @@
               "RelativeDocumentMoniker": "ePraksa.Application\\Abstractions\\IAppDbContext.cs",
               "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\ePraksa\\backend\\ePraksa.Application\\Abstractions\\IAppDbContext.cs",
               "RelativeToolTip": "ePraksa.Application\\Abstractions\\IAppDbContext.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwA8AAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-10T18:50:00.729Z",
               "EditorCaption": ""
@@ -66,14 +82,14 @@
               "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Database\\DatabaseContext.cs",
               "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\ePraksa\\backend\\ePraksa.Infrastructure\\Database\\DatabaseContext.cs",
               "RelativeToolTip": "ePraksa.Infrastructure\\Database\\DatabaseContext.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAqwA0AAAA0AAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwA0AAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-10T18:47:40.002Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "StudentTechnology.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Students\\StudentTechnology.cs",
               "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Students\\StudentTechnology.cs",
