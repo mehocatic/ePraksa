@@ -1,0 +1,6 @@
+C:\Users\meho\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.csproj.AssemblyReference.cache
+C:\Users\meho\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\meho\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.AssemblyInfoInputs.cache
+C:\Users\meho\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.AssemblyInfo.cs
+C:\Users\meho\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.csproj.CoreCompileInputs.cache
+C:\Users\meho\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.sourcelink.json
