@@ -1,4 +1,5 @@
-﻿using ePraksa.Domain.Entities.Students;
+﻿using ePraksa.Domain.Common;
+using ePraksa.Domain.Entities.Students;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace ePraksa.Domain.Entities.Internships
 {
-    public class FavoriteInternship
+    public class FavoriteInternship : BaseEntity
     {
         public int ProfileId { get; set; }
         public StudentProfile Profile { get; set; }

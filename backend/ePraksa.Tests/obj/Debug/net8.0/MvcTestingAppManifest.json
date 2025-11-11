@@ -1,7 +1,7 @@
 {
-  "ePraksa.API": "C:\\Users\\Aisa Redzic\\Desktop\\novi\\ePraksa\\backend\\ePraksa.API",
-  "ePraksa.Application": "C:\\Users\\Aisa Redzic\\Desktop\\novi\\ePraksa\\backend\\ePraksa.Application",
-  "ePraksa.Domain": "C:\\Users\\Aisa Redzic\\Desktop\\novi\\ePraksa\\backend\\ePraksa.Domain",
-  "ePraksa.Infrastructure": "C:\\Users\\Aisa Redzic\\Desktop\\novi\\ePraksa\\backend\\ePraksa.Infrastructure",
-  "ePraksa.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\Aisa Redzic\\Desktop\\novi\\ePraksa\\backend\\ePraksa.Shared"
+  "ePraksa.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.API",
+  "ePraksa.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Application",
+  "ePraksa.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Domain",
+  "ePraksa.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Infrastructure",
+  "ePraksa.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Shared"
 }

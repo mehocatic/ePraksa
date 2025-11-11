@@ -12,33 +12,33 @@ public static class DynamicDataSeeder
         // Osiguraj da baza postoji (bez migracija)
         await context.Database.EnsureCreatedAsync();
 
-        await SeedProductCategoriesAsync(context);
+       // await SeedProductCategoriesAsync(context);
         await SeedUsersAsync(context);
     }
 
-    private static async Task SeedProductCategoriesAsync(DatabaseContext context)
-    {
-        if (!await context.ProductCategories.AnyAsync())
-        {
-            context.ProductCategories.AddRange(
-                new ProductCategoryEntity
-                {
-                    Name = "Raèunari (demo)",
-                    IsEnabled = true,
-                    CreatedAtUtc = DateTime.UtcNow
-                },
-                new ProductCategoryEntity
-                {
-                    Name = "Mobilni ureðaji (demo)",
-                    IsEnabled = true,
-                    CreatedAtUtc = DateTime.UtcNow
-                }
-            );
+    //private static async Task SeedProductCategoriesAsync(DatabaseContext context)
+    //{
+    //    if (!await context.ProductCategories.AnyAsync())
+    //    {
+    //        context.ProductCategories.AddRange(
+    //            new ProductCategoryEntity
+    //            {
+    //                Name = "Raèunari (demo)",
+    //                IsEnabled = true,
+    //                CreatedAtUtc = DateTime.UtcNow
+    //            },
+    //            new ProductCategoryEntity
+    //            {
+    //                Name = "Mobilni ureðaji (demo)",
+    //                IsEnabled = true,
+    //                CreatedAtUtc = DateTime.UtcNow
+    //            }
+    //        );
 
-            await context.SaveChangesAsync();
-            Console.WriteLine("? Dynamic seed: product categories added.");
-        }
-    }
+    //        await context.SaveChangesAsync();
+    //        Console.WriteLine("? Dynamic seed: product categories added.");
+    //    }
+    //}
 
     /// <summary>
     /// Kreira demo korisnike ako ih još nema u bazi.
@@ -48,36 +48,36 @@ public static class DynamicDataSeeder
         if (await context.Users.AnyAsync())
             return;
 
-        var hasher = new PasswordHasher<ePraksaUserEntity>();
+        var hasher = new PasswordHasher<User>();
 
-        var admin = new ePraksaUserEntity
+        var admin = new User
         {
             Email = "admin@epraksa.local",
             PasswordHash = hasher.HashPassword(null!, "Admin123!"),
-            IsAdmin = true,
+            //IsAdmin = true,
             IsEnabled = true,
         };
 
-        var user = new ePraksaUserEntity
+        var user = new User
         {
             Email = "manager@epraksa.local",
             PasswordHash = hasher.HashPassword(null!, "User123!"),
-            IsManager = true,
+          //  IsManager = true,
             IsEnabled = true,
         };
 
-        var dummyForSwagger = new ePraksaUserEntity
+        var dummyForSwagger = new User
         {
             Email = "string",
             PasswordHash = hasher.HashPassword(null!, "string"),
-            IsEmployee = true,
+            //IsEmployee = true,
             IsEnabled = true,
         };
-        var dummyForTests = new ePraksaUserEntity
+        var dummyForTests = new User
         {
             Email = "test",
             PasswordHash = hasher.HashPassword(null!, "test123"),
-            IsEmployee = true,
+           // IsEmployee = true,
             IsEnabled = true,
         };
         context.Users.AddRange(admin, user, dummyForSwagger, dummyForTests);

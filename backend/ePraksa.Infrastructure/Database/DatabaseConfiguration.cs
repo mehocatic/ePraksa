@@ -1,4 +1,6 @@
-using ePraksa.Domain.Common;
+﻿using ePraksa.Domain.Common;
+using ePraksa.Domain.Entities.Internships;
+using ePraksa.Domain.Entities.Students;
 using ePraksa.Infrastructure.Database.Seeders;
 using System.Linq.Expressions;
 using System.Runtime.Intrinsics.X86;
@@ -45,8 +47,12 @@ public partial class DatabaseContext
     {
         base.OnModelCreating(modelBuilder);
 
-        //bugfix 27.10.2025.nakon nastave - u�itaj sve konfiguracije iz Infrastructure.Database.Configurations
+        //bugfix 27.10.2025.nakon nastave - uèitaj sve konfiguracije iz Infrastructure.Database.Configurations
         modelBuilder.ApplyConfigurationsFromAssembly(typeof(DatabaseContext).Assembly);
+        modelBuilder.Entity<FavoriteInternship>()
+      .HasKey(f => new { f.Id, f.InternshipId }); // ✅ 
+        modelBuilder.Entity<StudentTechnology>()
+        .HasKey(st => new { st.Id, st.TechnologyId }); 
 
         ApplyGlobalFielters(modelBuilder);
 

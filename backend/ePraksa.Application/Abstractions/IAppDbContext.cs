@@ -20,15 +20,15 @@ public interface IAppDbContext
 
     DbSet<StudentEducation> StudentEducations { get; }
     DbSet<Technology> Technologies { get; }
-    DbSet<CompanyProfile> companyProfiles{ get; }
+    DbSet<CompanyProfile> CompanyProfiles{ get; }
     DbSet<Internship> Internships { get; }
-    DbSet<InternshipTechnology> internshipTechnologies { get; }
-    DbSet<ApplicationStatus> applicationStatuses { get; }
-    DbSet<StudentInternship> studentInternships{ get; }
-    DbSet<FavoriteInternship> favoriteInternships{ get; }
-    DbSet<Review> reviews{ get; }
-    DbSet<ChatMessage> chatMessages{ get; }
-    DbSet<Notification> notifications{ get; }
+    DbSet<InternshipTechnology> InternshipTechnologies { get; }
+    DbSet<ApplicationStatus> ApplicationStatuses { get; }
+    DbSet<StudentInternship> StudentInternships{ get; }
+    DbSet<FavoriteInternship> FavoriteInternships{ get; }
+    DbSet<Review> Reviews{ get; }
+    DbSet<ChatMessage> ChatMessages{ get; }
+    DbSet<Notification> Notifications{ get; }
 
 
     Task<int> SaveChangesAsync(CancellationToken ct);

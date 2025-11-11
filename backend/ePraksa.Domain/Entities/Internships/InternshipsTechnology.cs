@@ -1,4 +1,5 @@
-﻿using ePraksa.Domain.Entities.Shared;
+﻿using ePraksa.Domain.Common;
+using ePraksa.Domain.Entities.Shared;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace ePraksa.Domain.Entities.Internships
 {
-    public class InternshipTechnology
+    public class InternshipTechnology : BaseEntity
     {
         public int InternshipId { get; set; }
         public Internship Internship { get; set; }
