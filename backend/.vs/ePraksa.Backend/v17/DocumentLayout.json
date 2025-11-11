@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\noviji\\epraksa\\backend\\epraksa.application\\abstractions\\iappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\abstractions\\iappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|c:\\users\\aisa redzic\\desktop\\noviji\\epraksa\\backend\\epraksa.domain\\entities\\communication\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|solutionrelative:epraksa.domain\\entities\\communication\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -91,10 +95,6 @@
       "RelativeMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|solutionrelative:epraksa.infrastructure\\database\\seeders\\dynamicdataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\noviji\\epraksa\\backend\\epraksa.application\\abstractions\\iappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\abstractions\\iappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\noviji\\epraksa\\backend\\epraksa.application\\modules\\auth\\commands\\login\\logincommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\auth\\commands\\login\\logincommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -106,7 +106,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -114,7 +114,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "ChatMessage.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Communication\\ChatMessage.cs",
               "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Communication\\ChatMessage.cs",
@@ -127,19 +127,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "20251111151722_initial.cs",
-              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Infrastructure\\Migrations\\20251111151722_initial.cs",
-              "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Migrations\\20251111151722_initial.cs",
-              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Infrastructure\\Migrations\\20251111151722_initial.cs",
-              "RelativeToolTip": "ePraksa.Infrastructure\\Migrations\\20251111151722_initial.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-11T15:17:23.554Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Identity\\User.cs",
               "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Identity\\User.cs",
@@ -151,7 +139,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.API\\appsettings.json",
               "RelativeDocumentMoniker": "ePraksa.API\\appsettings.json",
@@ -163,7 +151,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "StudentInternship.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Internships\\StudentInternship.cs",
               "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Internships\\StudentInternship.cs",
@@ -175,7 +163,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "Review.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Internships\\Review.cs",
               "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Internships\\Review.cs",
@@ -187,7 +175,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "UserEntityConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Infrastructure\\Database\\Configurations\\Identity\\UserEntityConfiguration.cs",
               "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Database\\Configurations\\Identity\\UserEntityConfiguration.cs",
@@ -199,7 +187,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
+              "Title": "IAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Application\\Abstractions\\IAppDbContext.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Abstractions\\IAppDbContext.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Application\\Abstractions\\IAppDbContext.cs",
+              "RelativeToolTip": "ePraksa.Application\\Abstractions\\IAppDbContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwA8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T14:44:57.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251111151722_initial.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Infrastructure\\Migrations\\20251111151722_initial.cs",
+              "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Migrations\\20251111151722_initial.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Infrastructure\\Migrations\\20251111151722_initial.cs",
+              "RelativeToolTip": "ePraksa.Infrastructure\\Migrations\\20251111151722_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:17:23.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "DatabaseConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Infrastructure\\Database\\DatabaseConfiguration.cs",
               "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Database\\DatabaseConfiguration.cs",
@@ -211,7 +224,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "StudentTechnology.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Students\\StudentTechnology.cs",
               "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Students\\StudentTechnology.cs",
@@ -223,7 +236,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "InternshipsTechnology.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Internships\\InternshipsTechnology.cs",
               "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Internships\\InternshipsTechnology.cs",
@@ -235,7 +248,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "CompanyProfile.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Internships\\CompanyProfile.cs",
               "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Internships\\CompanyProfile.cs",
@@ -247,7 +260,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "ApplicationStatus.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Internships\\ApplicationStatus.cs",
               "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Internships\\ApplicationStatus.cs",
@@ -259,7 +272,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "DatabaseContext.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Infrastructure\\Database\\DatabaseContext.cs",
               "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Database\\DatabaseContext.cs",
@@ -271,7 +284,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "FavoriteInternship.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Internships\\FavoriteInternship.cs",
               "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Internships\\FavoriteInternship.cs",
@@ -283,7 +296,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "LogoutCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Application\\Modules\\Auth\\Commands\\Logout\\LogoutCommandHandler.cs",
               "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Auth\\Commands\\Logout\\LogoutCommandHandler.cs",
@@ -295,7 +308,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "DependencyInjection.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Infrastructure\\DependencyInjection.cs",
               "RelativeDocumentMoniker": "ePraksa.Infrastructure\\DependencyInjection.cs",
@@ -307,7 +320,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "DynamicDataSeeder.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Infrastructure\\Database\\Seeders\\DynamicDataSeeder.cs",
               "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Database\\Seeders\\DynamicDataSeeder.cs",
@@ -319,7 +332,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "GlobalUsings.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Infrastructure\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "ePraksa.Infrastructure\\GlobalUsings.cs",
@@ -331,7 +344,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "JwtTokenService.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Infrastructure\\Common\\JwtTokenService.cs",
               "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Common\\JwtTokenService.cs",
@@ -343,7 +356,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "IJwtTokenService.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Application\\Abstractions\\IJwtTokenService.cs",
               "RelativeDocumentMoniker": "ePraksa.Application\\Abstractions\\IJwtTokenService.cs",
@@ -355,7 +368,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "LogoutCommand.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Application\\Modules\\Auth\\Commands\\Logout\\LogoutCommand.cs",
               "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Auth\\Commands\\Logout\\LogoutCommand.cs",
@@ -367,7 +380,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "LogoutCommandValidator.cs",
               "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Application\\Modules\\Auth\\Commands\\Logout\\LogoutCommandValidator.cs",
               "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Auth\\Commands\\Logout\\LogoutCommandValidator.cs",
@@ -388,18 +401,6 @@
               "ViewState": "AgIAAAkAAAAAAAAAAAArwBYAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-11T14:46:35.678Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "IAppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Application\\Abstractions\\IAppDbContext.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Abstractions\\IAppDbContext.cs",
-              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\noviji\\ePraksa\\backend\\ePraksa.Application\\Abstractions\\IAppDbContext.cs",
-              "RelativeToolTip": "ePraksa.Application\\Abstractions\\IAppDbContext.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-11T14:44:57.936Z"
             }
           ]
         }
