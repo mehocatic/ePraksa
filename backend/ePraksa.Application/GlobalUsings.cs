@@ -5,7 +5,7 @@
 global using MediatR;
 global using FluentValidation;
 global using ePraksa.Application.Abstractions;
-global using ePraksa.Domain.Entities.Catalog;
+//global using ePraksa.Domain.Entities.Catalog;
 global using ePraksa.Application.Common;
 global using Microsoft.EntityFrameworkCore;
 global using System.Text.Json.Serialization;

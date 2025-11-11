@@ -4,3 +4,9 @@ C:\Users\meho\ePraksa\backend\ePraksa.Infrastructure\obj\Debug\net8.0\ePraksa.In
 C:\Users\meho\ePraksa\backend\ePraksa.Infrastructure\obj\Debug\net8.0\ePraksa.Infrastructure.AssemblyInfo.cs
 C:\Users\meho\ePraksa\backend\ePraksa.Infrastructure\obj\Debug\net8.0\ePraksa.Infrastructure.csproj.CoreCompileInputs.cache
 C:\Users\meho\ePraksa\backend\ePraksa.Infrastructure\obj\Debug\net8.0\ePraksa.Infrastructure.sourcelink.json
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Infrastructure\obj\Debug\net8.0\ePraksa.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Infrastructure\obj\Debug\net8.0\ePraksa.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Infrastructure\obj\Debug\net8.0\ePraksa.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Infrastructure\obj\Debug\net8.0\ePraksa.Infrastructure.AssemblyInfo.cs
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Infrastructure\obj\Debug\net8.0\ePraksa.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Infrastructure\obj\Debug\net8.0\ePraksa.Infrastructure.sourcelink.json

@@ -3,7 +3,7 @@ using ePraksa.Application.Modules.Auth.Commands.Login;
 public sealed class LoginCommandHandler(
     IAppDbContext ctx,
     IJwtTokenService jwt,
-    IPasswordHasher<ePraksaUserEntity> hasher)
+    IPasswordHasher<User> hasher)
     : IRequestHandler<LoginCommand, LoginCommandDto>
 {
     public async Task<LoginCommandDto> Handle(LoginCommand request, CancellationToken ct)

@@ -6,3 +6,11 @@ C:\Users\meho\ePraksa\backend\ePraksa.Tests\obj\Debug\net8.0\ePraksa.Tests.Assem
 C:\Users\meho\ePraksa\backend\ePraksa.Tests\obj\Debug\net8.0\ePraksa.Tests.AssemblyInfo.cs
 C:\Users\meho\ePraksa\backend\ePraksa.Tests\obj\Debug\net8.0\ePraksa.Tests.csproj.CoreCompileInputs.cache
 C:\Users\meho\ePraksa\backend\ePraksa.Tests\obj\Debug\net8.0\ePraksa.Tests.sourcelink.json
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Tests\bin\Debug\net8.0\CoverletSourceRootsMapping_ePraksa.Tests
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Tests\obj\Debug\net8.0\ePraksa.Tests.csproj.AssemblyReference.cache
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Tests\obj\Debug\net8.0\MvcTestingAppManifest.json
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Tests\obj\Debug\net8.0\ePraksa.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Tests\obj\Debug\net8.0\ePraksa.Tests.AssemblyInfoInputs.cache
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Tests\obj\Debug\net8.0\ePraksa.Tests.AssemblyInfo.cs
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Tests\obj\Debug\net8.0\ePraksa.Tests.csproj.CoreCompileInputs.cache
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Tests\obj\Debug\net8.0\ePraksa.Tests.sourcelink.json

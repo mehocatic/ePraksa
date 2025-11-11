@@ -11,3 +11,16 @@ C:\Users\meho\ePraksa\backend\ePraksa.Shared\obj\Debug\net8.0\ePraksa.Shared.dll
 C:\Users\meho\ePraksa\backend\ePraksa.Shared\obj\Debug\net8.0\refint\ePraksa.Shared.dll
 C:\Users\meho\ePraksa\backend\ePraksa.Shared\obj\Debug\net8.0\ePraksa.Shared.pdb
 C:\Users\meho\ePraksa\backend\ePraksa.Shared\obj\Debug\net8.0\ref\ePraksa.Shared.dll
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Shared\bin\Debug\net8.0\ePraksa.Shared.deps.json
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Shared\bin\Debug\net8.0\ePraksa.Shared.dll
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Shared\bin\Debug\net8.0\ePraksa.Shared.pdb
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Shared\obj\Debug\net8.0\ePraksa.Shared.csproj.AssemblyReference.cache
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Shared\obj\Debug\net8.0\ePraksa.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Shared\obj\Debug\net8.0\ePraksa.Shared.AssemblyInfoInputs.cache
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Shared\obj\Debug\net8.0\ePraksa.Shared.AssemblyInfo.cs
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Shared\obj\Debug\net8.0\ePraksa.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Shared\obj\Debug\net8.0\ePraksa.Shared.sourcelink.json
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Shared\obj\Debug\net8.0\ePraksa.Shared.dll
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Shared\obj\Debug\net8.0\refint\ePraksa.Shared.dll
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Shared\obj\Debug\net8.0\ePraksa.Shared.pdb
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.Shared\obj\Debug\net8.0\ref\ePraksa.Shared.dll

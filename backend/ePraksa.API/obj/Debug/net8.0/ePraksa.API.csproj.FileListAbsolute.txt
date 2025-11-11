@@ -6,3 +6,11 @@ C:\Users\meho\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.AssemblyI
 C:\Users\meho\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.csproj.CoreCompileInputs.cache
 C:\Users\meho\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\meho\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.sourcelink.json
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.csproj.AssemblyReference.cache
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.AssemblyInfoInputs.cache
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.AssemblyInfo.cs
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.csproj.CoreCompileInputs.cache
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Aisa Redzic\Desktop\novi\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.sourcelink.json
