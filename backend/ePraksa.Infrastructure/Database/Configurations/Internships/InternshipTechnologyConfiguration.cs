@@ -1,5 +1,4 @@
-﻿// Internships/InternshipTechnologyConfiguration.cs
-using ePraksa.Domain.Entities.Internships;
+﻿using ePraksa.Domain.Entities.Internships;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
@@ -10,17 +9,21 @@ public class InternshipTechnologyConfiguration : IEntityTypeConfiguration<Intern
     public void Configure(EntityTypeBuilder<InternshipTechnology> b)
     {
         b.ToTable("internship_technology");
-        b.HasKey(x => new { x.InternshipId, x.TechnologyId });
+        b.HasKey(x => x.Id);
 
-        b.Property(x => x.InternshipId).HasColumnName("internship_id");
-        b.Property(x => x.TechnologyId).HasColumnName("technology_id");
+        b.Property(x => x.InternshipId).HasColumnName("internship_id").IsRequired();
+        b.Property(x => x.TechnologyId).HasColumnName("technology_id").IsRequired();
 
-        b.HasOne(x => x.Internship).WithMany()
+        b.HasOne(x => x.Internship)
+            .WithMany(i => i.InternshipTechnologies)
             .HasForeignKey(x => x.InternshipId)
             .OnDelete(DeleteBehavior.NoAction);
 
-        b.HasOne(x => x.Technology).WithMany()
+        b.HasOne(x => x.Technology)
+            .WithMany(t => t.InternshipTechnologies) 
             .HasForeignKey(x => x.TechnologyId)
             .OnDelete(DeleteBehavior.NoAction);
+
+        b.HasIndex(x => new { x.InternshipId, x.TechnologyId }).IsUnique();
     }
 }

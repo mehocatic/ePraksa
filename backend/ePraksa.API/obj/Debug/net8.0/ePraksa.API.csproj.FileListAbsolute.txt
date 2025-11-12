@@ -955,10 +955,10 @@ C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\staticw
 C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa..EADE3D3A.Up2Date
 C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.dll
 C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\refint\ePraksa.API.dll
 C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.pdb
 C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.genruntimeconfig.cache
 C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ref\ePraksa.API.dll
-C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

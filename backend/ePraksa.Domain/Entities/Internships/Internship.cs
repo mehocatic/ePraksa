@@ -21,8 +21,8 @@ namespace ePraksa.Domain.Entities.Internships
         public DateTime? DateEnd { get; set; }
         public bool IsActive { get; set; }
 
-        public ICollection<InternshipTechnology> Technologies { get; set; } = new List<InternshipTechnology>();
-        public ICollection<StudentInternship> Applications { get; set; } = new List<StudentInternship>();
-        public ICollection<FavoriteInternship> Favorites { get; set; } = new List<FavoriteInternship>();
+        public ICollection<InternshipTechnology> InternshipTechnologies { get; set; } = new List<InternshipTechnology>();
+        public ICollection<StudentInternship> StudentInternships { get; set; } = new List<StudentInternship>();
+        public ICollection<FavoriteInternship> FavoriteInternships { get; set; } = new List<FavoriteInternship>();
     }
 }
