@@ -29,4 +29,8 @@
     <ProjectReference Include="..\ePraksa.Shared\ePraksa.Shared.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Migrations\" />
+  </ItemGroup>
+
 </Project>

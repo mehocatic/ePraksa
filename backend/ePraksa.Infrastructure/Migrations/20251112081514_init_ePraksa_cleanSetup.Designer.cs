@@ -12,8 +12,8 @@ using ePraksa.Infrastructure.Database;
 namespace ePraksa.Infrastructure.Migrations
 {
     [DbContext(typeof(DatabaseContext))]
-    [Migration("20251111151722_initial")]
-    partial class initial
+    [Migration("20251112081514_init_ePraksa_cleanSetup")]
+    partial class init_ePraksa_cleanSetup
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -35,7 +35,8 @@ namespace ePraksa.Infrastructure.Migrations
 
                     b.Property<string>("Content")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(2000)
+                        .HasColumnType("nvarchar(2000)");
 
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime2");
@@ -56,7 +57,9 @@ namespace ePraksa.Infrastructure.Migrations
                         .HasColumnType("int");
 
                     b.Property<DateTime>("SentDate")
-                        .HasColumnType("datetime2");
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("datetime2")
+                        .HasDefaultValueSql("GETDATE()");
 
                     b.HasKey("Id");
 
@@ -64,62 +67,74 @@ namespace ePraksa.Infrastructure.Migrations
 
                     b.HasIndex("SenderId");
 
-                    b.ToTable("ChatMessages");
+                    b.ToTable("ChatMessages", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Communication.Notification", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("notification_id");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                     b.Property<string>("Content")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("nvarchar(max)")
+                        .HasColumnName("content");
 
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime2");
 
                     b.Property<DateTime>("Date")
-                        .HasColumnType("datetime2");
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("datetime2")
+                        .HasColumnName("date")
+                        .HasDefaultValueSql("GETDATE()");
 
                     b.Property<bool>("IsDeleted")
                         .HasColumnType("bit");
 
                     b.Property<bool>("IsRead")
-                        .HasColumnType("bit");
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("bit")
+                        .HasDefaultValue(false)
+                        .HasColumnName("is_read");
 
                     b.Property<DateTime?>("ModifiedAtUtc")
                         .HasColumnType("datetime2");
 
                     b.Property<int>("UserId")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("user_id");
 
                     b.HasKey("Id");
 
                     b.HasIndex("UserId");
 
-                    b.ToTable("Notifications");
+                    b.ToTable("notification", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Companies.CompanyProfile", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("profile_id");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                     b.Property<int?>("CityId")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("city_id");
 
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime2");
 
                     b.Property<string>("Description")
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("nvarchar(max)")
+                        .HasColumnName("description");
 
                     b.Property<bool>("IsDeleted")
                         .HasColumnType("bit");
@@ -129,21 +144,27 @@ namespace ePraksa.Infrastructure.Migrations
 
                     b.Property<string>("Name")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(150)
+                        .HasColumnType("nvarchar(150)")
+                        .HasColumnName("name");
 
                     b.Property<int>("UserId")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("user_id");
 
                     b.Property<string>("Website")
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(150)
+                        .HasColumnType("nvarchar(150)")
+                        .HasColumnName("website");
 
                     b.HasKey("Id");
 
                     b.HasIndex("CityId");
 
-                    b.HasIndex("UserId");
+                    b.HasIndex("UserId")
+                        .IsUnique();
 
-                    b.ToTable("CompanyProfiles");
+                    b.ToTable("company_profile", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Identity.RefreshTokenEntity", b =>
@@ -197,7 +218,8 @@ namespace ePraksa.Infrastructure.Migrations
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("user_id");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
@@ -206,10 +228,15 @@ namespace ePraksa.Infrastructure.Migrations
 
                     b.Property<string>("Email")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)")
+                        .HasColumnName("email");
 
                     b.Property<bool>("IsActive")
-                        .HasColumnType("bit");
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("bit")
+                        .HasDefaultValue(true)
+                        .HasColumnName("is_active");
 
                     b.Property<bool>("IsDeleted")
                         .HasColumnType("bit");
@@ -222,25 +249,35 @@ namespace ePraksa.Infrastructure.Migrations
 
                     b.Property<string>("PasswordHash")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("nvarchar(max)")
+                        .HasColumnName("password:hash");
 
                     b.Property<DateTime>("RegistrationDate")
-                        .HasColumnType("datetime2");
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("datetime2")
+                        .HasColumnName("registration_date")
+                        .HasDefaultValueSql("GETDATE()");
 
                     b.Property<string>("UserType")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)")
+                        .HasColumnName("user_type");
 
                     b.HasKey("Id");
 
-                    b.ToTable("Users");
+                    b.HasIndex("Email")
+                        .IsUnique();
+
+                    b.ToTable("user", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Internships.ApplicationStatus", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("status_id");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
@@ -255,26 +292,39 @@ namespace ePraksa.Infrastructure.Migrations
 
                     b.Property<string>("Name")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)")
+                        .HasColumnName("name");
 
                     b.HasKey("Id");
 
-                    b.ToTable("ApplicationStatuses");
+                    b.ToTable("application_status", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Internships.FavoriteInternship", b =>
                 {
-                    b.Property<int>("Id")
-                        .HasColumnType("int");
+                    b.Property<int>("ProfileId")
+                        .HasColumnType("int")
+                        .HasColumnName("profile_id");
 
                     b.Property<int>("InternshipId")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("internship_id");
 
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime2");
 
                     b.Property<DateTime>("DateAdded")
-                        .HasColumnType("datetime2");
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("datetime2")
+                        .HasColumnName("date_added")
+                        .HasDefaultValueSql("GETDATE()");
+
+                    b.Property<int>("Id")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("InternshipId1")
+                        .HasColumnType("int");
 
                     b.Property<bool>("IsDeleted")
                         .HasColumnType("bit");
@@ -282,79 +332,96 @@ namespace ePraksa.Infrastructure.Migrations
                     b.Property<DateTime?>("ModifiedAtUtc")
                         .HasColumnType("datetime2");
 
-                    b.Property<int>("ProfileId")
-                        .HasColumnType("int");
-
-                    b.HasKey("Id", "InternshipId");
+                    b.HasKey("ProfileId", "InternshipId");
 
                     b.HasIndex("InternshipId");
 
-                    b.HasIndex("ProfileId");
+                    b.HasIndex("InternshipId1");
 
-                    b.ToTable("FavoriteInternships");
+                    b.ToTable("favorite_internship", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Internships.Internship", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("internship_id");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                     b.Property<int>("CompanyId")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("company_id");
 
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime2");
 
                     b.Property<DateTime?>("DateEnd")
-                        .HasColumnType("datetime2");
+                        .HasColumnType("datetime2")
+                        .HasColumnName("date_end");
 
                     b.Property<DateTime>("DatePosted")
-                        .HasColumnType("datetime2");
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("datetime2")
+                        .HasColumnName("date_posted")
+                        .HasDefaultValueSql("GETDATE()");
 
                     b.Property<string>("Description")
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("nvarchar(max)")
+                        .HasColumnName("description");
 
                     b.Property<int>("DurationMonths")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("duration_months");
 
                     b.Property<bool>("IsActive")
-                        .HasColumnType("bit");
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("bit")
+                        .HasDefaultValue(true)
+                        .HasColumnName("is_active");
 
                     b.Property<bool>("IsDeleted")
                         .HasColumnType("bit");
 
                     b.Property<string>("Location")
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)")
+                        .HasColumnName("location");
 
                     b.Property<DateTime?>("ModifiedAtUtc")
                         .HasColumnType("datetime2");
 
                     b.Property<string>("Name")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(150)
+                        .HasColumnType("nvarchar(150)")
+                        .HasColumnName("name");
 
                     b.HasKey("Id");
 
                     b.HasIndex("CompanyId");
 
-                    b.ToTable("Internships");
+                    b.ToTable("internship", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Internships.InternshipTechnology", b =>
                 {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
+                    b.Property<int>("InternshipId")
+                        .HasColumnType("int")
+                        .HasColumnName("internship_id");
 
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+                    b.Property<int>("TechnologyId")
+                        .HasColumnType("int")
+                        .HasColumnName("technology_id");
 
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime2");
 
-                    b.Property<int>("InternshipId")
+                    b.Property<int>("Id")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("InternshipId1")
                         .HasColumnType("int");
 
                     b.Property<bool>("IsDeleted")
@@ -363,34 +430,36 @@ namespace ePraksa.Infrastructure.Migrations
                     b.Property<DateTime?>("ModifiedAtUtc")
                         .HasColumnType("datetime2");
 
-                    b.Property<int>("TechnologyId")
-                        .HasColumnType("int");
+                    b.HasKey("InternshipId", "TechnologyId");
 
-                    b.HasKey("Id");
-
-                    b.HasIndex("InternshipId");
+                    b.HasIndex("InternshipId1");
 
                     b.HasIndex("TechnologyId");
 
-                    b.ToTable("InternshipTechnologies");
+                    b.ToTable("internship_technology", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Internships.Review", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("review_id");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                     b.Property<string>("Comment")
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("nvarchar(max)")
+                        .HasColumnName("comment");
 
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime2");
 
                     b.Property<DateTime>("Date")
-                        .HasColumnType("datetime2");
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("datetime2")
+                        .HasColumnName("date")
+                        .HasDefaultValueSql("GETDATE()");
 
                     b.Property<bool>("IsDeleted")
                         .HasColumnType("bit");
@@ -399,34 +468,50 @@ namespace ePraksa.Infrastructure.Migrations
                         .HasColumnType("datetime2");
 
                     b.Property<int>("Rating")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("rating");
 
                     b.Property<int>("StudentInternshipId")
+                        .HasColumnType("int")
+                        .HasColumnName("student_internship_id");
+
+                    b.Property<int?>("StudentInternshipId1")
                         .HasColumnType("int");
 
                     b.HasKey("Id");
 
-                    b.HasIndex("StudentInternshipId")
-                        .IsUnique();
+                    b.HasIndex("StudentInternshipId");
 
-                    b.ToTable("Reviews");
+                    b.HasIndex("StudentInternshipId1")
+                        .IsUnique()
+                        .HasFilter("[StudentInternshipId1] IS NOT NULL");
+
+                    b.ToTable("review", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Internships.StudentInternship", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("student_internship_id");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                     b.Property<DateTime>("ApplicationDate")
-                        .HasColumnType("datetime2");
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("datetime2")
+                        .HasColumnName("application_date")
+                        .HasDefaultValueSql("GETDATE()");
 
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime2");
 
                     b.Property<int>("InternshipId")
+                        .HasColumnType("int")
+                        .HasColumnName("internship_id");
+
+                    b.Property<int?>("InternshipId1")
                         .HasColumnType("int");
 
                     b.Property<bool>("IsDeleted")
@@ -436,30 +521,36 @@ namespace ePraksa.Infrastructure.Migrations
                         .HasColumnType("datetime2");
 
                     b.Property<string>("MotivationLetter")
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("nvarchar(max)")
+                        .HasColumnName("motivation_letter");
 
                     b.Property<int>("ProfileId")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("profile_id");
 
                     b.Property<int?>("StatusId")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("status_id");
 
                     b.HasKey("Id");
 
                     b.HasIndex("InternshipId");
 
+                    b.HasIndex("InternshipId1");
+
                     b.HasIndex("ProfileId");
 
                     b.HasIndex("StatusId");
 
-                    b.ToTable("StudentInternships");
+                    b.ToTable("student_internship", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Shared.City", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("city_id");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
@@ -474,18 +565,24 @@ namespace ePraksa.Infrastructure.Migrations
 
                     b.Property<string>("Name")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)")
+                        .HasColumnName("name");
 
                     b.HasKey("Id");
 
-                    b.ToTable("Cities");
+                    b.HasIndex("Name")
+                        .IsUnique();
+
+                    b.ToTable("city", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Shared.Document", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("document_id");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
@@ -500,30 +597,39 @@ namespace ePraksa.Infrastructure.Migrations
 
                     b.Property<string>("Name")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(150)
+                        .HasColumnType("nvarchar(150)")
+                        .HasColumnName("name");
 
                     b.Property<string>("Path")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(255)
+                        .HasColumnType("nvarchar(255)")
+                        .HasColumnName("path");
 
                     b.Property<int>("ProfileId")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("profile_id");
 
                     b.Property<DateTime>("UploadDate")
-                        .HasColumnType("datetime2");
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("datetime2")
+                        .HasColumnName("upload_date")
+                        .HasDefaultValueSql("GETDATE()");
 
                     b.HasKey("Id");
 
                     b.HasIndex("ProfileId");
 
-                    b.ToTable("Documents");
+                    b.ToTable("document", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Shared.Technology", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("technology_id");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
@@ -538,18 +644,24 @@ namespace ePraksa.Infrastructure.Migrations
 
                     b.Property<string>("Name")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)")
+                        .HasColumnName("name");
 
                     b.HasKey("Id");
 
-                    b.ToTable("Technologies");
+                    b.HasIndex("Name")
+                        .IsUnique();
+
+                    b.ToTable("technology", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Students.StudentEducation", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("education_id");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
@@ -557,11 +669,14 @@ namespace ePraksa.Infrastructure.Migrations
                         .HasColumnType("datetime2");
 
                     b.Property<int?>("EndYear")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("end_year");
 
                     b.Property<string>("Institution")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(150)
+                        .HasColumnType("nvarchar(150)")
+                        .HasColumnName("institution");
 
                     b.Property<bool>("IsDeleted")
                         .HasColumnType("bit");
@@ -570,80 +685,102 @@ namespace ePraksa.Infrastructure.Migrations
                         .HasColumnType("datetime2");
 
                     b.Property<int>("ProfileId")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("profile_id");
 
                     b.Property<int?>("StartYear")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("start_year");
 
                     b.Property<string>("StudyLevel")
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)")
+                        .HasColumnName("study_level");
 
                     b.Property<string>("StudyProgram")
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)")
+                        .HasColumnName("study_program");
 
                     b.HasKey("Id");
 
                     b.HasIndex("ProfileId");
 
-                    b.ToTable("StudentEducations");
+                    b.ToTable("student_education", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Students.StudentProfile", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("profile_id");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                     b.Property<DateTime?>("BirthDate")
-                        .HasColumnType("datetime2");
+                        .HasColumnType("datetime2")
+                        .HasColumnName("birth_date");
 
                     b.Property<int?>("CityId")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("city_id");
 
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime2");
 
                     b.Property<string>("Faculty")
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(150)
+                        .HasColumnType("nvarchar(150)")
+                        .HasColumnName("faculty");
 
                     b.Property<string>("FirstName")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)")
+                        .HasColumnName("first_name");
 
                     b.Property<bool>("IsDeleted")
                         .HasColumnType("bit");
 
                     b.Property<string>("LastName")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)")
+                        .HasColumnName("last_name");
 
                     b.Property<DateTime?>("ModifiedAtUtc")
                         .HasColumnType("datetime2");
 
                     b.Property<int>("UserId")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("user_id");
 
                     b.HasKey("Id");
 
                     b.HasIndex("CityId");
 
-                    b.HasIndex("UserId");
+                    b.HasIndex("UserId")
+                        .IsUnique();
 
-                    b.ToTable("StudentProfiles");
+                    b.ToTable("student_profile", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Students.StudentTechnology", b =>
                 {
-                    b.Property<int>("Id")
-                        .HasColumnType("int");
+                    b.Property<int>("ProfileId")
+                        .HasColumnType("int")
+                        .HasColumnName("profile_id");
 
                     b.Property<int>("TechnologyId")
-                        .HasColumnType("int");
+                        .HasColumnType("int")
+                        .HasColumnName("technology_id");
 
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime2");
+
+                    b.Property<int>("Id")
+                        .HasColumnType("int");
 
                     b.Property<bool>("IsDeleted")
                         .HasColumnType("bit");
@@ -651,30 +788,25 @@ namespace ePraksa.Infrastructure.Migrations
                     b.Property<DateTime?>("ModifiedAtUtc")
                         .HasColumnType("datetime2");
 
-                    b.Property<int>("ProfileId")
-                        .HasColumnType("int");
-
-                    b.HasKey("Id", "TechnologyId");
-
-                    b.HasIndex("ProfileId");
+                    b.HasKey("ProfileId", "TechnologyId");
 
                     b.HasIndex("TechnologyId");
 
-                    b.ToTable("StudentTechnologies");
+                    b.ToTable("student_technology", (string)null);
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Communication.ChatMessage", b =>
                 {
                     b.HasOne("ePraksa.Domain.Entities.Identity.User", "Receiver")
-                        .WithMany()
+                        .WithMany("MessagesReceived")
                         .HasForeignKey("ReceiverId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.HasOne("ePraksa.Domain.Entities.Identity.User", "Sender")
-                        .WithMany()
+                        .WithMany("MessagesSent")
                         .HasForeignKey("SenderId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.Navigation("Receiver");
@@ -687,7 +819,7 @@ namespace ePraksa.Infrastructure.Migrations
                     b.HasOne("ePraksa.Domain.Entities.Identity.User", "User")
                         .WithMany()
                         .HasForeignKey("UserId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.Navigation("User");
@@ -697,12 +829,13 @@ namespace ePraksa.Infrastructure.Migrations
                 {
                     b.HasOne("ePraksa.Domain.Entities.Shared.City", "City")
                         .WithMany()
-                        .HasForeignKey("CityId");
+                        .HasForeignKey("CityId")
+                        .OnDelete(DeleteBehavior.NoAction);
 
                     b.HasOne("ePraksa.Domain.Entities.Identity.User", "User")
-                        .WithMany()
-                        .HasForeignKey("UserId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .WithOne()
+                        .HasForeignKey("ePraksa.Domain.Entities.Companies.CompanyProfile", "UserId")
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.Navigation("City");
@@ -724,15 +857,19 @@ namespace ePraksa.Infrastructure.Migrations
             modelBuilder.Entity("ePraksa.Domain.Entities.Internships.FavoriteInternship", b =>
                 {
                     b.HasOne("ePraksa.Domain.Entities.Internships.Internship", "Internship")
-                        .WithMany("Favorites")
+                        .WithMany()
                         .HasForeignKey("InternshipId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
+
+                    b.HasOne("ePraksa.Domain.Entities.Internships.Internship", null)
+                        .WithMany("Favorites")
+                        .HasForeignKey("InternshipId1");
 
                     b.HasOne("ePraksa.Domain.Entities.Students.StudentProfile", "Profile")
                         .WithMany()
                         .HasForeignKey("ProfileId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.Navigation("Internship");
@@ -745,7 +882,7 @@ namespace ePraksa.Infrastructure.Migrations
                     b.HasOne("ePraksa.Domain.Entities.Companies.CompanyProfile", "Company")
                         .WithMany()
                         .HasForeignKey("CompanyId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.Navigation("Company");
@@ -754,15 +891,19 @@ namespace ePraksa.Infrastructure.Migrations
             modelBuilder.Entity("ePraksa.Domain.Entities.Internships.InternshipTechnology", b =>
                 {
                     b.HasOne("ePraksa.Domain.Entities.Internships.Internship", "Internship")
-                        .WithMany("Technologies")
+                        .WithMany()
                         .HasForeignKey("InternshipId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
+
+                    b.HasOne("ePraksa.Domain.Entities.Internships.Internship", null)
+                        .WithMany("Technologies")
+                        .HasForeignKey("InternshipId1");
 
                     b.HasOne("ePraksa.Domain.Entities.Shared.Technology", "Technology")
                         .WithMany()
                         .HasForeignKey("TechnologyId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.Navigation("Internship");
@@ -773,10 +914,14 @@ namespace ePraksa.Infrastructure.Migrations
             modelBuilder.Entity("ePraksa.Domain.Entities.Internships.Review", b =>
                 {
                     b.HasOne("ePraksa.Domain.Entities.Internships.StudentInternship", "StudentInternship")
-                        .WithOne("Review")
-                        .HasForeignKey("ePraksa.Domain.Entities.Internships.Review", "StudentInternshipId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .WithMany()
+                        .HasForeignKey("StudentInternshipId")
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
+
+                    b.HasOne("ePraksa.Domain.Entities.Internships.StudentInternship", null)
+                        .WithOne("Review")
+                        .HasForeignKey("ePraksa.Domain.Entities.Internships.Review", "StudentInternshipId1");
 
                     b.Navigation("StudentInternship");
                 });
@@ -784,20 +929,25 @@ namespace ePraksa.Infrastructure.Migrations
             modelBuilder.Entity("ePraksa.Domain.Entities.Internships.StudentInternship", b =>
                 {
                     b.HasOne("ePraksa.Domain.Entities.Internships.Internship", "Internship")
-                        .WithMany("Applications")
+                        .WithMany()
                         .HasForeignKey("InternshipId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
+
+                    b.HasOne("ePraksa.Domain.Entities.Internships.Internship", null)
+                        .WithMany("Applications")
+                        .HasForeignKey("InternshipId1");
 
                     b.HasOne("ePraksa.Domain.Entities.Students.StudentProfile", "Profile")
                         .WithMany()
                         .HasForeignKey("ProfileId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.HasOne("ePraksa.Domain.Entities.Internships.ApplicationStatus", "Status")
                         .WithMany()
-                        .HasForeignKey("StatusId");
+                        .HasForeignKey("StatusId")
+                        .OnDelete(DeleteBehavior.NoAction);
 
                     b.Navigation("Internship");
 
@@ -811,7 +961,7 @@ namespace ePraksa.Infrastructure.Migrations
                     b.HasOne("ePraksa.Domain.Entities.Students.StudentProfile", "Profile")
                         .WithMany()
                         .HasForeignKey("ProfileId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.Navigation("Profile");
@@ -822,7 +972,7 @@ namespace ePraksa.Infrastructure.Migrations
                     b.HasOne("ePraksa.Domain.Entities.Students.StudentProfile", "Profile")
                         .WithMany()
                         .HasForeignKey("ProfileId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.Navigation("Profile");
@@ -832,12 +982,13 @@ namespace ePraksa.Infrastructure.Migrations
                 {
                     b.HasOne("ePraksa.Domain.Entities.Shared.City", "City")
                         .WithMany()
-                        .HasForeignKey("CityId");
+                        .HasForeignKey("CityId")
+                        .OnDelete(DeleteBehavior.NoAction);
 
                     b.HasOne("ePraksa.Domain.Entities.Identity.User", "User")
-                        .WithMany()
-                        .HasForeignKey("UserId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .WithOne()
+                        .HasForeignKey("ePraksa.Domain.Entities.Students.StudentProfile", "UserId")
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.Navigation("City");
@@ -850,18 +1001,25 @@ namespace ePraksa.Infrastructure.Migrations
                     b.HasOne("ePraksa.Domain.Entities.Students.StudentProfile", "Profile")
                         .WithMany()
                         .HasForeignKey("ProfileId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.HasOne("ePraksa.Domain.Entities.Shared.Technology", "Technology")
                         .WithMany()
                         .HasForeignKey("TechnologyId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.Navigation("Profile");
 
                     b.Navigation("Technology");
+                });
+
+            modelBuilder.Entity("ePraksa.Domain.Entities.Identity.User", b =>
+                {
+                    b.Navigation("MessagesReceived");
+
+                    b.Navigation("MessagesSent");
                 });
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Internships.Internship", b =>
