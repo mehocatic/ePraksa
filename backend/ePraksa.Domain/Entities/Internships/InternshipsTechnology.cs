@@ -15,5 +15,7 @@ namespace ePraksa.Domain.Entities.Internships
 
         public int TechnologyId { get; set; }
         public Technology Technology { get; set; }
+        public ICollection<InternshipTechnology> InternshipTechnologies { get; set; } = new List<InternshipTechnology>();
+
     }
 }

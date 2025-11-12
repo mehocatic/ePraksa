@@ -10,7 +10,8 @@ public class FavoriteInternshipConfiguration : IEntityTypeConfiguration<Favorite
     public void Configure(EntityTypeBuilder<FavoriteInternship> b)
     {
         b.ToTable("favorite_internship");
-        b.HasKey(x => new { x.ProfileId, x.InternshipId });
+        //b.HasKey(x => new { x.ProfileId, x.InternshipId });
+        b.HasKey(x => x.Id); //primary key from Basentity
 
         b.Property(x => x.ProfileId).HasColumnName("profile_id");
         b.Property(x => x.InternshipId).HasColumnName("internship_id");
@@ -20,8 +21,11 @@ public class FavoriteInternshipConfiguration : IEntityTypeConfiguration<Favorite
             .HasForeignKey(x => x.ProfileId)
             .OnDelete(DeleteBehavior.NoAction);
 
-        b.HasOne(x => x.Internship).WithMany()
+        b.HasOne(x => x.Internship)
+             .WithMany(i => i.FavoriteInternships)
             .HasForeignKey(x => x.InternshipId)
             .OnDelete(DeleteBehavior.NoAction);
+
+        b.HasIndex(x => new { x.ProfileId, x.InternshipId }).IsUnique();
     }
 }

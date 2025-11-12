@@ -12,8 +12,8 @@ using ePraksa.Infrastructure.Database;
 namespace ePraksa.Infrastructure.Migrations
 {
     [DbContext(typeof(DatabaseContext))]
-    [Migration("20251112081514_init_ePraksa_cleanSetup")]
-    partial class init_ePraksa_cleanSetup
+    [Migration("20251112101145_fixbug")]
+    partial class fixbug
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -233,16 +233,16 @@ namespace ePraksa.Infrastructure.Migrations
                         .HasColumnName("email");
 
                     b.Property<bool>("IsActive")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("bit")
-                        .HasDefaultValue(true)
-                        .HasColumnName("is_active");
+                        .HasColumnType("bit");
 
                     b.Property<bool>("IsDeleted")
                         .HasColumnType("bit");
 
                     b.Property<bool>("IsEnabled")
-                        .HasColumnType("bit");
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("bit")
+                        .HasDefaultValue(true)
+                        .HasColumnName("is_active");
 
                     b.Property<DateTime?>("ModifiedAtUtc")
                         .HasColumnType("datetime2");
@@ -250,7 +250,7 @@ namespace ePraksa.Infrastructure.Migrations
                     b.Property<string>("PasswordHash")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)")
-                        .HasColumnName("password:hash");
+                        .HasColumnName("password");
 
                     b.Property<DateTime>("RegistrationDate")
                         .ValueGeneratedOnAdd()
@@ -260,8 +260,7 @@ namespace ePraksa.Infrastructure.Migrations
 
                     b.Property<string>("UserType")
                         .IsRequired()
-                        .HasMaxLength(20)
-                        .HasColumnType("nvarchar(20)")
+                        .HasColumnType("nvarchar(max)")
                         .HasColumnName("user_type");
 
                     b.HasKey("Id");
@@ -303,13 +302,11 @@ namespace ePraksa.Infrastructure.Migrations
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Internships.FavoriteInternship", b =>
                 {
-                    b.Property<int>("ProfileId")
-                        .HasColumnType("int")
-                        .HasColumnName("profile_id");
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
 
-                    b.Property<int>("InternshipId")
-                        .HasColumnType("int")
-                        .HasColumnName("internship_id");
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime2");
@@ -320,8 +317,9 @@ namespace ePraksa.Infrastructure.Migrations
                         .HasColumnName("date_added")
                         .HasDefaultValueSql("GETDATE()");
 
-                    b.Property<int>("Id")
-                        .HasColumnType("int");
+                    b.Property<int>("InternshipId")
+                        .HasColumnType("int")
+                        .HasColumnName("internship_id");
 
                     b.Property<int?>("InternshipId1")
                         .HasColumnType("int");
@@ -332,11 +330,18 @@ namespace ePraksa.Infrastructure.Migrations
                     b.Property<DateTime?>("ModifiedAtUtc")
                         .HasColumnType("datetime2");
 
-                    b.HasKey("ProfileId", "InternshipId");
+                    b.Property<int>("ProfileId")
+                        .HasColumnType("int")
+                        .HasColumnName("profile_id");
+
+                    b.HasKey("Id");
 
                     b.HasIndex("InternshipId");
 
                     b.HasIndex("InternshipId1");
+
+                    b.HasIndex("ProfileId", "InternshipId")
+                        .IsUnique();
 
                     b.ToTable("favorite_internship", (string)null);
                 });
@@ -407,19 +412,18 @@ namespace ePraksa.Infrastructure.Migrations
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Internships.InternshipTechnology", b =>
                 {
-                    b.Property<int>("InternshipId")
-                        .HasColumnType("int")
-                        .HasColumnName("internship_id");
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
 
-                    b.Property<int>("TechnologyId")
-                        .HasColumnType("int")
-                        .HasColumnName("technology_id");
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime2");
 
-                    b.Property<int>("Id")
-                        .HasColumnType("int");
+                    b.Property<int>("InternshipId")
+                        .HasColumnType("int")
+                        .HasColumnName("internship_id");
 
                     b.Property<int?>("InternshipId1")
                         .HasColumnType("int");
@@ -430,11 +434,18 @@ namespace ePraksa.Infrastructure.Migrations
                     b.Property<DateTime?>("ModifiedAtUtc")
                         .HasColumnType("datetime2");
 
-                    b.HasKey("InternshipId", "TechnologyId");
+                    b.Property<int>("TechnologyId")
+                        .HasColumnType("int")
+                        .HasColumnName("technology_id");
+
+                    b.HasKey("Id");
 
                     b.HasIndex("InternshipId1");
 
                     b.HasIndex("TechnologyId");
+
+                    b.HasIndex("InternshipId", "TechnologyId")
+                        .IsUnique();
 
                     b.ToTable("internship_technology", (string)null);
                 });
@@ -443,8 +454,7 @@ namespace ePraksa.Infrastructure.Migrations
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
-                        .HasColumnType("int")
-                        .HasColumnName("review_id");
+                        .HasColumnType("int");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
@@ -480,7 +490,8 @@ namespace ePraksa.Infrastructure.Migrations
 
                     b.HasKey("Id");
 
-                    b.HasIndex("StudentInternshipId");
+                    b.HasIndex("StudentInternshipId")
+                        .IsUnique();
 
                     b.HasIndex("StudentInternshipId1")
                         .IsUnique()
@@ -493,8 +504,7 @@ namespace ePraksa.Infrastructure.Migrations
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
-                        .HasColumnType("int")
-                        .HasColumnName("student_internship_id");
+                        .HasColumnType("int");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
@@ -538,9 +548,10 @@ namespace ePraksa.Infrastructure.Migrations
 
                     b.HasIndex("InternshipId1");
 
-                    b.HasIndex("ProfileId");
-
                     b.HasIndex("StatusId");
+
+                    b.HasIndex("ProfileId", "InternshipId")
+                        .IsUnique();
 
                     b.ToTable("student_internship", (string)null);
                 });
@@ -768,6 +779,21 @@ namespace ePraksa.Infrastructure.Migrations
 
             modelBuilder.Entity("ePraksa.Domain.Entities.Students.StudentTechnology", b =>
                 {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("CreatedAtUtc")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<DateTime?>("ModifiedAtUtc")
+                        .HasColumnType("datetime2");
+
                     b.Property<int>("ProfileId")
                         .HasColumnType("int")
                         .HasColumnName("profile_id");
@@ -776,21 +802,12 @@ namespace ePraksa.Infrastructure.Migrations
                         .HasColumnType("int")
                         .HasColumnName("technology_id");
 
-                    b.Property<DateTime>("CreatedAtUtc")
-                        .HasColumnType("datetime2");
-
-                    b.Property<int>("Id")
-                        .HasColumnType("int");
-
-                    b.Property<bool>("IsDeleted")
-                        .HasColumnType("bit");
-
-                    b.Property<DateTime?>("ModifiedAtUtc")
-                        .HasColumnType("datetime2");
-
-                    b.HasKey("ProfileId", "TechnologyId");
+                    b.HasKey("Id");
 
                     b.HasIndex("TechnologyId");
+
+                    b.HasIndex("ProfileId", "TechnologyId")
+                        .IsUnique();
 
                     b.ToTable("student_technology", (string)null);
                 });

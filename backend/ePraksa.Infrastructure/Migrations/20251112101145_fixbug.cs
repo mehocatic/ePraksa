@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace ePraksa.Infrastructure.Migrations
 {
     /// <inheritdoc />
-    public partial class init_ePraksa_cleanSetup : Migration
+    public partial class fixbug : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -66,10 +66,10 @@ namespace ePraksa.Infrastructure.Migrations
                     user_id = table.Column<int>(type: "int", nullable: false)
                         .Annotation("SqlServer:Identity", "1, 1"),
                     email = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: false),
-                    user_type = table.Column<string>(type: "nvarchar(20)", maxLength: 20, nullable: false),
+                    user_type = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    IsActive = table.Column<bool>(type: "bit", nullable: false),
                     is_active = table.Column<bool>(type: "bit", nullable: false, defaultValue: true),
-                    IsEnabled = table.Column<bool>(type: "bit", nullable: false),
-                    passwordhash = table.Column<string>(name: "password:hash", type: "nvarchar(max)", nullable: false),
+                    password = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     registration_date = table.Column<DateTime>(type: "datetime2", nullable: false, defaultValueSql: "GETDATE()"),
                     IsDeleted = table.Column<bool>(type: "bit", nullable: false),
                     CreatedAtUtc = table.Column<DateTime>(type: "datetime2", nullable: false),
@@ -188,7 +188,7 @@ namespace ePraksa.Infrastructure.Migrations
                         column: x => x.UserId,
                         principalTable: "user",
                         principalColumn: "user_id",
-                        onDelete: ReferentialAction.NoAction);
+                        onDelete: ReferentialAction.Cascade);
                 });
 
             migrationBuilder.CreateTable(
@@ -304,16 +304,17 @@ namespace ePraksa.Infrastructure.Migrations
                 name: "student_technology",
                 columns: table => new
                 {
+                    Id = table.Column<int>(type: "int", nullable: false)
+                        .Annotation("SqlServer:Identity", "1, 1"),
                     profile_id = table.Column<int>(type: "int", nullable: false),
                     technology_id = table.Column<int>(type: "int", nullable: false),
-                    Id = table.Column<int>(type: "int", nullable: false),
                     IsDeleted = table.Column<bool>(type: "bit", nullable: false),
                     CreatedAtUtc = table.Column<DateTime>(type: "datetime2", nullable: false),
                     ModifiedAtUtc = table.Column<DateTime>(type: "datetime2", nullable: true)
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_student_technology", x => new { x.profile_id, x.technology_id });
+                    table.PrimaryKey("PK_student_technology", x => x.Id);
                     table.ForeignKey(
                         name: "FK_student_technology_student_profile_profile_id",
                         column: x => x.profile_id,
@@ -330,18 +331,19 @@ namespace ePraksa.Infrastructure.Migrations
                 name: "favorite_internship",
                 columns: table => new
                 {
+                    Id = table.Column<int>(type: "int", nullable: false)
+                        .Annotation("SqlServer:Identity", "1, 1"),
                     profile_id = table.Column<int>(type: "int", nullable: false),
                     internship_id = table.Column<int>(type: "int", nullable: false),
                     date_added = table.Column<DateTime>(type: "datetime2", nullable: false, defaultValueSql: "GETDATE()"),
                     InternshipId1 = table.Column<int>(type: "int", nullable: true),
-                    Id = table.Column<int>(type: "int", nullable: false),
                     IsDeleted = table.Column<bool>(type: "bit", nullable: false),
                     CreatedAtUtc = table.Column<DateTime>(type: "datetime2", nullable: false),
                     ModifiedAtUtc = table.Column<DateTime>(type: "datetime2", nullable: true)
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_favorite_internship", x => new { x.profile_id, x.internship_id });
+                    table.PrimaryKey("PK_favorite_internship", x => x.Id);
                     table.ForeignKey(
                         name: "FK_favorite_internship_internship_InternshipId1",
                         column: x => x.InternshipId1,
@@ -363,17 +365,18 @@ namespace ePraksa.Infrastructure.Migrations
                 name: "internship_technology",
                 columns: table => new
                 {
+                    Id = table.Column<int>(type: "int", nullable: false)
+                        .Annotation("SqlServer:Identity", "1, 1"),
                     internship_id = table.Column<int>(type: "int", nullable: false),
                     technology_id = table.Column<int>(type: "int", nullable: false),
                     InternshipId1 = table.Column<int>(type: "int", nullable: true),
-                    Id = table.Column<int>(type: "int", nullable: false),
                     IsDeleted = table.Column<bool>(type: "bit", nullable: false),
                     CreatedAtUtc = table.Column<DateTime>(type: "datetime2", nullable: false),
                     ModifiedAtUtc = table.Column<DateTime>(type: "datetime2", nullable: true)
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_internship_technology", x => new { x.internship_id, x.technology_id });
+                    table.PrimaryKey("PK_internship_technology", x => x.Id);
                     table.ForeignKey(
                         name: "FK_internship_technology_internship_InternshipId1",
                         column: x => x.InternshipId1,
@@ -395,7 +398,7 @@ namespace ePraksa.Infrastructure.Migrations
                 name: "student_internship",
                 columns: table => new
                 {
-                    student_internship_id = table.Column<int>(type: "int", nullable: false)
+                    Id = table.Column<int>(type: "int", nullable: false)
                         .Annotation("SqlServer:Identity", "1, 1"),
                     profile_id = table.Column<int>(type: "int", nullable: false),
                     internship_id = table.Column<int>(type: "int", nullable: false),
@@ -409,7 +412,7 @@ namespace ePraksa.Infrastructure.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_student_internship", x => x.student_internship_id);
+                    table.PrimaryKey("PK_student_internship", x => x.Id);
                     table.ForeignKey(
                         name: "FK_student_internship_application_status_status_id",
                         column: x => x.status_id,
@@ -436,7 +439,7 @@ namespace ePraksa.Infrastructure.Migrations
                 name: "review",
                 columns: table => new
                 {
-                    review_id = table.Column<int>(type: "int", nullable: false)
+                    Id = table.Column<int>(type: "int", nullable: false)
                         .Annotation("SqlServer:Identity", "1, 1"),
                     student_internship_id = table.Column<int>(type: "int", nullable: false),
                     rating = table.Column<int>(type: "int", nullable: false),
@@ -449,17 +452,17 @@ namespace ePraksa.Infrastructure.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_review", x => x.review_id);
+                    table.PrimaryKey("PK_review", x => x.Id);
                     table.ForeignKey(
                         name: "FK_review_student_internship_StudentInternshipId1",
                         column: x => x.StudentInternshipId1,
                         principalTable: "student_internship",
-                        principalColumn: "student_internship_id");
+                        principalColumn: "Id");
                     table.ForeignKey(
                         name: "FK_review_student_internship_student_internship_id",
                         column: x => x.student_internship_id,
                         principalTable: "student_internship",
-                        principalColumn: "student_internship_id");
+                        principalColumn: "Id");
                 });
 
             migrationBuilder.CreateIndex(
@@ -505,9 +508,21 @@ namespace ePraksa.Infrastructure.Migrations
                 column: "InternshipId1");
 
             migrationBuilder.CreateIndex(
+                name: "IX_favorite_internship_profile_id_internship_id",
+                table: "favorite_internship",
+                columns: new[] { "profile_id", "internship_id" },
+                unique: true);
+
+            migrationBuilder.CreateIndex(
                 name: "IX_internship_company_id",
                 table: "internship",
                 column: "company_id");
+
+            migrationBuilder.CreateIndex(
+                name: "IX_internship_technology_internship_id_technology_id",
+                table: "internship_technology",
+                columns: new[] { "internship_id", "technology_id" },
+                unique: true);
 
             migrationBuilder.CreateIndex(
                 name: "IX_internship_technology_InternshipId1",
@@ -533,7 +548,8 @@ namespace ePraksa.Infrastructure.Migrations
             migrationBuilder.CreateIndex(
                 name: "IX_review_student_internship_id",
                 table: "review",
-                column: "student_internship_id");
+                column: "student_internship_id",
+                unique: true);
 
             migrationBuilder.CreateIndex(
                 name: "IX_review_StudentInternshipId1",
@@ -558,9 +574,10 @@ namespace ePraksa.Infrastructure.Migrations
                 column: "InternshipId1");
 
             migrationBuilder.CreateIndex(
-                name: "IX_student_internship_profile_id",
+                name: "IX_student_internship_profile_id_internship_id",
                 table: "student_internship",
-                column: "profile_id");
+                columns: new[] { "profile_id", "internship_id" },
+                unique: true);
 
             migrationBuilder.CreateIndex(
                 name: "IX_student_internship_status_id",
@@ -576,6 +593,12 @@ namespace ePraksa.Infrastructure.Migrations
                 name: "IX_student_profile_user_id",
                 table: "student_profile",
                 column: "user_id",
+                unique: true);
+
+            migrationBuilder.CreateIndex(
+                name: "IX_student_technology_profile_id_technology_id",
+                table: "student_technology",
+                columns: new[] { "profile_id", "technology_id" },
                 unique: true);
 
             migrationBuilder.CreateIndex(
