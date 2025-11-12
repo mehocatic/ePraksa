@@ -50,9 +50,11 @@ public partial class DatabaseContext
         //bugfix 27.10.2025.nakon nastave - uèitaj sve konfiguracije iz Infrastructure.Database.Configurations
         modelBuilder.ApplyConfigurationsFromAssembly(typeof(DatabaseContext).Assembly);
         modelBuilder.Entity<FavoriteInternship>()
-      .HasKey(f => new { f.Id, f.InternshipId }); // ✅ 
+    .HasKey(f => new { f.ProfileId, f.InternshipId });
+
         modelBuilder.Entity<StudentTechnology>()
-        .HasKey(st => new { st.Id, st.TechnologyId }); 
+            .HasKey(st => new { st.ProfileId, st.TechnologyId });
+
 
         ApplyGlobalFielters(modelBuilder);
 

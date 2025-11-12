@@ -1,48 +1,22 @@
+ï»¿using ePraksa.Domain.Entities.Identity;
+using ePraksa.Domain.Entities.Shared;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
+
 namespace ePraksa.Infrastructure.Database.Seeders;
 
-/// <summary>
-/// Dynamic seeder koji se pokreæe u runtime-u,
-/// obièno pri startu aplikacije (npr. u Program.cs).
-/// Koristi se za unos demo/test podataka koji nisu dio migracije.
-/// </summary>
 public static class DynamicDataSeeder
 {
     public static async Task SeedAsync(DatabaseContext context)
     {
-        // Osiguraj da baza postoji (bez migracija)
         await context.Database.EnsureCreatedAsync();
 
-       // await SeedProductCategoriesAsync(context);
         await SeedUsersAsync(context);
+        await SeedCitiesAsync(context);
+        await SeedTechnologiesAsync(context);
     }
 
-    //private static async Task SeedProductCategoriesAsync(DatabaseContext context)
-    //{
-    //    if (!await context.ProductCategories.AnyAsync())
-    //    {
-    //        context.ProductCategories.AddRange(
-    //            new ProductCategoryEntity
-    //            {
-    //                Name = "Raèunari (demo)",
-    //                IsEnabled = true,
-    //                CreatedAtUtc = DateTime.UtcNow
-    //            },
-    //            new ProductCategoryEntity
-    //            {
-    //                Name = "Mobilni ureðaji (demo)",
-    //                IsEnabled = true,
-    //                CreatedAtUtc = DateTime.UtcNow
-    //            }
-    //        );
-
-    //        await context.SaveChangesAsync();
-    //        Console.WriteLine("? Dynamic seed: product categories added.");
-    //    }
-    //}
-
-    /// <summary>
-    /// Kreira demo korisnike ako ih još nema u bazi.
-    /// </summary>
+    // ---------------- USERS ----------------
     private static async Task SeedUsersAsync(DatabaseContext context)
     {
         if (await context.Users.AnyAsync())
@@ -50,39 +24,76 @@ public static class DynamicDataSeeder
 
         var hasher = new PasswordHasher<User>();
 
-        var admin = new User
+        var users = new List<User>
         {
-            Email = "admin@epraksa.local",
-            PasswordHash = hasher.HashPassword(null!, "Admin123!"),
-            //IsAdmin = true,
-            IsEnabled = true,
+            new User
+            {
+                Email = "student@fit.ba",
+                PasswordHash = hasher.HashPassword(null!, "Student123!"),
+                UserType = "student",
+                IsActive = true,
+                RegistrationDate = DateTime.UtcNow
+            },
+            new User
+            {
+                Email = "company@fit.ba",
+                PasswordHash = hasher.HashPassword(null!, "Company123!"),
+                UserType = "company",
+                IsActive = true,
+                RegistrationDate = DateTime.UtcNow
+            },
+            new User
+            {
+                Email = "admin@fit.ba",
+                PasswordHash = hasher.HashPassword(null!, "Admin123!"),
+                UserType = "admin",
+                IsActive = true,
+                RegistrationDate = DateTime.UtcNow
+            }
         };
 
-        var user = new User
-        {
-            Email = "manager@epraksa.local",
-            PasswordHash = hasher.HashPassword(null!, "User123!"),
-          //  IsManager = true,
-            IsEnabled = true,
-        };
-
-        var dummyForSwagger = new User
-        {
-            Email = "string",
-            PasswordHash = hasher.HashPassword(null!, "string"),
-            //IsEmployee = true,
-            IsEnabled = true,
-        };
-        var dummyForTests = new User
-        {
-            Email = "test",
-            PasswordHash = hasher.HashPassword(null!, "test123"),
-           // IsEmployee = true,
-            IsEnabled = true,
-        };
-        context.Users.AddRange(admin, user, dummyForSwagger, dummyForTests);
+        context.Users.AddRange(users);
         await context.SaveChangesAsync();
+        Console.WriteLine("âœ… Dynamic seed: Users added.");
+    }
 
-        Console.WriteLine("? Dynamic seed: demo users added.");
+    // ---------------- CITIES ----------------
+    private static async Task SeedCitiesAsync(DatabaseContext context)
+    {
+        if (await context.Cities.AnyAsync())
+            return;
+
+        var cities = new List<City>
+        {
+            new City { Name = "Mostar" },
+            new City { Name = "Sarajevo" },
+            new City { Name = "Sanski Most" },
+            new City { Name = "Tuzla" },
+            new City { Name = "Zenica" }
+        };
+
+        context.Cities.AddRange(cities);
+        await context.SaveChangesAsync();
+        Console.WriteLine("âœ… Dynamic seed: Cities added.");
+    }
+
+    // ---------------- TECHNOLOGIES ----------------
+    private static async Task SeedTechnologiesAsync(DatabaseContext context)
+    {
+        if (await context.Technologies.AnyAsync())
+            return;
+
+        var technologies = new List<Technology>
+        {
+            new Technology { Name = ".NET" },
+            new Technology { Name = "Angular" },
+            new Technology { Name = "React" },
+            new Technology { Name = "SQL" },
+            new Technology { Name = "Azure" }
+        };
+
+        context.Technologies.AddRange(technologies);
+        await context.SaveChangesAsync();
+        Console.WriteLine("âœ… Dynamic seed: Technologies added.");
     }
 }
