@@ -1,1 +1,44 @@
 [][2025-11-24 16:57:03 INF] Host aborted by EF Core tooling (design-time) - its ok.
+[][2025-11-24 19:22:22 INF] ePraksa API started successfully.
+[][2025-11-24 19:22:23 INF] Now listening on: https://localhost:7260
+[][2025-11-24 19:22:23 INF] Now listening on: http://localhost:5177
+[][2025-11-24 19:22:23 INF] Application started. Press Ctrl+C to shut down.
+[][2025-11-24 19:22:23 INF] Hosting environment: Development
+[][2025-11-24 19:22:23 INF] Content root path: C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.API
+[][2025-11-24 19:23:06 WRN] [SLOW REQUEST] /api/auth/login took 673 ms
+[][2025-11-24 19:23:06 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 673 ms
+  Request Body: {
+  "email": "admin@epraksa.local",
+  "password": "Admin123!",
+  "fingerprint": "global"
+}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlhdCI6MTc2NDAwODU4NiwianRpIjoiNDZlOGNiZmEyZDU4NDE1MTkwZmUxZWUyNGRmYTlhMDIiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjQwMDg1ODYsImV4cCI6MTc2NDAwOTc4NiwiaXNzIjoiZVByYWtzYS5BcGkifQ.VrN2favLeL2b24cKTUGzngQH97XYHyG8bIz07CTj5C4","refreshToken":"acZjAbWHZ5mVl4dTvr-j8vDlnQ4dB8VCpjuCEfQhQ8xd06AwlvwlZFQpqv9XlD_mX_eahrHFxdsN_Hz1MXZG4A","expiresAtUtc":"2025-12-08T18:23:06.2709964Z"}
+
+[][2025-11-24 19:23:32 INF] HTTP Request/Response Log:
+  Path: /api/Technologies
+  Method: GET
+  Status: 200
+  Duration: 134 ms
+  Response Body: []
+
+[][2025-11-24 19:23:49 INF] HTTP Request/Response Log:
+  Path: /api/Technologies
+  Method: POST
+  Status: 200
+  Duration: 52 ms
+  Request Body: {
+  "name": "SQL"
+}
+  Response Body: {"id":1,"name":"SQL"}
+
+[][2025-11-24 19:23:57 INF] HTTP Request/Response Log:
+  Path: /api/Technologies/1
+  Method: GET
+  Status: 200
+  Duration: 16 ms
+  Response Body: {"id":1,"name":"SQL"}
+
