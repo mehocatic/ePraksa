@@ -1,10 +1,42 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\",
+  "WorkspaceRootPath": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Infrastructure\\Migrations\\20251112172624_FixFavoriteInternshipFK.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ePraksa.Infrastructure\\Migrations\\20251112172624_FixFavoriteInternshipFK.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\projekat-epraksa\\epraksa\\backend\\epraksa.application\\modules\\technologies\\commands\\deletetechnologycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\technologies\\commands\\deletetechnologycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\projekat-epraksa\\epraksa\\backend\\epraksa.application\\modules\\technologies\\commands\\updatetechnologycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\technologies\\commands\\updatetechnologycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\projekat-epraksa\\epraksa\\backend\\epraksa.application\\modules\\technologies\\commands\\createtechnologycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\technologies\\commands\\createtechnologycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\projekat-epraksa\\epraksa\\backend\\epraksa.application\\modules\\technologies\\queries\\gettechnologybyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\technologies\\queries\\gettechnologybyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\projekat-epraksa\\epraksa\\backend\\epraksa.application\\modules\\technologies\\queries\\getalltechnologiesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\technologies\\queries\\getalltechnologiesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\projekat-epraksa\\epraksa\\backend\\epraksa.application\\modules\\technologies\\dtos\\technologydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\technologies\\dtos\\technologydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|c:\\users\\meho\\projekat-epraksa\\epraksa\\backend\\epraksa.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|solutionrelative:epraksa.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\projekat-epraksa\\epraksa\\backend\\epraksa.application\\modules\\auth\\commands\\refresh\\refreshtokencommanddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\auth\\commands\\refresh\\refreshtokencommanddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\projekat-epraksa\\epraksa\\backend\\epraksa.application\\modules\\auth\\commands\\refresh\\refreshtokencommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\auth\\commands\\refresh\\refreshtokencommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,19 +46,127 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "20251112172624_FixFavoriteInternshipFK.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Infrastructure\\Migrations\\20251112172624_FixFavoriteInternshipFK.cs",
-              "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Migrations\\20251112172624_FixFavoriteInternshipFK.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Infrastructure\\Migrations\\20251112172624_FixFavoriteInternshipFK.cs",
-              "RelativeToolTip": "ePraksa.Infrastructure\\Migrations\\20251112172624_FixFavoriteInternshipFK.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Title": "DeleteTechnologyCommand.cs",
+              "DocumentMoniker": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Commands\\DeleteTechnologyCommand.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Technologies\\Commands\\DeleteTechnologyCommand.cs",
+              "ToolTip": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Commands\\DeleteTechnologyCommand.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Technologies\\Commands\\DeleteTechnologyCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T17:26:24.178Z",
+              "WhenOpened": "2025-11-24T17:24:06.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateTechnologyCommand.cs",
+              "DocumentMoniker": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Commands\\UpdateTechnologyCommand.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Technologies\\Commands\\UpdateTechnologyCommand.cs",
+              "ToolTip": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Commands\\UpdateTechnologyCommand.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Technologies\\Commands\\UpdateTechnologyCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:23:50.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateTechnologyCommand.cs",
+              "DocumentMoniker": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Commands\\CreateTechnologyCommand.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Technologies\\Commands\\CreateTechnologyCommand.cs",
+              "ToolTip": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Commands\\CreateTechnologyCommand.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Technologies\\Commands\\CreateTechnologyCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:23:33.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetTechnologyByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Queries\\GetTechnologyByIdQuery.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Technologies\\Queries\\GetTechnologyByIdQuery.cs",
+              "ToolTip": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Queries\\GetTechnologyByIdQuery.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Technologies\\Queries\\GetTechnologyByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:22:18.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetAllTechnologiesQuery.cs",
+              "DocumentMoniker": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Queries\\GetAllTechnologiesQuery.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Technologies\\Queries\\GetAllTechnologiesQuery.cs",
+              "ToolTip": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Queries\\GetAllTechnologiesQuery.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Technologies\\Queries\\GetAllTechnologiesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:22:04.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TechnologyDto.cs",
+              "DocumentMoniker": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Dtos\\TechnologyDto.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Technologies\\Dtos\\TechnologyDto.cs",
+              "ToolTip": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Dtos\\TechnologyDto.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Technologies\\Dtos\\TechnologyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:16:31.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ePraksa.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ePraksa.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T16:20:41.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RefreshTokenCommandDto.cs",
+              "DocumentMoniker": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Auth\\Commands\\Refresh\\RefreshTokenCommandDto.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Auth\\Commands\\Refresh\\RefreshTokenCommandDto.cs",
+              "ToolTip": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Auth\\Commands\\Refresh\\RefreshTokenCommandDto.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Auth\\Commands\\Refresh\\RefreshTokenCommandDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T16:20:32.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RefreshTokenCommand.cs",
+              "DocumentMoniker": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Auth\\Commands\\Refresh\\RefreshTokenCommand.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Auth\\Commands\\Refresh\\RefreshTokenCommand.cs",
+              "ToolTip": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Application\\Modules\\Auth\\Commands\\Refresh\\RefreshTokenCommand.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Auth\\Commands\\Refresh\\RefreshTokenCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T16:20:30.922Z",
               "EditorCaption": ""
             }
           ]
