@@ -3,9 +3,7 @@ using ePraksa.Application.Modules.Technologies.Dtos;
 using MediatR;
 using Microsoft.EntityFrameworkCore;
 
-namespace ePraksa.Application.Modules.Technologies.Queries;
-
-public sealed record GetAllTechnologiesQuery : IRequest<List<TechnologyDto>>;
+namespace ePraksa.Application.Modules.Technologies.Queries.GetAll;
 
 public sealed class GetAllTechnologiesQueryHandler
     : IRequestHandler<GetAllTechnologiesQuery, List<TechnologyDto>>
@@ -30,3 +28,4 @@ public sealed class GetAllTechnologiesQueryHandler
             .ToListAsync(ct);
     }
 }
+

@@ -1,14 +1,14 @@
-﻿using ePraksa.Application.Abstractions;
-using ePraksa.Application.Common.Exceptions;
-using MediatR;
-using Microsoft.EntityFrameworkCore;
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
 
-namespace ePraksa.Application.Modules.Technologies.Commands;
 
-public sealed record DeleteTechnologyCommand(int Id) : IRequest<Unit>;
 
-public sealed class DeleteTechnologyCommandHandler
-    : IRequestHandler<DeleteTechnologyCommand, Unit>
+namespace ePraksa.Application.Modules.Technologies.Commands.Delete;
+
+public sealed class DeleteTechnologyCommandHandler : IRequestHandler<DeleteTechnologyCommand, Unit>
 {
     private readonly IAppDbContext _ctx;
 

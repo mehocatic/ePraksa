@@ -3,3 +3,10 @@
 2025-11-24 20:51:25Z | /api/auth/login | 853 ms
 2025-11-24 21:14:05Z | /api/auth/login | 739 ms
 2025-11-25 14:02:34Z | /api/auth/login | 669 ms
+2025-11-25 14:35:10Z | /api/auth/login | 1433 ms
+2025-11-25 14:36:12Z | /api/Users | 404 ms
+2025-11-25 15:27:28Z | /api/auth/login | 1367 ms
+2025-11-25 15:28:15Z | /api/Technologies/1 | 493 ms
+2025-11-25 16:42:14Z | /api/auth/login | 1372 ms
+2025-11-25 16:49:41Z | /api/auth/login | 1418 ms
+2025-11-25 16:50:34Z | /api/Users/4/update | 552 ms

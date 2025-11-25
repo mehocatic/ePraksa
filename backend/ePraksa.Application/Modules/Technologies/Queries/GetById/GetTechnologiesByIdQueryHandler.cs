@@ -4,9 +4,7 @@ using ePraksa.Application.Modules.Technologies.Dtos;
 using MediatR;
 using Microsoft.EntityFrameworkCore;
 
-namespace ePraksa.Application.Modules.Technologies.Queries;
-
-public sealed record GetTechnologyByIdQuery(int Id) : IRequest<TechnologyDto>;
+namespace ePraksa.Application.Modules.Technologies.Queries.GetById;
 
 public sealed class GetTechnologyByIdQueryHandler
     : IRequestHandler<GetTechnologyByIdQuery, TechnologyDto>
