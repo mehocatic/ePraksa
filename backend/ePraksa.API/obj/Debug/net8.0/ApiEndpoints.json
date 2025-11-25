@@ -103,7 +103,7 @@
     "Parameters": [
       {
         "Name": "command",
-        "Type": "ePraksa.Application.Modules.Technologies.Commands.CreateTechnologyCommand",
+        "Type": "ePraksa.Application.Modules.Technologies.Commands.Create.CreateTechnologyCommand",
         "IsRequired": true
       }
     ],
@@ -160,7 +160,7 @@
       },
       {
         "Name": "request",
-        "Type": "ePraksa.Application.Modules.Technologies.Commands.UpdateTechnologyCommand",
+        "Type": "ePraksa.Application.Modules.Technologies.Commands.Update.UpdateTechnologyCommand",
         "IsRequired": true
       }
     ],
@@ -202,7 +202,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.List\u00601[[ePraksa.Application.Modules.Users.Dtos.UserDto, ePraksa.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.List\u00601[[ePraksa.Application.Modules.Users.Queries.GetAll.getlAllUsersQueryDto, ePraksa.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -222,13 +222,13 @@
     "Parameters": [
       {
         "Name": "command",
-        "Type": "ePraksa.Application.Modules.Users.Commands.CreateUserCommand",
+        "Type": "ePraksa.Application.Modules.Users.Commands.CreateUser.CreateUserCommand",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "ePraksa.Application.Modules.Users.Dtos.UserDto",
+        "Type": "ePraksa.Application.Modules.Users.Commands.CreateUser.CreateUserCommandDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -254,38 +254,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "ePraksa.Application.Modules.Users.Dtos.UserDto",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
-  },
-  {
-    "ContainingType": "ePraksa.API.Controllers.UsersController",
-    "Method": "Update",
-    "RelativePath": "api/Users/{id}",
-    "HttpMethod": "PUT",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "id",
-        "Type": "System.Int32",
-        "IsRequired": true
-      },
-      {
-        "Name": "request",
-        "Type": "ePraksa.Application.Modules.Users.Commands.UpdateUserCommand",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": [
-      {
-        "Type": "ePraksa.Application.Modules.Users.Dtos.UserDto",
+        "Type": "ePraksa.Application.Modules.Users.Queries.GetById.GetUserByIdQueryDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -322,6 +291,27 @@
       {
         "Name": "id",
         "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.UsersController",
+    "Method": "Update",
+    "RelativePath": "api/Users/{id}/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "ePraksa.Application.Modules.Users.Commands.Update.UpdateUserCommand",
         "IsRequired": true
       }
     ],

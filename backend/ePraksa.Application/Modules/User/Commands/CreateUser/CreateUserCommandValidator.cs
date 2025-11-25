@@ -1,6 +1,7 @@
-﻿using FluentValidation;
+﻿using ePraksa.Application.Modules.Users.Commands.CreateUser;
+using FluentValidation;
 
-namespace ePraksa.Application.Modules.Users.Commands;
+namespace ePraksa.Application.Modules.User.Commands.CreateUser;
 
 public class CreateUserCommandValidator : AbstractValidator<CreateUserCommand>
 {

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ePraksa.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+680f9e34a9372f33d219b9d8dc835bd036a0557c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d1187da72aa0d2da3b7d65e1322a318b22d95bb9")]
 [assembly: System.Reflection.AssemblyProductAttribute("ePraksa.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ePraksa.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

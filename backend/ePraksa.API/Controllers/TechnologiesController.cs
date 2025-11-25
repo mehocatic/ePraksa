@@ -1,6 +1,9 @@
-﻿using ePraksa.Application.Modules.Technologies.Commands;
+﻿using ePraksa.Application.Modules.Technologies.Commands.Create;
+using ePraksa.Application.Modules.Technologies.Commands.Delete;
+using ePraksa.Application.Modules.Technologies.Commands.Update;
 using ePraksa.Application.Modules.Technologies.Dtos;
-using ePraksa.Application.Modules.Technologies.Queries;
+using ePraksa.Application.Modules.Technologies.Queries.GetAll;
+using ePraksa.Application.Modules.Technologies.Queries.GetById;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;

@@ -4,9 +4,7 @@ using ePraksa.Domain.Entities.Shared;
 using MediatR;
 using Microsoft.EntityFrameworkCore;
 
-namespace ePraksa.Application.Modules.Technologies.Commands;
-
-public sealed record CreateTechnologyCommand(string Name) : IRequest<TechnologyDto>;
+namespace ePraksa.Application.Modules.Technologies.Commands.Create;
 
 public sealed class CreateTechnologyCommandHandler
     : IRequestHandler<CreateTechnologyCommand, TechnologyDto>
@@ -24,7 +22,7 @@ public sealed class CreateTechnologyCommandHandler
             .AnyAsync(x => x.Name == request.Name, ct);
 
         if (exists)
-            throw new ePraksa.Application.Common.Exceptions.ePraksaConflictException(
+            throw new ePraksaConflictException(
                 "Technology already exists.");
 
         var entity = new Technology
