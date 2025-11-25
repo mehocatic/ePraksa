@@ -74,6 +74,117 @@
     ]
   },
   {
+    "ContainingType": "ePraksa.API.Controllers.InternshipsController",
+    "Method": "GetInternships",
+    "RelativePath": "api/Internships",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CompanyId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "SearchTerm",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "OnlyActive",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.InternshipsController",
+    "Method": "CreateInternship",
+    "RelativePath": "api/Internships",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "ePraksa.Application.Modules.Internships.Commands.Create.CreateInternshipCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.InternshipsController",
+    "Method": "GetInternshipById",
+    "RelativePath": "api/Internships/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.InternshipsController",
+    "Method": "UpdateInternship",
+    "RelativePath": "api/Internships/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "ePraksa.Application.Modules.Internships.Commands.UpdateInternship.UpdateInternshipCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.InternshipsController",
+    "Method": "ActivateInternship",
+    "RelativePath": "api/Internships/{id}/activate",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.InternshipsController",
+    "Method": "DisableInternship",
+    "RelativePath": "api/Internships/{id}/disable",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "ePraksa.API.Controllers.TechnologiesController",
     "Method": "GetAll",
     "RelativePath": "api/Technologies",

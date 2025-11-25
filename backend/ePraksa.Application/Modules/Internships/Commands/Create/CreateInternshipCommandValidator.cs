@@ -1,0 +1,25 @@
+﻿using FluentValidation;
+
+namespace ePraksa.Application.Modules.Internships.Commands.Create
+{
+    public class CreateInternshipCommandValidator : AbstractValidator<CreateInternshipCommand>
+    {
+        public CreateInternshipCommandValidator()
+        {
+            RuleFor(v => v.Name)
+                .NotEmpty().WithMessage("Name is required.")
+                .MaximumLength(200).WithMessage("Name must not exceed 200 characters.");
+
+            RuleFor(v => v.CompanyId)
+                .GreaterThan(0).WithMessage("A valid Company ID is required.");
+
+            RuleFor(v => v.DurationMonths)
+                .GreaterThan(0).WithMessage("Duration must be at least 1 month.");
+
+            RuleFor(v => v.DateEnd)
+                .GreaterThan(DateTime.UtcNow)
+                .When(v => v.DateEnd.HasValue)
+                .WithMessage("End date must be in the future.");
+        }
+    }
+}
