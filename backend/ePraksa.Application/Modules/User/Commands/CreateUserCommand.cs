@@ -1,8 +1,11 @@
 ﻿using ePraksa.Application.Abstractions;
+using ePraksa.Application.Common.Exceptions;
 using ePraksa.Application.Modules.Users.Dtos;
 using ePraksa.Domain.Entities.Identity;
 using MediatR;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using IdentityUser = ePraksa.Domain.Entities.Identity.User;
 
 namespace ePraksa.Application.Modules.Users.Commands;
 
@@ -12,31 +15,39 @@ public sealed record CreateUserCommand(
     string UserType
 ) : IRequest<UserDto>;
 
+
 public sealed class CreateUserCommandHandler
     : IRequestHandler<CreateUserCommand, UserDto>
 {
     private readonly IAppDbContext _ctx;
+    private readonly IPasswordHasher<IdentityUser> _hasher;
 
-    public CreateUserCommandHandler(IAppDbContext ctx)
+    public CreateUserCommandHandler(
+        IAppDbContext ctx,
+        IPasswordHasher<IdentityUser> hasher)
     {
         _ctx = ctx;
+        _hasher = hasher;
     }
 
     public async Task<UserDto> Handle(CreateUserCommand request, CancellationToken ct)
     {
-        var exists = await _ctx.Users.AnyAsync(x => x.Email == request.Email, ct);
+        // ----------- EMAIL CHECK -------------
+        var exists = await _ctx.Users
+            .AnyAsync(x => x.Email.ToLower() == request.Email.ToLower(), ct);
 
         if (exists)
-            throw new ePraksa.Application.Common.Exceptions.ePraksaConflictException(
-                "User with this email already exists.");
+            throw new ePraksaConflictException("User with this email already exists.");
 
-        var entity = new User
+        var entity = new IdentityUser
         {
-            Email = request.Email,
-            PasswordHash = Hash(request.Password), // Implement hash method!
-            UserType = request.UserType,
+            Email = request.Email.Trim(),
+            PasswordHash = _hasher.HashPassword(null!, request.Password),
+            UserType = request.UserType.Trim(),
             IsEnabled = true,
-            RegistrationDate = DateTime.UtcNow
+            RegistrationDate = DateTime.UtcNow,
+            CreatedAtUtc = DateTime.UtcNow,
+            IsDeleted = false
         };
 
         _ctx.Users.Add(entity);
@@ -50,12 +61,5 @@ public sealed class CreateUserCommandHandler
             IsEnabled = entity.IsEnabled,
             RegistrationDate = entity.RegistrationDate
         };
-    }
-
-    // You should implement a password hash method for security
-    private string Hash(string password)
-    {
-        // Example only, do not use in production!
-        return password; // Replace with real hash!
     }
 }
