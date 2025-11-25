@@ -297,9 +297,25 @@
   },
   {
     "ContainingType": "ePraksa.API.Controllers.UsersController",
-    "Method": "Delete",
-    "RelativePath": "api/Users/{id}",
-    "HttpMethod": "DELETE",
+    "Method": "Disable",
+    "RelativePath": "api/Users/{id}/disable",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.UsersController",
+    "Method": "Enable",
+    "RelativePath": "api/Users/{id}/enable",
+    "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
