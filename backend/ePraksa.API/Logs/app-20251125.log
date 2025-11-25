@@ -913,3 +913,217 @@ FluentValidation.ValidationException: Validation failed:
   Status: 200
   Duration: 60 ms
 
+[][2025-11-25 21:49:02 INF] ePraksa API started successfully.
+[][2025-11-25 21:49:03 INF] Now listening on: https://localhost:7260
+[][2025-11-25 21:49:03 INF] Now listening on: http://localhost:5177
+[][2025-11-25 21:49:03 INF] Application started. Press Ctrl+C to shut down.
+[][2025-11-25 21:49:03 INF] Hosting environment: Development
+[][2025-11-25 21:49:03 INF] Content root path: C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API
+[][2025-11-25 21:53:46 INF] ePraksa API started successfully.
+[][2025-11-25 21:53:47 INF] Now listening on: https://localhost:7260
+[][2025-11-25 21:53:47 INF] Now listening on: http://localhost:5177
+[][2025-11-25 21:53:47 INF] Application started. Press Ctrl+C to shut down.
+[][2025-11-25 21:53:47 INF] Hosting environment: Development
+[][2025-11-25 21:53:47 INF] Content root path: C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API
+[][2025-11-25 21:54:35 WRN] [SLOW REQUEST] /api/auth/login took 732 ms
+[][2025-11-25 21:54:35 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 732 ms
+  Request Body: {
+  "email": "admin@praksa.local",
+  "password": "Admin123!",
+  "fingerprint": "global"
+}
+
+[][2025-11-25 21:54:35 ERR] An unhandled exception has occurred while executing the request.
+ePraksa.Application.Common.Exceptions.ePraksaNotFoundException: Korisnik nije pronaðen ili je onemoguæen.
+   at LoginCommandHandler.Handle(LoginCommand request, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\Auth\Commands\Login\LoginCommandHandler.cs:line 13
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Login(LoginCommand command, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\AuthController.cs:line 13
+   at lambda_method7(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2025-11-25 21:54:35 ERR] Unhandled exception. Path: /api/auth/login, Method: POST, TraceId: 00-3c225adb4a6868105d7689bfa40888ce-e84e45e457bbbed6-00, User: anonymous
+ePraksa.Application.Common.Exceptions.ePraksaNotFoundException: Korisnik nije pronaðen ili je onemoguæen.
+   at LoginCommandHandler.Handle(LoginCommand request, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\Auth\Commands\Login\LoginCommandHandler.cs:line 13
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Login(LoginCommand command, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\AuthController.cs:line 13
+   at lambda_method7(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2025-11-25 21:54:44 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 399 ms
+  Request Body: {
+  "email": "admin@epraksa.local",
+  "password": "Admin123!",
+  "fingerprint": "global"
+}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlhdCI6MTc2NDEwNDA4NCwianRpIjoiMWQ0ZDEyZTU0NTBkNDE1ZDljNzM1ZmI0NWMwNTIyMjEiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjQxMDQwODQsImV4cCI6MTc2NDEwNTI4NCwiaXNzIjoiZVByYWtzYS5BcGkifQ.B5EKJtq7fjc4TTYB7PM2aa0JAYumGWz6EcEuIA64OH0","refreshToken":"8GFAlnaJHj_2yYffzMQxC0s75Emtbldt0bMKMrqRStFKxCtrS2CqeQN-nCvJsPGHtXpK1XUujMZNn8h85mPjaw","expiresAtUtc":"2025-12-09T20:54:44.0035258Z"}
+
+[][2025-11-25 21:55:45 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: POST
+  Status: 200
+  Duration: 244 ms
+  Request Body: {
+  "companyId": 0,
+  "name": "Test",
+  "description": "Testtest",
+  "durationMonths": 1,
+  "location": "Test",
+  "dateEnd": "2025-11-25T20:55:07.427Z",
+  "technologyIds": [
+    1
+  ]
+}
+
+[][2025-11-25 21:55:45 ERR] An unhandled exception has occurred while executing the request.
+FluentValidation.ValidationException: Validation failed: 
+ -- CompanyId: A valid Company ID is required. Severity: Error
+ -- DateEnd: End date must be in the future. Severity: Error
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 17
+   at ePraksa.API.Controllers.InternshipsController.CreateInternship(CreateInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\InternshipController.cs:line 50
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2025-11-25 21:55:45 ERR] Unhandled exception. Path: /api/Internships, Method: POST, TraceId: 00-581b489296d9b7388d5024f7e252ad1a-875fa9dae8dc3f69-00, User: anonymous
+FluentValidation.ValidationException: Validation failed: 
+ -- CompanyId: A valid Company ID is required. Severity: Error
+ -- DateEnd: End date must be in the future. Severity: Error
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 17
+   at ePraksa.API.Controllers.InternshipsController.CreateInternship(CreateInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\InternshipController.cs:line 50
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2025-11-25 21:56:05 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: POST
+  Status: 200
+  Duration: 98 ms
+  Request Body: {
+  "companyId": 0,
+  "name": "Test",
+  "description": "Testtest",
+  "durationMonths": 0,
+  "location": "Test",
+  "dateEnd": "2025-12-25T20:55:07.427Z",
+  "technologyIds": [
+    1
+  ]
+}
+
+[][2025-11-25 21:56:05 ERR] An unhandled exception has occurred while executing the request.
+FluentValidation.ValidationException: Validation failed: 
+ -- CompanyId: A valid Company ID is required. Severity: Error
+ -- DurationMonths: Duration must be at least 1 month. Severity: Error
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 17
+   at ePraksa.API.Controllers.InternshipsController.CreateInternship(CreateInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\InternshipController.cs:line 50
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2025-11-25 21:56:05 ERR] Unhandled exception. Path: /api/Internships, Method: POST, TraceId: 00-d4572b69f352dc49ea81c3c15c7968ad-ad30ac8727467964-00, User: anonymous
+FluentValidation.ValidationException: Validation failed: 
+ -- CompanyId: A valid Company ID is required. Severity: Error
+ -- DurationMonths: Duration must be at least 1 month. Severity: Error
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 17
+   at ePraksa.API.Controllers.InternshipsController.CreateInternship(CreateInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\InternshipController.cs:line 50
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2025-11-25 21:56:39 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 202 ms
+  Response Body: []
+
+[][2025-11-25 21:59:37 INF] HTTP Request/Response Log:
+  Path: /api/Internships/1
+  Method: GET
+  Status: 404
+  Duration: 73 ms
+  Response Body: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.5","title":"Not Found","status":404,"traceId":"00-d55d0cb5262b83ed64542b794cabd08f-0120a3563bd2a0e5-00"}
+
