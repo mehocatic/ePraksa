@@ -3,72 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\commands\\enable\\enablecompanyprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\commands\\enable\\enablecompanyprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Infrastructure\\Migrations\\20251127073623_SeedFix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ePraksa.Infrastructure\\Migrations\\20251127073623_SeedFix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\commands\\update\\updatecompanyprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\commands\\update\\updatecompanyprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.infrastructure\\database\\seeders\\dynamicdataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|solutionrelative:epraksa.infrastructure\\database\\seeders\\dynamicdataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\commands\\disable\\disablecompanyprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\commands\\disable\\disablecompanyprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.infrastructure\\epraksa.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|solutionrelative:epraksa.infrastructure\\epraksa.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\commands\\enable\\enablecompanyprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\commands\\enable\\enablecompanyprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\commands\\enable\\enablecompanyprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\commands\\enable\\enablecompanyprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\commands\\disable\\disablecompanyprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\commands\\disable\\disablecompanyprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\commands\\update\\updatecompanyprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\commands\\update\\updatecompanyprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\commands\\update\\updatecompanyprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\commands\\update\\updatecompanyprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\commands\\disable\\disablecompanyprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\commands\\disable\\disablecompanyprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\commands\\create\\createcompanyprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\commands\\create\\createcompanyprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\commands\\create\\createcompanyprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\commands\\create\\createcompanyprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\commands\\create\\createcompanyprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\commands\\create\\createcompanyprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\queries\\getbyid\\getcompanyprofilebyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\queries\\getbyid\\getcompanyprofilebyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\queries\\getbyid\\getcompanyprofilebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\queries\\getbyid\\getcompanyprofilebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\queries\\getall\\getallcompanyprofilesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\queries\\getall\\getallcompanyprofilesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\queries\\getall\\getallcompanyprofilesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\queries\\getall\\getallcompanyprofilesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.application\\modules\\companyprofiles\\dtos\\companyprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\companyprofiles\\dtos\\companyprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|c:\\users\\korisnik\\praksaapp\\epraksa\\backend\\epraksa.api\\controllers\\companyprofilescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|solutionrelative:epraksa.api\\controllers\\companyprofilescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -78,227 +26,58 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "EnableCompanyProfileCommand.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Enable\\EnableCompanyProfileCommand.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Enable\\EnableCompanyProfileCommand.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Enable\\EnableCompanyProfileCommand.cs*",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Enable\\EnableCompanyProfileCommand.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T16:56:26.682Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "EnableCompanyProfileCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Enable\\EnableCompanyProfileCommandHandler.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Enable\\EnableCompanyProfileCommandHandler.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Enable\\EnableCompanyProfileCommandHandler.cs*",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Enable\\EnableCompanyProfileCommandHandler.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Title": "20251127073623_SeedFix.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Infrastructure\\Migrations\\20251127073623_SeedFix.cs",
+              "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Migrations\\20251127073623_SeedFix.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Infrastructure\\Migrations\\20251127073623_SeedFix.cs",
+              "RelativeToolTip": "ePraksa.Infrastructure\\Migrations\\20251127073623_SeedFix.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T17:02:26.782Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "DisableCompanyProfileCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Disable\\DisableCompanyProfileCommandHandler.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Disable\\DisableCompanyProfileCommandHandler.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Disable\\DisableCompanyProfileCommandHandler.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Disable\\DisableCompanyProfileCommandHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T17:03:49.539Z",
+              "WhenOpened": "2025-11-27T07:36:23.971Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "UpdateCompanyProfileCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Update\\UpdateCompanyProfileCommandHandler.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Update\\UpdateCompanyProfileCommandHandler.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Update\\UpdateCompanyProfileCommandHandler.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Update\\UpdateCompanyProfileCommandHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Title": "DynamicDataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Infrastructure\\Database\\Seeders\\DynamicDataSeeder.cs",
+              "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Database\\Seeders\\DynamicDataSeeder.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Infrastructure\\Database\\Seeders\\DynamicDataSeeder.cs",
+              "RelativeToolTip": "ePraksa.Infrastructure\\Database\\Seeders\\DynamicDataSeeder.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwEYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T16:50:57.176Z",
+              "WhenOpened": "2025-11-27T07:18:25.387Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "EnableCompanyProfileCommandValidator.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Enable\\EnableCompanyProfileCommandValidator.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Enable\\EnableCompanyProfileCommandValidator.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Enable\\EnableCompanyProfileCommandValidator.cs*",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Enable\\EnableCompanyProfileCommandValidator.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-27T06:59:08.357Z",
+              "DocumentIndex": 2,
+              "Title": "ePraksa.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
+              "RelativeToolTip": "ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-27T07:18:19.9Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "DisableCompanyProfileCommand.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Disable\\DisableCompanyProfileCommand.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Disable\\DisableCompanyProfileCommand.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Disable\\DisableCompanyProfileCommand.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Disable\\DisableCompanyProfileCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "CompanyProfilesController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.API\\Controllers\\CompanyProfilesController.cs",
+              "RelativeDocumentMoniker": "ePraksa.API\\Controllers\\CompanyProfilesController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.API\\Controllers\\CompanyProfilesController.cs",
+              "RelativeToolTip": "ePraksa.API\\Controllers\\CompanyProfilesController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwA4AAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T17:03:13.571Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "UpdateCompanyProfileCommandValidator.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Update\\UpdateCompanyProfileCommandValidator.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Update\\UpdateCompanyProfileCommandValidator.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Update\\UpdateCompanyProfileCommandValidator.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Update\\UpdateCompanyProfileCommandValidator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T16:52:08.79Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "UpdateCompanyProfileCommand.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Update\\UpdateCompanyProfileCommand.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Update\\UpdateCompanyProfileCommand.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Update\\UpdateCompanyProfileCommand.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Update\\UpdateCompanyProfileCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T16:49:40.121Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "DisableCompanyProfileCommandValidator.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Disable\\DisableCompanyProfileCommandValidator.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Disable\\DisableCompanyProfileCommandValidator.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Disable\\DisableCompanyProfileCommandValidator.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Disable\\DisableCompanyProfileCommandValidator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-27T06:51:41.635Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "CreateCompanyProfileCommandValidator.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Create\\CreateCompanyProfileCommandValidator.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Create\\CreateCompanyProfileCommandValidator.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Create\\CreateCompanyProfileCommandValidator.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Create\\CreateCompanyProfileCommandValidator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T16:48:21.664Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "CreateCompanyProfileCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Create\\CreateCompanyProfileCommandHandler.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Create\\CreateCompanyProfileCommandHandler.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Create\\CreateCompanyProfileCommandHandler.cs*",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Create\\CreateCompanyProfileCommandHandler.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T16:47:47.06Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "CreateCompanyProfileCommand.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Create\\CreateCompanyProfileCommand.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Create\\CreateCompanyProfileCommand.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Create\\CreateCompanyProfileCommand.cs*",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Commands\\Create\\CreateCompanyProfileCommand.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T16:46:44.237Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "GetCompanyProfileByIdQueryHandler.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetById\\GetCompanyProfileByIdQueryHandler.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetById\\GetCompanyProfileByIdQueryHandler.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetById\\GetCompanyProfileByIdQueryHandler.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetById\\GetCompanyProfileByIdQueryHandler.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T17:08:30.72Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "GetCompanyProfileByIdQuery.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetById\\GetCompanyProfileByIdQuery.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetById\\GetCompanyProfileByIdQuery.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetById\\GetCompanyProfileByIdQuery.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetById\\GetCompanyProfileByIdQuery.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T17:07:36.799Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "GetAllCompanyProfilesQueryHandler.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetAll\\GetAllCompanyProfilesQueryHandler.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetAll\\GetAllCompanyProfilesQueryHandler.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetAll\\GetAllCompanyProfilesQueryHandler.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetAll\\GetAllCompanyProfilesQueryHandler.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAkwCYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T17:06:43.986Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "GetAllCompanyProfilesQuery.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetAll\\GetAllCompanyProfilesQuery.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetAll\\GetAllCompanyProfilesQuery.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetAll\\GetAllCompanyProfilesQuery.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Queries\\GetAll\\GetAllCompanyProfilesQuery.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T17:05:20.365Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "CompanyProfileDto.cs",
-              "DocumentMoniker": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Dtos\\CompanyProfileDto.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\CompanyProfiles\\Dtos\\CompanyProfileDto.cs",
-              "ToolTip": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\ePraksa.Application\\Modules\\CompanyProfiles\\Dtos\\CompanyProfileDto.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\CompanyProfiles\\Dtos\\CompanyProfileDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T16:44:54.289Z",
+              "WhenOpened": "2025-11-27T07:16:21.489Z",
               "EditorCaption": ""
             }
           ]

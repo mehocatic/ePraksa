@@ -74,6 +74,101 @@
     ]
   },
   {
+    "ContainingType": "ePraksa.API.Controllers.CompanyProfilesController",
+    "Method": "GetAll",
+    "RelativePath": "api/CompanyProfiles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.CompanyProfilesController",
+    "Method": "Create",
+    "RelativePath": "api/CompanyProfiles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "ePraksa.Application.Modules.CompanyProfiles.Commands.Create.CreateCompanyProfileCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.CompanyProfilesController",
+    "Method": "GetById",
+    "RelativePath": "api/CompanyProfiles/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.CompanyProfilesController",
+    "Method": "Update",
+    "RelativePath": "api/CompanyProfiles/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "ePraksa.Application.Modules.CompanyProfiles.Commands.Update.UpdateCompanyProfileCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.CompanyProfilesController",
+    "Method": "Disable",
+    "RelativePath": "api/CompanyProfiles/{id}/disable",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.CompanyProfilesController",
+    "Method": "Enable",
+    "RelativePath": "api/CompanyProfiles/{id}/enable",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "ePraksa.API.Controllers.InternshipsController",
     "Method": "GetInternships",
     "RelativePath": "api/Internships",
