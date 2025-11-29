@@ -1,12 +1,466 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Korisnik\\praksaApp\\ePraksa\\backend\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\queries\\getbyid\\getstudentprofilebyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\queries\\getbyid\\getstudentprofilebyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\queries\\getbyid\\getstudentprofilebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\queries\\getbyid\\getstudentprofilebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.api\\controllers\\studentprofilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|solutionrelative:epraksa.api\\controllers\\studentprofilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\update\\updatestudentprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\update\\updatestudentprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\update\\updatestudentprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\update\\updatestudentprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.api\\controllers\\technologiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|solutionrelative:epraksa.api\\controllers\\technologiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\queries\\getall\\getallstudentprofilesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\queries\\getall\\getallstudentprofilesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\queries\\getall\\getallstudentprofilesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\queries\\getall\\getallstudentprofilesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\dtos\\studentprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\dtos\\studentprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\update\\updatestudentprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\update\\updatestudentprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\delete\\deletestudentprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\delete\\deletestudentprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\delete\\deletestudentprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\delete\\deletestudentprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\delete\\deletestudentprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\delete\\deletestudentprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\create\\createstudentprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\create\\createstudentprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\create\\createstudentprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\create\\createstudentprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\create\\createstudentprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\create\\createstudentprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\technologies\\queries\\getall\\getalltechnologiesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\technologies\\queries\\getall\\getalltechnologiesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\queries\\getbyid\\getstudentprofilebyidqueryvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\queries\\getbyid\\getstudentprofilebyidqueryvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.api\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|solutionrelative:epraksa.api\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\technologies\\queries\\getall\\getalltechnologiesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\technologies\\queries\\getall\\getalltechnologiesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\technologies\\commands\\delete\\deletetechnologycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\technologies\\commands\\delete\\deletetechnologycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\technologies\\dtos\\technologydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\technologies\\dtos\\technologydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\technologies\\commands\\create\\createtechnologycommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\technologies\\commands\\create\\createtechnologycommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\technologies\\commands\\create\\createtechnologycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\technologies\\commands\\create\\createtechnologycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.domain\\entities\\students\\studentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|solutionrelative:epraksa.domain\\entities\\students\\studentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\technologies\\commands\\create\\createtechnologycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\technologies\\commands\\create\\createtechnologycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentProfileController.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.API\\Controllers\\StudentProfileController.cs",
+              "RelativeDocumentMoniker": "ePraksa.API\\Controllers\\StudentProfileController.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.API\\Controllers\\StudentProfileController.cs",
+              "RelativeToolTip": "ePraksa.API\\Controllers\\StudentProfileController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:27:52.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateStudentProfileCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommand.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommand.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommand.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:11:02.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdateStudentProfileCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandHandler.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandHandler.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:11:07.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetStudentProfileByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQuery.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQuery.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQuery.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:16:07.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetStudentProfileByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQueryHandler.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQueryHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:16:14.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TechnologiesController.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.API\\Controllers\\TechnologiesController.cs",
+              "RelativeDocumentMoniker": "ePraksa.API\\Controllers\\TechnologiesController.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.API\\Controllers\\TechnologiesController.cs",
+              "RelativeToolTip": "ePraksa.API\\Controllers\\TechnologiesController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAowEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:27:17.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetAllStudentProfilesQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetAll\\GetAllStudentProfilesQueryHandler.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetAll\\GetAllStudentProfilesQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetAll\\GetAllStudentProfilesQueryHandler.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetAll\\GetAllStudentProfilesQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:15:02.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetAllStudentProfilesQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetAll\\GetAllStudentProfilesQuery.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetAll\\GetAllStudentProfilesQuery.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetAll\\GetAllStudentProfilesQuery.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetAll\\GetAllStudentProfilesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:14:51.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentProfileDto.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Dtos\\StudentProfileDto.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Dtos\\StudentProfileDto.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Dtos\\StudentProfileDto.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Dtos\\StudentProfileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:05:32.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateStudentProfileCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandValidator.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandValidator.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandValidator.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:11:16.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DeleteStudentProfileCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Delete\\DeleteStudentProfileCommandValidator.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Delete\\DeleteStudentProfileCommandValidator.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Delete\\DeleteStudentProfileCommandValidator.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Delete\\DeleteStudentProfileCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:10:24.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DeleteStudentProfileCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Delete\\DeleteStudentProfileCommandHandler.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Delete\\DeleteStudentProfileCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Delete\\DeleteStudentProfileCommandHandler.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Delete\\DeleteStudentProfileCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:09:54.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DeleteStudentProfileCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Delete\\DeleteStudentProfileCommand.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Delete\\DeleteStudentProfileCommand.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Delete\\DeleteStudentProfileCommand.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Delete\\DeleteStudentProfileCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:09:36.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateStudentProfileCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Create\\CreateStudentProfileCommandValidator.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Create\\CreateStudentProfileCommandValidator.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Create\\CreateStudentProfileCommandValidator.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Create\\CreateStudentProfileCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:06:41.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateStudentProfileCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Create\\CreateStudentProfileCommandHandler.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Create\\CreateStudentProfileCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Create\\CreateStudentProfileCommandHandler.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Create\\CreateStudentProfileCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:08:16.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateStudentProfileCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Create\\CreateStudentProfileCommand.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Create\\CreateStudentProfileCommand.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Create\\CreateStudentProfileCommand.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Create\\CreateStudentProfileCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:07:03.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetAllTechnologiesQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Queries\\GetAll\\GetAllTechnologiesQuery.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Technologies\\Queries\\GetAll\\GetAllTechnologiesQuery.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Queries\\GetAll\\GetAllTechnologiesQuery.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Technologies\\Queries\\GetAll\\GetAllTechnologiesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:11:50.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GetStudentProfileByIdQueryValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQueryValidator.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQueryValidator.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQueryValidator.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQueryValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:16:22.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.API\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "ePraksa.API\\GlobalUsings.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.API\\GlobalUsings.cs",
+              "RelativeToolTip": "ePraksa.API\\GlobalUsings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:19:38.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GetAllTechnologiesQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Queries\\GetAll\\GetAllTechnologiesQueryHandler.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Technologies\\Queries\\GetAll\\GetAllTechnologiesQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Queries\\GetAll\\GetAllTechnologiesQueryHandler.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Technologies\\Queries\\GetAll\\GetAllTechnologiesQueryHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:11:53.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DeleteTechnologyCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Commands\\Delete\\DeleteTechnologyCommandHandler.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Technologies\\Commands\\Delete\\DeleteTechnologyCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Commands\\Delete\\DeleteTechnologyCommandHandler.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Technologies\\Commands\\Delete\\DeleteTechnologyCommandHandler.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:08:46.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TechnologyDto.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Dtos\\TechnologyDto.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Technologies\\Dtos\\TechnologyDto.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Dtos\\TechnologyDto.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Technologies\\Dtos\\TechnologyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:05:12.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateTechnologyCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Commands\\Create\\CreateTechnologyCommandValidator.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Technologies\\Commands\\Create\\CreateTechnologyCommandValidator.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Commands\\Create\\CreateTechnologyCommandValidator.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Technologies\\Commands\\Create\\CreateTechnologyCommandValidator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:01:43.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "StudentProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Students\\StudentProfile.cs",
+              "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Students\\StudentProfile.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Students\\StudentProfile.cs",
+              "RelativeToolTip": "ePraksa.Domain\\Entities\\Students\\StudentProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:59:34.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreateTechnologyCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Commands\\Create\\CreateTechnologyCommandHandler.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Technologies\\Commands\\Create\\CreateTechnologyCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Commands\\Create\\CreateTechnologyCommandHandler.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Technologies\\Commands\\Create\\CreateTechnologyCommandHandler.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:57:58.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateTechnologyCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Commands\\Create\\CreateTechnologyCommand.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Technologies\\Commands\\Create\\CreateTechnologyCommand.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\Technologies\\Commands\\Create\\CreateTechnologyCommand.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Technologies\\Commands\\Create\\CreateTechnologyCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:57:55.398Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
