@@ -4,7 +4,7 @@ using ePraksa.Domain.Entities.Students;
 using MediatR;
 using Microsoft.EntityFrameworkCore;
 
-namespace ePraksa.Application.Modules.StudentProfiles.Commands.Update;
+namespace ePraksa.Application.Modules.StudentProfile.Commands.Update;
 
 public sealed class UpdateStudentProfileCommandHandler
     : IRequestHandler<UpdateStudentProfileCommand, StudentProfileDto>

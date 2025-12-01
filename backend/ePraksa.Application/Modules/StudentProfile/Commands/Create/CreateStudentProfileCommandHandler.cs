@@ -18,7 +18,6 @@ public sealed class CreateStudentProfileCommandHandler
 
     public async Task<StudentProfileDto> Handle(CreateStudentProfileCommand request, CancellationToken ct)
     {
-        // Provjeravamo da li korisnik vec ima profil (UserId mora biti jedinstven u tabeli profila)
         var exists = await _ctx.StudentProfiles
             .AnyAsync(x => x.UserId == request.UserId, ct);
 
@@ -26,7 +25,8 @@ public sealed class CreateStudentProfileCommandHandler
             throw new ePraksaConflictException(
                 "Student profile already exists for this user.");
 
-        var entity = new StudentProfile
+      
+        var entity = new Domain.Entities.Students.StudentProfile
         {
             UserId = request.UserId,
             FirstName = request.FirstName,
@@ -36,6 +36,7 @@ public sealed class CreateStudentProfileCommandHandler
             CityId = request.CityId
         };
 
+       
         _ctx.StudentProfiles.Add(entity);
         await _ctx.SaveChangesAsync(ct);
 

@@ -15,3 +15,4 @@
 2025-11-27 07:19:41Z | /api/CompanyProfiles | 671 ms
 2025-11-27 07:30:20Z | /api/auth/login | 515 ms
 2025-11-27 07:34:12Z | /api/Internships | 537 ms
+2025-12-01 08:05:35Z | /api/auth/login | 1285 ms
