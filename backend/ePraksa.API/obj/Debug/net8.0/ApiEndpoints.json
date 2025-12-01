@@ -280,6 +280,125 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "ePraksa.API.Controllers.StudentProfilesController",
+    "Method": "GetAll",
+    "RelativePath": "api/StudentProfiles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[ePraksa.Application.Modules.StudentProfile.Dtos.StudentProfileDto, ePraksa.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.StudentProfilesController",
+    "Method": "Create",
+    "RelativePath": "api/StudentProfiles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "ePraksa.Application.Modules.StudentProfile.Commands.Create.CreateStudentProfileCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ePraksa.Application.Modules.StudentProfile.Dtos.StudentProfileDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.StudentProfilesController",
+    "Method": "GetById",
+    "RelativePath": "api/StudentProfiles/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ePraksa.Application.Modules.StudentProfile.Dtos.StudentProfileDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.StudentProfilesController",
+    "Method": "Update",
+    "RelativePath": "api/StudentProfiles/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "ePraksa.Application.Modules.StudentProfile.Commands.Update.UpdateStudentProfileCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ePraksa.Application.Modules.StudentProfile.Dtos.StudentProfileDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.StudentProfilesController",
+    "Method": "Delete",
+    "RelativePath": "api/StudentProfiles/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "ePraksa.API.Controllers.TechnologiesController",
     "Method": "GetAll",
     "RelativePath": "api/Technologies",

@@ -1,7 +1,7 @@
 ﻿using ePraksa.Application.Modules.StudentProfile.Dtos;
 using MediatR;
 
-namespace ePraksa.Application.Modules.StudentProfiles.Commands.Update;
+namespace ePraksa.Application.Modules.StudentProfile.Commands.Update;
 
 public sealed record UpdateStudentProfileCommand(
     int Id,

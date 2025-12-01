@@ -4,7 +4,7 @@ using ePraksa.Application.Modules.StudentProfile.Dtos;
 using ePraksa.Application.Modules.StudentProfile.Queries.GetAll;
 using ePraksa.Application.Modules.StudentProfile.Queries.GetById;
 
-using ePraksa.Application.Modules.StudentProfiles.Commands.Update;
+using ePraksa.Application.Modules.StudentProfile.Commands.Update;
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
 
