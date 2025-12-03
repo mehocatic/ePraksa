@@ -16,3 +16,5 @@
 2025-11-27 07:30:20Z | /api/auth/login | 515 ms
 2025-11-27 07:34:12Z | /api/Internships | 537 ms
 2025-12-01 08:05:35Z | /api/auth/login | 1285 ms
+2025-12-02 18:16:27Z | /api/auth/login | 487 ms
+2025-12-03 14:30:55Z | /api/auth/login | 635 ms

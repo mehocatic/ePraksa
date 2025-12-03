@@ -19,12 +19,13 @@ public sealed class GetStudentProfileByIdQueryHandler
     public async Task<StudentProfileDto> Handle(GetStudentProfileByIdQuery request, CancellationToken ct)
     {
         var entity = await _ctx.StudentProfiles
-            .AsNoTracking()
-            .FirstOrDefaultAsync(x => x.Id == request.Id, ct);
+                .Include(x => x.User)
+                .Include(x => x.City)
+                .FirstOrDefaultAsync(x => x.Id == request.Id && !x.IsDeleted, ct);
 
-        if (entity is null)
-            throw new ePraksaNotFoundException(
-                "Student profile not found.");
+        if (entity == null)
+            throw new ePraksaNotFoundException("Student profile not found.");
+
 
         return new StudentProfileDto
         {

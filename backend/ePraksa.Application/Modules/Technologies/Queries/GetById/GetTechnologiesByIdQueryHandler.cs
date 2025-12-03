@@ -19,10 +19,9 @@ public sealed class GetTechnologyByIdQueryHandler
     public async Task<TechnologyDto> Handle(GetTechnologyByIdQuery request, CancellationToken ct)
     {
         var entity = await _ctx.Technologies
-            .AsNoTracking()
-            .FirstOrDefaultAsync(x => x.Id == request.Id, ct);
+    .FirstOrDefaultAsync(x => x.Id == request.Id && !x.IsDeleted, ct);
 
-        if (entity is null)
+        if (entity == null)
             throw new ePraksaNotFoundException("Technology not found.");
 
         return new TechnologyDto

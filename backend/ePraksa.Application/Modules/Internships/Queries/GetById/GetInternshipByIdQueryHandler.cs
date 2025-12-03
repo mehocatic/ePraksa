@@ -16,7 +16,16 @@ namespace ePraksa.Application.Internships.Queries.GetInternshipById
 
         public async Task<InternshipDto?> Handle(GetInternshipByIdQuery request, CancellationToken cancellationToken)
         {
-         
+
+            var entity = await _context.Internships
+                .Include(x => x.Company)
+                .Include(x => x.InternshipTechnologies)
+                .ThenInclude(it => it.Technology)
+                .FirstOrDefaultAsync(x => x.Id == request.Id && !x.IsDeleted, cancellationToken);
+
+            if (entity == null)
+                throw new ePraksaNotFoundException("Internship not found.");
+
             var dto = await _context.Internships
                 .AsNoTracking()
                 .Where(x => x.Id == request.Id)

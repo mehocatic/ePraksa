@@ -34,5 +34,7 @@ public sealed class GetAllCompanyProfilesQueryHandler
                 UserEmail = x.User.Email
             })
             .ToListAsync(ct);
+
     }
+
 }

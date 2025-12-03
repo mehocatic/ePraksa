@@ -1,9 +1,7 @@
-﻿using ePraksa.Application.Modules.Internships.Commands.Enable;
-
-using ePraksa.Application.Internships.Queries.GetInternshipById;
+﻿using ePraksa.Application.Internships.Queries.GetInternshipById;
 using ePraksa.Application.Internships.Queries.GetInternships;
 using ePraksa.Application.Modules.Internships.Commands.Create;
-using ePraksa.Application.Modules.Internships.Commands.Disable;
+using ePraksa.Application.Modules.Internships.Commands.Delete;
 using ePraksa.Application.Modules.Internships.Commands.UpdateInternship;
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
@@ -66,19 +64,10 @@ namespace ePraksa.API.Controllers
             return NoContent(); 
         }
 
-        // PATCH: api/internships/5/disable (Soft Delete)
-        [HttpPatch("{id}/disable")]
-        public async Task<IActionResult> DisableInternship(int id)
+        [HttpDelete("{id:int}")]
+        public async Task<IActionResult> Delete(int id, CancellationToken ct)
         {
-            await _sender.Send(new DisableInternshipCommand(id));
-            return NoContent();
-        }
-
-        // PATCH: api/internships/5/activate (Reactivate)
-        [HttpPatch("{id}/activate")]
-        public async Task<IActionResult> ActivateInternship(int id)
-        {
-            await _sender.Send(new EnableInternshipCommand(id));
+            await _sender.Send(new DeleteInternshipCommand(id), ct);
             return NoContent();
         }
     }

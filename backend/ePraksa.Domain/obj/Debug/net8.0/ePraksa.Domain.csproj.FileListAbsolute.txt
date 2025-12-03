@@ -11,19 +11,6 @@ C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePra
 C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\refint\ePraksa.Domain.dll
 C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.pdb
 C:\Users\Korisnik\praksaApp\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ref\ePraksa.Domain.dll
-C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\bin\Debug\net8.0\ePraksa.Domain.deps.json
-C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\bin\Debug\net8.0\ePraksa.Domain.dll
-C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\bin\Debug\net8.0\ePraksa.Domain.pdb
-C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.csproj.AssemblyReference.cache
-C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.AssemblyInfoInputs.cache
-C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.AssemblyInfo.cs
-C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.csproj.CoreCompileInputs.cache
-C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.sourcelink.json
-C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.dll
-C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\refint\ePraksa.Domain.dll
-C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.pdb
-C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ref\ePraksa.Domain.dll
 C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Domain\bin\Debug\net8.0\ePraksa.Domain.deps.json
 C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Domain\bin\Debug\net8.0\ePraksa.Domain.dll
 C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Domain\bin\Debug\net8.0\ePraksa.Domain.pdb
@@ -37,3 +24,16 @@ C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Domain\obj\Debug\
 C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\refint\ePraksa.Domain.dll
 C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.pdb
 C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ref\ePraksa.Domain.dll
+C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\bin\Debug\net8.0\ePraksa.Domain.deps.json
+C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\bin\Debug\net8.0\ePraksa.Domain.dll
+C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\bin\Debug\net8.0\ePraksa.Domain.pdb
+C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.csproj.AssemblyReference.cache
+C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.AssemblyInfoInputs.cache
+C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.AssemblyInfo.cs
+C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.csproj.CoreCompileInputs.cache
+C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.sourcelink.json
+C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.dll
+C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\refint\ePraksa.Domain.dll
+C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.pdb
+C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ref\ePraksa.Domain.dll

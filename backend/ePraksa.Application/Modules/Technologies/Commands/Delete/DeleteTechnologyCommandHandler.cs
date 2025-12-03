@@ -20,12 +20,14 @@ public sealed class DeleteTechnologyCommandHandler : IRequestHandler<DeleteTechn
     public async Task<Unit> Handle(DeleteTechnologyCommand request, CancellationToken ct)
     {
         var entity = await _ctx.Technologies
-            .FirstOrDefaultAsync(x => x.Id == request.Id, ct);
+            .FirstOrDefaultAsync(x => x.Id == request.Id && !x.IsDeleted, ct);
 
-        if (entity is null)
+        if (entity == null)
             throw new ePraksaNotFoundException("Technology not found.");
 
-        _ctx.Technologies.Remove(entity);
+        entity.IsDeleted = true;
+        entity.ModifiedAtUtc = DateTime.UtcNow;
+
         await _ctx.SaveChangesAsync(ct);
 
         return Unit.Value;
