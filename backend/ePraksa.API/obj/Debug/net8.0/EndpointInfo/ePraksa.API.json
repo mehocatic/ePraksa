@@ -234,33 +234,8 @@
             "description": "OK"
           }
         }
-      }
-    },
-    "/api/CompanyProfiles/{id}/disable": {
-      "post": {
-        "tags": [
-          "CompanyProfiles"
-        ],
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK"
-          }
-        }
-      }
-    },
-    "/api/CompanyProfiles/{id}/enable": {
-      "post": {
+      },
+      "delete": {
         "tags": [
           "CompanyProfiles"
         ],
@@ -408,33 +383,8 @@
             "description": "OK"
           }
         }
-      }
-    },
-    "/api/Internships/{id}/disable": {
-      "patch": {
-        "tags": [
-          "Internships"
-        ],
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK"
-          }
-        }
-      }
-    },
-    "/api/Internships/{id}/activate": {
-      "patch": {
+      },
+      "delete": {
         "tags": [
           "Internships"
         ],

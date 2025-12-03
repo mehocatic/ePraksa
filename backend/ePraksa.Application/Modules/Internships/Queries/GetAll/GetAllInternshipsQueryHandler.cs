@@ -16,13 +16,14 @@ namespace ePraksa.Application.Internships.Queries.GetInternships
 
         public async Task<List<InternshipDto>> Handle(GetAllInternshipsQuery request, CancellationToken cancellationToken)
         {
-          
+
             var query = _context.Internships
-                .Include(x => x.Company)
-                .Include(x => x.InternshipTechnologies)
-                    .ThenInclude(it => it.Technology)
-                .AsNoTracking() 
-                .AsQueryable();
+            .Where(x => !x.IsDeleted) // soft delete filter
+            .Include(x => x.Company)
+            .Include(x => x.InternshipTechnologies)
+                .ThenInclude(it => it.Technology)
+            .AsNoTracking()
+            .AsQueryable();
 
             if (request.OnlyActive)
             {

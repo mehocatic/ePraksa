@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ePraksa.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1846ac2c5f63f5171ad96aa05c3d7f4ade561991")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+35e93d148bf12754d2de66afd1484c76d34a3aed")]
 [assembly: System.Reflection.AssemblyProductAttribute("ePraksa.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ePraksa.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

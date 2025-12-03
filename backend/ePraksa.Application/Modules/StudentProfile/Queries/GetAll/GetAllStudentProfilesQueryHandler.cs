@@ -18,18 +18,20 @@ public sealed class GetAllStudentProfilesQueryHandler
     public async Task<List<StudentProfileDto>> Handle(GetAllStudentProfilesQuery request, CancellationToken ct)
     {
         return await _ctx.StudentProfiles
-            .AsNoTracking()
-            .OrderBy(x => x.LastName) // Sortiranje po prezimenu npr.
-            .Select(x => new StudentProfileDto
-            {
-                Id = x.Id,
-                UserId = x.UserId,
-                FirstName = x.FirstName,
-                LastName = x.LastName,
-                BirthDate = x.BirthDate,
-                Faculty = x.Faculty,
-                CityId = x.CityId
-            })
-            .ToListAsync(ct);
+     .Where(x => !x.IsDeleted)       // <- important
+     .Include(x => x.User)
+     .Include(x => x.City)
+     .AsNoTracking()
+     .Select(x => new StudentProfileDto
+     {
+         Id = x.Id,
+         UserId = x.UserId,
+         FirstName = x.FirstName,
+         LastName = x.LastName,
+         BirthDate = x.BirthDate,
+         Faculty = x.Faculty,
+         CityId = x.CityId,
+     })
+     .ToListAsync(ct);
     }
 }

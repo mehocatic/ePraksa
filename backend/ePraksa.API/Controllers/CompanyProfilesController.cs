@@ -1,6 +1,5 @@
 ﻿using ePraksa.Application.Modules.CompanyProfiles.Commands.Create;
-using ePraksa.Application.Modules.CompanyProfiles.Commands.Disable;
-using ePraksa.Application.Modules.CompanyProfiles.Commands.Enable;
+using ePraksa.Application.Modules.CompanyProfiles.Commands.Delete;
 using ePraksa.Application.Modules.CompanyProfiles.Commands.Update;
 using ePraksa.Application.Modules.CompanyProfiles.Queries.GetAll;
 using ePraksa.Application.Modules.CompanyProfiles.Queries.GetById;
@@ -57,20 +56,12 @@ namespace ePraksa.API.Controllers
             return NoContent();
         }
 
-        // POST api/companyprofiles/{id}/disable
-        [HttpPost("{id}/disable")]
-        public async Task<IActionResult> Disable(int id)
+        [HttpDelete("{id:int}")]
+        public async Task<IActionResult> Delete(int id, CancellationToken ct)
         {
-            await _mediator.Send(new DisableCompanyProfileCommand(id));
+            await _mediator.Send(new DeleteCompanyProfileCommand(id), ct);
             return NoContent();
         }
 
-        // POST api/companyprofiles/{id}/enable
-        [HttpPost("{id}/enable")]
-        public async Task<IActionResult> Enable(int id)
-        {
-            await _mediator.Send(new EnableCompanyProfileCommand(id));
-            return NoContent();
-        }
     }
 }

@@ -18,14 +18,15 @@ public sealed class GetAllTechnologiesQueryHandler
     public async Task<List<TechnologyDto>> Handle(GetAllTechnologiesQuery request, CancellationToken ct)
     {
         return await _ctx.Technologies
-            .AsNoTracking()
-            .OrderBy(x => x.Name)
-            .Select(x => new TechnologyDto
-            {
-                Id = x.Id,
-                Name = x.Name
-            })
-            .ToListAsync(ct);
+             .Where(x => !x.IsDeleted)
+             .AsNoTracking()
+             .Select(x => new TechnologyDto
+             {
+                 Id = x.Id,
+                 Name = x.Name
+             })
+             .ToListAsync(ct);
+
     }
 }
 

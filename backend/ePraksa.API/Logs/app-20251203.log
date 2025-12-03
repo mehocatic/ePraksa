@@ -1,0 +1,497 @@
+[][2025-12-03 15:30:15 INF] ePraksa API started successfully.
+[][2025-12-03 15:30:16 INF] Now listening on: https://localhost:7260
+[][2025-12-03 15:30:16 INF] Now listening on: http://localhost:5177
+[][2025-12-03 15:30:16 INF] Application started. Press Ctrl+C to shut down.
+[][2025-12-03 15:30:16 INF] Hosting environment: Development
+[][2025-12-03 15:30:16 INF] Content root path: C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.API
+[][2025-12-03 15:30:55 WRN] [SLOW REQUEST] /api/auth/login took 635 ms
+[][2025-12-03 15:30:55 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 635 ms
+  Request Body: {
+  "email": "student@epraksa.local",
+  "password": "Student123!"
+}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoic3R1ZGVudEBlcHJha3NhLmxvY2FsIiwiaWF0IjoxNzY0NzcyMjU0LCJqdGkiOiJjMmFjOTNlZDEzYjY0ODY0YmI2YjM2ZTdiYjQ2YzRkMiIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2NDc3MjI1NCwiZXhwIjoxNzY0NzczNDU0LCJpc3MiOiJlUHJha3NhLkFwaSJ9.UT9GE7ooysvOFVesep8UhP6nGSAbnb1lPPrr2SOJwR0","refreshToken":"xxMgO2csMXt8wCcF509RAJh16dBYncD8XPt01AFx6JQqMd0Uyd-pMSeXs6JswBZbWgHE_BQR_5PQLf09H-2Hdw","expiresAtUtc":"2025-12-17T14:30:54.903064Z"}
+
+[][2025-12-03 15:31:27 INF] HTTP Request/Response Log:
+  Path: /api/Users
+  Method: POST
+  Status: 401
+  Duration: 70 ms
+  Request Body: {
+  "email": "amilatabakovic1@gmail.com",
+  "password": "tabakovic",
+  "userType": "student"
+}
+
+[][2025-12-03 15:34:13 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 129 ms
+  Request Body: {
+  "email": "admin@epraksa.local",
+  "password": "Admin123!"
+}
+
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlhdCI6MTc2NDc3MjQ1MywianRpIjoiMTI2OGEwZTgyMTQyNGFmZDg2YjViYzA4ODhlN2E5YjgiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjQ3NzI0NTMsImV4cCI6MTc2NDc3MzY1MywiaXNzIjoiZVByYWtzYS5BcGkifQ.BsL9VCvzX8uXI1J2DNY8h_4m9zuDlfcdpqWxFWxC7qU","refreshToken":"1ghdJVdu1oo90deKvliYprdSr8OnDyJmHL0YpKUQYElf6rEHeL6ssN_hh1Kx0Fh3C5Y8HoqQHEtC4pei4-IkZA","expiresAtUtc":"2025-12-17T14:34:13.9473099Z"}
+
+[][2025-12-03 15:35:04 INF] HTTP Request/Response Log:
+  Path: /api/Users
+  Method: POST
+  Status: 200
+  Duration: 135 ms
+  Request Body: {
+  "email": "probni_amilatabakovic1@gmail.com",
+  "password": "tabakovic",
+  "userType": "student"
+}
+  Response Body: {"id":1007,"email":"probni_amilatabakovic1@gmail.com","userType":"student"}
+
+[][2025-12-03 15:35:24 INF] HTTP Request/Response Log:
+  Path: /api/Users/1007
+  Method: GET
+  Status: 200
+  Duration: 44 ms
+  Response Body: {"id":1007,"email":"probni_amilatabakovic1@gmail.com","userType":"student","isEnabled":true,"registrationDate":"2025-12-03T14:35:04.0237701"}
+
+[][2025-12-03 15:35:30 INF] HTTP Request/Response Log:
+  Path: /api/Users
+  Method: GET
+  Status: 200
+  Duration: 39 ms
+  Response Body: [{"id":1007,"email":"probni_amilatabakovic1@gmail.com","userType":"student","isEnabled":true},{"id":8,"email":"student1@epraksa.ba","userType":"student","isEnabled":false},{"id":7,"email":"amila@epraksa.local","userType":"admin","isEnabled":true},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2025-12-03 15:36:08 INF] HTTP Request/Response Log:
+  Path: /api/Users/1007/update
+  Method: PUT
+  Status: 204
+  Duration: 67 ms
+  Request Body: {
+  "id": 1007,
+  "email": "amilatabakovic1@gmail.com",
+  "userType": "student"
+}
+
+[][2025-12-03 15:36:14 INF] HTTP Request/Response Log:
+  Path: /api/Users
+  Method: GET
+  Status: 200
+  Duration: 7 ms
+  Response Body: [{"id":1007,"email":"amilatabakovic1@gmail.com","userType":"student","isEnabled":true},{"id":8,"email":"student1@epraksa.ba","userType":"student","isEnabled":false},{"id":7,"email":"amila@epraksa.local","userType":"admin","isEnabled":true},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2025-12-03 15:36:39 INF] HTTP Request/Response Log:
+  Path: /api/Technologies
+  Method: POST
+  Status: 200
+  Duration: 44 ms
+  Request Body: {
+  "name": "Azure DevOps"
+}
+  Response Body: {"id":1002,"name":"Azure DevOps"}
+
+[][2025-12-03 15:36:49 INF] HTTP Request/Response Log:
+  Path: /api/Technologies/1002
+  Method: GET
+  Status: 200
+  Duration: 18 ms
+  Response Body: {"id":1002,"name":"Azure DevOps"}
+
+[][2025-12-03 15:37:00 INF] HTTP Request/Response Log:
+  Path: /api/Technologies/1002
+  Method: DELETE
+  Status: 204
+  Duration: 23 ms
+
+[][2025-12-03 15:37:09 INF] HTTP Request/Response Log:
+  Path: /api/Technologies
+  Method: GET
+  Status: 200
+  Duration: 16 ms
+  Response Body: [{"id":1,"name":"SQL"}]
+
+[][2025-12-03 15:37:23 INF] HTTP Request/Response Log:
+  Path: /api/Technologies
+  Method: POST
+  Status: 200
+  Duration: 8 ms
+  Request Body: {
+  "name": "Azure"
+}
+  Response Body: {"id":1003,"name":"Azure"}
+
+[][2025-12-03 15:37:26 INF] HTTP Request/Response Log:
+  Path: /api/Technologies
+  Method: GET
+  Status: 200
+  Duration: 5 ms
+  Response Body: [{"id":1,"name":"SQL"},{"id":1003,"name":"Azure"}]
+
+[][2025-12-03 15:37:38 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: GET
+  Status: 200
+  Duration: 33 ms
+  Response Body: []
+
+[][2025-12-03 15:38:14 ERR] An exception occurred in the database while saving changes for context type 'ePraksa.Infrastructure.Database.DatabaseContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_student_profile_user_user_id". The conflict occurred in database "ePraksav2", table "dbo.user", column 'user_id'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.ReadAsyncExecute(Task task, Object state)
+   at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+ClientConnectionId:c2c4bb61-a204-4bce-9f94-9d39e65fa69b
+Error Number:547,State:0,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_student_profile_user_user_id". The conflict occurred in database "ePraksav2", table "dbo.user", column 'user_id'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.ReadAsyncExecute(Task task, Object state)
+   at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+ClientConnectionId:c2c4bb61-a204-4bce-9f94-9d39e65fa69b
+Error Number:547,State:0,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+[][2025-12-03 15:38:14 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: POST
+  Status: 200
+  Duration: 340 ms
+  Request Body: {
+  "userId": 1001,
+  "firstName": "Amila",
+  "lastName": "Tabakovic",
+  "birthDate": "2003-12-03T14:37:44.095Z",
+  "faculty": "UNSA elektro",
+  "cityId": 1
+}
+
+[][2025-12-03 15:38:14 ERR] An unhandled exception has occurred while executing the request.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_student_profile_user_user_id". The conflict occurred in database "ePraksav2", table "dbo.user", column 'user_id'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.ReadAsyncExecute(Task task, Object state)
+   at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+ClientConnectionId:c2c4bb61-a204-4bce-9f94-9d39e65fa69b
+Error Number:547,State:0,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at ePraksa.Application.Modules.StudentProfile.Commands.Create.CreateStudentProfileCommandHandler.Handle(CreateStudentProfileCommand request, CancellationToken ct) in C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Application\Modules\StudentProfile\Commands\Create\CreateStudentProfileCommandHandler.cs:line 41
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.StudentProfilesController.Create(CreateStudentProfileCommand command, CancellationToken ct) in C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.API\Controllers\StudentProfileController.cs:line 44
+   at lambda_method440(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2025-12-03 15:38:14 ERR] Unhandled exception. Path: /api/StudentProfiles, Method: POST, TraceId: 00-03d34d01fa3080f90baec6850b52c6d8-eeff7065859d9703-00, User: anonymous
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_student_profile_user_user_id". The conflict occurred in database "ePraksav2", table "dbo.user", column 'user_id'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.ReadAsyncExecute(Task task, Object state)
+   at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+ClientConnectionId:c2c4bb61-a204-4bce-9f94-9d39e65fa69b
+Error Number:547,State:0,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at ePraksa.Application.Modules.StudentProfile.Commands.Create.CreateStudentProfileCommandHandler.Handle(CreateStudentProfileCommand request, CancellationToken ct) in C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Application\Modules\StudentProfile\Commands\Create\CreateStudentProfileCommandHandler.cs:line 41
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.StudentProfilesController.Create(CreateStudentProfileCommand command, CancellationToken ct) in C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.API\Controllers\StudentProfileController.cs:line 44
+   at lambda_method440(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2025-12-03 15:42:02 INF] HTTP Request/Response Log:
+  Path: /api/Users
+  Method: GET
+  Status: 200
+  Duration: 13 ms
+  Response Body: [{"id":1007,"email":"amilatabakovic1@gmail.com","userType":"student","isEnabled":true},{"id":8,"email":"student1@epraksa.ba","userType":"student","isEnabled":false},{"id":7,"email":"amila@epraksa.local","userType":"admin","isEnabled":true},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2025-12-03 15:42:13 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: POST
+  Status: 200
+  Duration: 44 ms
+  Request Body: {
+  "userId": 1007,
+  "firstName": "Amila",
+  "lastName": "Tabakovic",
+  "birthDate": "2003-12-03T14:37:44.095Z",
+  "faculty": "UNSA elektro",
+  "cityId": 1
+}
+  Response Body: {"id":2,"userId":1007,"firstName":"Amila","lastName":"Tabakovic","birthDate":"2003-12-03T14:37:44.095Z","faculty":"UNSA elektro","cityId":1}
+
+[][2025-12-03 15:42:21 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: GET
+  Status: 200
+  Duration: 7 ms
+  Response Body: [{"id":2,"userId":1007,"firstName":"Amila","lastName":"Tabakovic","birthDate":"2003-12-03T14:37:44.095","faculty":"UNSA elektro","cityId":1}]
+
+[][2025-12-03 15:42:53 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles/2
+  Method: PUT
+  Status: 200
+  Duration: 77 ms
+  Request Body: {
+  "id": 2,
+  "firstName": "Amila",
+  "lastName": "tabakovic Catic",
+  "birthDate": "2003-12-03T14:42:29.265Z",
+  "faculty": "UNSA Elektro",
+  "cityId": 1
+}
+  Response Body: {"id":2,"userId":1007,"firstName":"Amila","lastName":"tabakovic Catic","birthDate":"2003-12-03T14:42:29.265Z","faculty":"UNSA Elektro","cityId":1}
+
+[][2025-12-03 15:43:00 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: GET
+  Status: 200
+  Duration: 19 ms
+  Response Body: [{"id":2,"userId":1007,"firstName":"Amila","lastName":"tabakovic Catic","birthDate":"2003-12-03T14:42:29.265","faculty":"UNSA Elektro","cityId":1}]
+
+[][2025-12-03 15:44:07 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: POST
+  Status: 200
+  Duration: 126 ms
+  Request Body: {
+  "userId": 1007,
+  "name": "mijjki",
+  "description": "mijjki doo",
+  "website": "mijjki.ba",
+  "cityId": 1
+}
+  Response Body: {"id":1,"name":"mijjki","description":"mijjki doo","website":"mijjki.ba","cityId":1,"cityName":"Sarajevo","userId":1007,"userEmail":"amilatabakovic1@gmail.com"}
+
+[][2025-12-03 15:44:57 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: POST
+  Status: 201
+  Duration: 204 ms
+  Request Body: {
+  "companyId": 1,
+  "name": "Backend Developer",
+  "description": "Junior",
+  "durationMonths": 1,
+  "location": "Bihac",
+  "dateEnd": "2026-01-03T14:43:10.408Z",
+  "technologyIds": [
+    2,3
+  ]
+}
+  Response Body: 1
+
+[][2025-12-03 15:45:15 INF] HTTP Request/Response Log:
+  Path: /api/Internships/1
+  Method: DELETE
+  Status: 204
+  Duration: 29 ms
+
+[][2025-12-03 15:45:20 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 78 ms
+  Response Body: []
+
+[][2025-12-03 15:45:48 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles/1
+  Method: PUT
+  Status: 204
+  Duration: 35 ms
+  Request Body: {
+  "id": 1,
+  "name": "MIJJKI",
+  "description": "mijjki dd",
+  "website": "mijjki.com",
+  "cityId": 1
+}
+
+[][2025-12-03 15:45:55 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles/1
+  Method: GET
+  Status: 200
+  Duration: 34 ms
+  Response Body: {"id":1,"name":"MIJJKI","description":"mijjki dd","website":"mijjki.com","cityId":1,"cityName":"Sarajevo","userId":1007,"userEmail":"amilatabakovic1@gmail.com"}
+
+[][2025-12-03 15:45:59 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 16 ms
+  Response Body: [{"id":1,"name":"MIJJKI","description":"mijjki dd","website":"mijjki.com","cityId":1,"cityName":"Sarajevo","userId":1007,"userEmail":"amilatabakovic1@gmail.com"}]
+
+[][2025-12-03 15:46:08 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles/1
+  Method: DELETE
+  Status: 204
+  Duration: 27 ms
+
+[][2025-12-03 15:46:12 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 6 ms
+  Response Body: []
+
+[][2025-12-03 15:46:23 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: GET
+  Status: 200
+  Duration: 5 ms
+  Response Body: [{"id":2,"userId":1007,"firstName":"Amila","lastName":"tabakovic Catic","birthDate":"2003-12-03T14:42:29.265","faculty":"UNSA Elektro","cityId":1}]
+
+[][2025-12-03 15:46:30 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles/2
+  Method: DELETE
+  Status: 204
+  Duration: 28 ms
+
+[][2025-12-03 15:46:35 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: GET
+  Status: 200
+  Duration: 4 ms
+  Response Body: []
+
+[][2025-12-03 15:46:40 INF] HTTP Request/Response Log:
+  Path: /api/Technologies
+  Method: GET
+  Status: 200
+  Duration: 5 ms
+  Response Body: [{"id":1,"name":"SQL"},{"id":1003,"name":"Azure"}]
+
+[][2025-12-03 15:46:52 INF] HTTP Request/Response Log:
+  Path: /api/Technologies/1003
+  Method: DELETE
+  Status: 204
+  Duration: 16 ms
+
+[][2025-12-03 15:46:55 INF] HTTP Request/Response Log:
+  Path: /api/Technologies
+  Method: GET
+  Status: 200
+  Duration: 3 ms
+  Response Body: [{"id":1,"name":"SQL"}]
+
+[][2025-12-03 15:47:06 INF] HTTP Request/Response Log:
+  Path: /api/Technologies
+  Method: POST
+  Status: 200
+  Duration: 10 ms
+  Request Body: {
+  "name": "Azure Dev"
+}
+  Response Body: {"id":1004,"name":"Azure Dev"}
+
+[][2025-12-03 15:47:10 INF] HTTP Request/Response Log:
+  Path: /api/Technologies
+  Method: GET
+  Status: 200
+  Duration: 4 ms
+  Response Body: [{"id":1,"name":"SQL"},{"id":1004,"name":"Azure Dev"}]
+
