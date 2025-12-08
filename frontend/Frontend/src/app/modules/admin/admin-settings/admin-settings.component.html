@@ -1,0 +1,7 @@
+<h2>Users (test)</h2>
+
+<div *ngIf="isLoading">Loading...</div>
+
+<pre *ngIf="!isLoading">
+  {{ users | json }}
+</pre>

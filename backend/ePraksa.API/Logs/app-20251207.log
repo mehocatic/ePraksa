@@ -1,0 +1,289 @@
+[][2025-12-07 13:50:33 INF] ePraksa API started successfully.
+[][2025-12-07 13:50:33 INF] Now listening on: https://localhost:7260
+[][2025-12-07 13:50:33 INF] Now listening on: http://localhost:5177
+[][2025-12-07 13:50:33 INF] Application started. Press Ctrl+C to shut down.
+[][2025-12-07 13:50:33 INF] Hosting environment: Development
+[][2025-12-07 13:50:33 INF] Content root path: C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API
+[][2025-12-07 13:59:21 INF] ePraksa API started successfully.
+[][2025-12-07 13:59:21 INF] Now listening on: https://localhost:7260
+[][2025-12-07 13:59:21 INF] Now listening on: http://localhost:5177
+[][2025-12-07 13:59:21 INF] Application started. Press Ctrl+C to shut down.
+[][2025-12-07 13:59:21 INF] Hosting environment: Development
+[][2025-12-07 13:59:21 INF] Content root path: C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API
+[][2025-12-07 13:59:27 INF] ePraksa API started successfully.
+[][2025-12-07 13:59:27 INF] Now listening on: https://localhost:7260
+[][2025-12-07 13:59:27 INF] Now listening on: http://localhost:5177
+[][2025-12-07 13:59:27 INF] Application started. Press Ctrl+C to shut down.
+[][2025-12-07 13:59:27 INF] Hosting environment: Development
+[][2025-12-07 13:59:27 INF] Content root path: C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API
+[][2025-12-07 15:42:52 INF] ePraksa API started successfully.
+[][2025-12-07 15:42:52 INF] Now listening on: https://localhost:7260
+[][2025-12-07 15:42:52 INF] Now listening on: http://localhost:5177
+[][2025-12-07 15:42:52 INF] Application started. Press Ctrl+C to shut down.
+[][2025-12-07 15:42:52 INF] Hosting environment: Development
+[][2025-12-07 15:42:52 INF] Content root path: C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API
+[][2025-12-07 15:49:44 INF] ePraksa API started successfully.
+[][2025-12-07 15:49:45 INF] Now listening on: https://localhost:7260
+[][2025-12-07 15:49:45 INF] Now listening on: http://localhost:5177
+[][2025-12-07 15:49:45 INF] Application started. Press Ctrl+C to shut down.
+[][2025-12-07 15:49:45 INF] Hosting environment: Development
+[][2025-12-07 15:49:45 INF] Content root path: C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API
+[][2025-12-07 15:53:57 WRN] [SLOW REQUEST] /api/auth/login took 1006 ms
+[][2025-12-07 15:53:57 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 1006 ms
+  Request Body: {
+  "email": "admin@epraksa.local",
+  "password": "Admin123!",
+  "fingerprint": "global"
+}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlhdCI6MTc2NTExOTIzNywianRpIjoiOThiOTc4OWE4Y2E3NDU3Zjk1M2U3ODAyMzA5OGZiMGEiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjUxMTkyMzcsImV4cCI6MTc2NTEyMDQzNywiaXNzIjoiZVByYWtzYS5BcGkifQ.ISDAc_bf7ZD50eAdoFhOgBeXkSyLx4IViv6d8a6kTEY","refreshToken":"f-NFEe_-xJCvSYEnaJNJLcvI7VRdJTotvfTBD-1S3WEke2enCxqtn48mOLzMa8QXpEWWioPje3XW_RO2WJuRdw","expiresAtUtc":"2025-12-21T14:53:57.2364732Z"}
+
+[][2025-12-07 16:09:04 INF] ePraksa API started successfully.
+[][2025-12-07 16:09:04 INF] Now listening on: https://localhost:7260
+[][2025-12-07 16:09:04 INF] Now listening on: http://localhost:5177
+[][2025-12-07 16:09:05 INF] Application started. Press Ctrl+C to shut down.
+[][2025-12-07 16:09:05 INF] Hosting environment: Development
+[][2025-12-07 16:09:05 INF] Content root path: C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API
+[][2025-12-07 16:09:43 WRN] [SLOW REQUEST] /api/auth/login took 1366 ms
+[][2025-12-07 16:09:43 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 1366 ms
+  Request Body: {"email":"admin@epraksa.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlhdCI6MTc2NTEyMDE4MiwianRpIjoiYzMwMzE1NmUzYTVjNDZiODgxMzkxNGUzYzI0NjUzMjciLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjUxMjAxODIsImV4cCI6MTc2NTEyMTM4MiwiaXNzIjoiZVByYWtzYS5BcGkifQ.VB0gBtH1Ves1ptN0x41SiBZ2A53d85wXqm3Sq5Itlgg","refreshToken":"yyvNtVCg6ryoy0XqqPU9rA8NOIs-kln_1AHjWtB62wv-24JE4cJO5j-rgdtqQqap0OvyIG8GpWa1Uxl970ac3w","expiresAtUtc":"2025-12-21T15:09:42.9191901Z"}
+
+[][2025-12-07 16:10:08 WRN] [SLOW REQUEST] /api/auth/login took 441 ms
+[][2025-12-07 16:10:08 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 441 ms
+  Request Body: {"email":"admin@epraksa.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlhdCI6MTc2NTEyMDIwOCwianRpIjoiYTIzYjJjOWJkYjRkNGI3ODlmYzRhY2UyYjZhZGI5M2IiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjUxMjAyMDgsImV4cCI6MTc2NTEyMTQwOCwiaXNzIjoiZVByYWtzYS5BcGkifQ.3WvJWTsv5_bO-p0nNhF53vBUFthUnyDM9rd_6caEP_s","refreshToken":"AMs-Jj8BRNlid0ubZnWMBJ7I-_QeGk2zrXKV2_tTjVcjYokUf7JFZdoAzsScZlOsJ_Ry9sAdWsfRZyN9BWfnxQ","expiresAtUtc":"2025-12-21T15:10:08.0146892Z"}
+
+[][2025-12-07 16:11:04 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: GET
+  Status: 200
+  Duration: 199 ms
+  Response Body: [{"id":4,"email":"test1@email.com","userType":"student","isEnabled":false},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2025-12-07 16:11:14 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: GET
+  Status: 200
+  Duration: 51 ms
+  Response Body: [{"id":4,"email":"test1@email.com","userType":"student","isEnabled":false},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2025-12-07 16:11:24 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: GET
+  Status: 200
+  Duration: 48 ms
+  Response Body: [{"id":4,"email":"test1@email.com","userType":"student","isEnabled":false},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2025-12-07 16:15:57 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 212 ms
+  Request Body: {"email":"admin@epraksa.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlhdCI6MTc2NTEyMDU1NywianRpIjoiNTFkM2Q2MGNiNGM0NGQ5MjkzNjgyY2RkY2NmYjUzMWYiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjUxMjA1NTcsImV4cCI6MTc2NTEyMTc1NywiaXNzIjoiZVByYWtzYS5BcGkifQ.g7omk_pWOtKvua6x7yfOj-Ahu_viF39paVuwLtgGSXU","refreshToken":"k0cApBw09f89MQ3qtt3uW_azIvJaL7ElIFPz5c0lQl6JM0Eq-ZZAVrGFUt2WONbvDLAz5srCh7wFqYg8Gp4yBw","expiresAtUtc":"2025-12-21T15:15:57.3220408Z"}
+
+[][2025-12-07 16:24:57 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 335 ms
+  Request Body: {"email":"admin@epraksa.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlhdCI6MTc2NTEyMTA5NywianRpIjoiYTQ1M2Q2MWYyNDI5NDMwYjg3MDEwNWM3MmRjYWY1OTUiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjUxMjEwOTcsImV4cCI6MTc2NTEyMjI5NywiaXNzIjoiZVByYWtzYS5BcGkifQ.qxggPYkK25gxK3gXHjzJwc1AR8OeuZnn6Aixf5aViLU","refreshToken":"A27c3OUITdDX7GpVxOh4nXr99dXCIZp83URvQjm1sWwEMTtYX-AvN-VcH9P83UYn102phxLXbDAcRIZ_L-_3ng","expiresAtUtc":"2025-12-21T15:24:57.592108Z"}
+
+[][2025-12-07 16:25:04 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: GET
+  Status: 200
+  Duration: 106 ms
+  Response Body: [{"id":4,"email":"test1@email.com","userType":"student","isEnabled":false},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2025-12-07 16:25:59 WRN] [SLOW REQUEST] /api/auth/login took 1115 ms
+[][2025-12-07 16:25:59 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 1115 ms
+  Request Body: {"email":"admin@epraksa.locala","password":"Admin123!","fingerprint":null}
+
+[][2025-12-07 16:25:59 ERR] An unhandled exception has occurred while executing the request.
+ePraksa.Application.Common.Exceptions.ePraksaNotFoundException: Korisnik nije pronaðen ili je onemoguæen.
+   at LoginCommandHandler.Handle(LoginCommand request, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\Modules\Auth\Commands\Login\LoginCommandHandler.cs:line 13
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Login(LoginCommand command, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API\Controllers\AuthController.cs:line 13
+   at lambda_method12(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2025-12-07 16:25:59 ERR] Unhandled exception. Path: /api/auth/login, Method: POST, TraceId: 00-1ae126f46086f1c5cd407a2e67c41b3d-dc1a4da576fea469-00, User: anonymous
+ePraksa.Application.Common.Exceptions.ePraksaNotFoundException: Korisnik nije pronaðen ili je onemoguæen.
+   at LoginCommandHandler.Handle(LoginCommand request, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\Modules\Auth\Commands\Login\LoginCommandHandler.cs:line 13
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Login(LoginCommand command, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API\Controllers\AuthController.cs:line 13
+   at lambda_method12(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2025-12-07 16:28:49 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 347 ms
+  Request Body: {"email":"admin@epraksa.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlhdCI6MTc2NTEyMTMyOSwianRpIjoiMDFiNmE0ODBmYThkNDVjYTllMGQyZmY3NmZjY2U0MmYiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjUxMjEzMjksImV4cCI6MTc2NTEyMjUyOSwiaXNzIjoiZVByYWtzYS5BcGkifQ.LBfPqnh8K_VMHDx2XNrvBQdiM65OVw3QmlR0w761Ye0","refreshToken":"XLZrIMgGBIYHUnImVoPcWSo6gbve1mxvB_x0MnfeLy_4_6oGA-KuBjiylJIF0_e78ipSf_WoYlHbJlqhHhuNsQ","expiresAtUtc":"2025-12-21T15:28:49.7400542Z"}
+
+[][2025-12-07 16:29:02 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: GET
+  Status: 200
+  Duration: 103 ms
+  Response Body: [{"id":4,"email":"test1@email.com","userType":"student","isEnabled":false},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2025-12-07 16:29:15 INF] HTTP Request/Response Log:
+  Path: /api/auth/logout
+  Method: POST
+  Status: 401
+  Duration: 31 ms
+  Request Body: {"refreshToken":"XLZrIMgGBIYHUnImVoPcWSo6gbve1mxvB_x0MnfeLy_4_6oGA-KuBjiylJIF0_e78ipSf_WoYlHbJlqhHhuNsQ"}
+
+[][2025-12-07 17:04:48 WRN] [SLOW REQUEST] /api/auth/login took 497 ms
+[][2025-12-07 17:04:48 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 497 ms
+  Request Body: {"email":"admin@epraksa.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlhdCI6MTc2NTEyMzQ4OCwianRpIjoiOWVjMzkzMmVlMjAxNDgwZWI0MTNiMTI4ODM5NTkyNjkiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjUxMjM0ODgsImV4cCI6MTc2NTEyNDY4OCwiaXNzIjoiZVByYWtzYS5BcGkifQ.onMETStlKFypIAntIuWU-9sdVsdIq4oxoU6ygq-UGZU","refreshToken":"9qWRFENKRUX7UvThCxm03Jcspp_Vmw3LxdBu2KjMcCMeOicZFninUKdupBJKPxOZKjmRsyJI8Z8ct-jmQ3FUNg","expiresAtUtc":"2025-12-21T16:04:48.2884239Z"}
+
+[][2025-12-07 17:04:48 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: GET
+  Status: 200
+  Duration: 106 ms
+  Response Body: [{"id":4,"email":"test1@email.com","userType":"student","isEnabled":false},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2025-12-07 23:06:39 FTL] ePraksa API terminated unexpectedly.
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (2): The system cannot find the file specified.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.HistoryRepository.ExistsAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+   at ePraksa.Infrastructure.DatabaseInitializer.InitializeDatabaseAsync(IServiceProvider services, IHostEnvironment env) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Infrastructure\DatabaseInitializer.cs:line 27
+   at ePraksa.Infrastructure.DatabaseInitializer.InitializeDatabaseAsync(IServiceProvider services, IHostEnvironment env) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Infrastructure\DatabaseInitializer.cs:line 32
+   at Program.Main(String[] args) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API\Program.cs:line 87
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:2,State:0,Class:20
+[][2025-12-07 23:07:27 FTL] ePraksa API terminated unexpectedly.
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (2): The system cannot find the file specified.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.HistoryRepository.ExistsAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+   at ePraksa.Infrastructure.DatabaseInitializer.InitializeDatabaseAsync(IServiceProvider services, IHostEnvironment env) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Infrastructure\DatabaseInitializer.cs:line 27
+   at ePraksa.Infrastructure.DatabaseInitializer.InitializeDatabaseAsync(IServiceProvider services, IHostEnvironment env) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Infrastructure\DatabaseInitializer.cs:line 32
+   at Program.Main(String[] args) in C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API\Program.cs:line 87
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:2,State:0,Class:20
+[][2025-12-07 23:07:51 INF] ePraksa API started successfully.
+[][2025-12-07 23:07:51 INF] Now listening on: https://localhost:7260
+[][2025-12-07 23:07:51 INF] Now listening on: http://localhost:5177
+[][2025-12-07 23:07:51 INF] Application started. Press Ctrl+C to shut down.
+[][2025-12-07 23:07:51 INF] Hosting environment: Development
+[][2025-12-07 23:07:51 INF] Content root path: C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.API
+[][2025-12-07 23:09:02 WRN] [SLOW REQUEST] /api/auth/login took 1090 ms
+[][2025-12-07 23:09:02 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 1090 ms
+  Request Body: {"email":"admin@epraksa.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlhdCI6MTc2NTE0NTM0MiwianRpIjoiOTFmMGVhMTQwNWU3NDdiYjk2MzQyMTA4MDg5ZGNjN2UiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjUxNDUzNDIsImV4cCI6MTc2NTE0NjU0MiwiaXNzIjoiZVByYWtzYS5BcGkifQ.v4bEDbLJKgCk88JxxI7NDlGjNKpvnDa5zjaHV73TqXk","refreshToken":"Sr0R-jTt_hrOrT5bW-7lmoUVUxB1ei7zuHbda7VCBLswCkZInembsZ5hJyDgwW124aEe5pTF0nHk2qS1R9jlLg","expiresAtUtc":"2025-12-21T22:09:02.0265673Z"}
+
+[][2025-12-07 23:09:02 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: GET
+  Status: 200
+  Duration: 192 ms
+  Response Body: [{"id":4,"email":"test1@email.com","userType":"student","isEnabled":false},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
