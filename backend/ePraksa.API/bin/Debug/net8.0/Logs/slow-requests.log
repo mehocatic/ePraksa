@@ -18,3 +18,9 @@
 2025-12-01 08:05:35Z | /api/auth/login | 1285 ms
 2025-12-02 18:16:27Z | /api/auth/login | 487 ms
 2025-12-03 14:30:55Z | /api/auth/login | 635 ms
+2025-12-07 14:53:57Z | /api/auth/login | 1006 ms
+2025-12-07 15:09:43Z | /api/auth/login | 1366 ms
+2025-12-07 15:10:08Z | /api/auth/login | 441 ms
+2025-12-07 15:25:59Z | /api/auth/login | 1115 ms
+2025-12-07 16:04:48Z | /api/auth/login | 497 ms
+2025-12-07 22:09:02Z | /api/auth/login | 1090 ms

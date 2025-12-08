@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {}
+    "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\epraksa\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {}
   },
   "projects": {
-    "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
+    "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\epraksa\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj",
+        "projectUniqueName": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\epraksa\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj",
         "projectName": "ePraksa.Shared",
-        "projectPath": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj",
-        "packagesPath": "C:\\Users\\meho\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\meho\\PROJEKAT-epraksa\\ePraksa\\backend\\ePraksa.Shared\\obj\\",
+        "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\epraksa\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj",
+        "packagesPath": "C:\\Users\\Aisa Redzic\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\epraksa\\ePraksa\\backend\\ePraksa.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\meho\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Aisa Redzic\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,6 +26,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -71,7 +72,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

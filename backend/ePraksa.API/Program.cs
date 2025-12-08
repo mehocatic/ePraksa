@@ -49,16 +49,28 @@ public partial class Program
                 .AddInfrastructure(builder.Configuration, builder.Environment)
                 .AddApplication();
 
+            builder.Services.AddCors(options =>
+            {
+                options.AddPolicy("FrontendCors", policy =>
+                {
+                    policy.WithOrigins("http://localhost:4200", "https://localhost:4200")
+                          .AllowAnyHeader()
+                          .AllowAnyMethod();
+                });
+            });
+
+
+
             var app = builder.Build();
 
-            // ---------------------------------------------------------
             // 4. Middleware pipeline
-            // ---------------------------------------------------------
             if (app.Environment.IsDevelopment())
             {
                 app.UseSwagger();
                 app.UseSwaggerUI();
             }
+
+            app.UseCors("FrontendCors");
 
             // Global exception handler (IExceptionHandler)
             app.UseExceptionHandler();
@@ -69,6 +81,7 @@ public partial class Program
             app.UseAuthorization();
 
             app.MapControllers();
+
 
             // Database migrations + seeding
             await app.Services.InitializeDatabaseAsync(app.Environment);

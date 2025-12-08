@@ -82,3 +82,21 @@ C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net
 C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net8.0\refint\ePraksa.Application.dll
 C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net8.0\ePraksa.Application.pdb
 C:\Users\meho\PROJEKAT-epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net8.0\ref\ePraksa.Application.dll
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\bin\Debug\net8.0\ePraksa.Application.deps.json
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\bin\Debug\net8.0\ePraksa.Application.dll
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\bin\Debug\net8.0\ePraksa.Application.pdb
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\bin\Debug\net8.0\ePraksa.Domain.dll
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\bin\Debug\net8.0\ePraksa.Shared.dll
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\bin\Debug\net8.0\ePraksa.Domain.pdb
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\bin\Debug\net8.0\ePraksa.Shared.pdb
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net8.0\ePraksa.Application.csproj.AssemblyReference.cache
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net8.0\ePraksa.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net8.0\ePraksa.Application.AssemblyInfoInputs.cache
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net8.0\ePraksa.Application.AssemblyInfo.cs
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net8.0\ePraksa.Application.csproj.CoreCompileInputs.cache
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net8.0\ePraksa.Application.sourcelink.json
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net8.0\ePraksa..343AC84D.Up2Date
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net8.0\ePraksa.Application.dll
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net8.0\refint\ePraksa.Application.dll
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net8.0\ePraksa.Application.pdb
+C:\Users\Aisa Redzic\Desktop\epraksav2\epraksa\ePraksa\backend\ePraksa.Application\obj\Debug\net8.0\ref\ePraksa.Application.dll
