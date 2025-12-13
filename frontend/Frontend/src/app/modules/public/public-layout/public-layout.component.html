@@ -1,150 +1,432 @@
-<!-- src/app/pages/landing/landing.component.html -->
-<div class="landing-page">
-  <!-- Hero Section -->
-  <section class="hero-section">
-    <div class="hero-content">
-      <div class="hero-text">
-        <div class="logo-container">
-          <mat-icon class="logo-icon">storefront</mat-icon>
-          <h1 class="brand-name">FIT Market</h1>
+<div class="landing">
+  <!-- HEADER -->
+  <header class="landing-header">
+    <nav class="nav container">
+      <div class="nav-left">
+        <a class="nav-logo" routerLink="/">
+          
+          <span class="nav-logo-text">e-Praksa</span>
+        </a>
+
+        <div class="nav-links">
+          <a href="#">Browse Companies</a>
+          <a href="#">Resources</a>
+          <a href="#">Pricing</a>
+          <a href="#">For Students</a>
+          <a href="#">For Companies</a>
         </div>
-        <h2 class="hero-title">Moderna platforma za upravljanje marketom</h2>
-        <p class="hero-description">
-          Pojednostavite vaše poslovanje sa našim intuitivnim sistemom za upravljanje proizvodima,
-          kategorijama i zalihama. Sve što vam treba na jednom mjestu.
+      </div>
+
+      <div class="nav-right">
+        <button class="icon-button" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"
+            />
+          </svg>
+        </button>
+        <button class="btn btn-secondary" routerLink="/auth/login">Log In</button>
+        <button class="btn btn-text" routerLink="/auth/login">Sign Up</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="landing-main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-inner">
+        <h1 class="hero-title">
+          Unlock Your Future.
+          <br />
+          <span>Land the Internship</span> That Matters.
+        </h1>
+        <p class="hero-subtitle">
+          e-Praksa is your launchpad. We bridge the gap between ambitious
+          students and the world's most innovative companies. Stop searching,
+          start building your career.
         </p>
+
         <div class="hero-actions">
-          <button mat-raised-button color="primary" class="cta-button" routerLink="/auth/login">
-            <mat-icon>rocket_launch</mat-icon>
-            Započni sada
+          <button class="btn btn-primary" routerLink="/auth/login">
+            <span class="btn-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                />
+              </svg>
+            </span>
+            <span>Find Internships</span>
           </button>
-          <button mat-stroked-button class="secondary-button">
-            <mat-icon>play_circle</mat-icon>
-            Pogledaj demo
+
+          <button class="btn btn-ghost" routerLink="/auth/login">
+            <span class="btn-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                />
+              </svg>
+            </span>
+            <span>Post a Job</span>
           </button>
         </div>
       </div>
-      <div class="hero-image">
-        <div class="floating-card card-1">
-          <mat-icon>inventory_2</mat-icon>
-          <span>1,250+ Proizvoda</span>
+    </section>
+
+    <!-- TRUSTED BY -->
+    <section class="trusted">
+      <div class="container trusted-inner">
+        <h3>Trusted by the World's Most Innovative Companies</h3>
+        <div class="trusted-logos">
+          <span>KLIKA</span>
+          <span>ATLANTBH</span>
+          <span>AUTHORITY</span>
+          <span>MINISTRY</span>
+          <span>MISTRAL</span>
+          <span>CODEFORGE</span>
         </div>
-        <div class="floating-card card-2">
-          <mat-icon>trending_up</mat-icon>
-          <span>95% Zadovoljstvo</span>
+      </div>
+    </section>
+
+    <!-- HAND-PICKED OPPORTUNITIES -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-header">
+          <h2>Hand-Picked Opportunities</h2>
+          <p>
+            Explore internships from top companies, curated just for you.
+          </p>
         </div>
-        <div class="floating-card card-3">
-          <mat-icon>speed</mat-icon>
-          <span>Brzo & Efikasno</span>
+
+        <div class="card-grid">
+          <!-- Card 1 -->
+          <article class="internship-card">
+            <div class="card-image card-image-1"></div>
+            <div class="card-content">
+              <div class="company-avatar"></div>
+              <h3>Frontend Developer Intern</h3>
+              <p class="company-name">Innovatech</p>
+              <p class="card-desc">
+                Work with our frontend team to build amazing user experiences
+                using React and TypeScript.
+              </p>
+              <div class="tag-row">
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>Frontend</span>
+              </div>
+              <div class="card-footer">
+                <div class="location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                    />
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                    />
+                  </svg>
+                  <span>New York, NY (Remote)</span>
+                </div>
+                <a href="#">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="internship-card">
+            <div class="card-image card-image-2"></div>
+            <div class="card-content">
+              <div class="company-avatar"></div>
+              <h3>Backend Engineer Intern</h3>
+              <p class="company-name">DataCore</p>
+              <p class="card-desc">
+                Join our backend team to develop scalable APIs and microservices
+                with Node.js and GraphQL.
+              </p>
+              <div class="tag-row">
+                <span>Node.js</span>
+                <span>GraphQL</span>
+                <span>Backend</span>
+              </div>
+              <div class="card-footer">
+                <div class="location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                    />
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                    />
+                  </svg>
+                  <span>San Francisco, CA</span>
+                </div>
+                <a href="#">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="internship-card">
+            <div class="card-image card-image-3"></div>
+            <div class="card-content">
+              <div class="company-avatar"></div>
+              <h3>UI/UX Design Intern</h3>
+              <p class="company-name">Creative Minds</p>
+              <p class="card-desc">
+                Collaborate with product managers and engineers to design
+                intuitive and beautiful interfaces.
+              </p>
+              <div class="tag-row">
+                <span>Figma</span>
+                <span>UI/UX</span>
+                <span>Design</span>
+              </div>
+              <div class="card-footer">
+                <div class="location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                    />
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                    />
+                  </svg>
+                  <span>Austin, TX</span>
+                </div>
+                <a href="#">View Details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-footer">
+          <a href="#" class="link-inline">Browse All Internships →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Your Career Journey, Simplified</h2>
+          <p>Get started in just a few simple steps.</p>
+        </div>
+
+        <div class="journey-grid">
+          <article class="journey-card">
+            <div class="journey-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"
+                />
+              </svg>
+            </div>
+            <h3>Create Your Profile</h3>
+            <p>
+              Build a standout profile showcasing your skills, projects, and
+              experience to attract top employers.
+            </p>
+          </article>
+
+          <article class="journey-card">
+            <div class="journey-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                />
+              </svg>
+            </div>
+            <h3>Discover & Apply</h3>
+            <p>
+              Browse thousands of opportunities and apply with a single click.
+              Track your application status in real-time.
+            </p>
+          </article>
+
+          <article class="journey-card">
+            <div class="journey-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                />
+              </svg>
+            </div>
+            <h3>Get Hired</h3>
+            <p>
+              Land your dream internship and kickstart your career. Gain
+              valuable experience and make an impact.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-header">
+          <h2>Hear From Our Community</h2>
+          <p>See how e-Praksa has changed careers and companies.</p>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p class="testimonial-text">
+              "e-Praksa helped me land my dream internship! The platform is
+              intuitive and the progress tracking is a fantastic feature."
+            </p>
+            <div class="testimonial-user">
+              <div class="avatar">A</div>
+              <div>
+                <p class="name">Ana Kovacevic</p>
+                <p class="role">Frontend Intern @ Innovatech</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="testimonial-text">
+              "We found our best interns through e-Praksa. The quality of
+              student profiles is exceptional, making our hiring process much
+              smoother."
+            </p>
+            <div class="testimonial-user">
+              <div class="avatar">M</div>
+              <div>
+                <p class="name">Marko Petrovic</p>
+                <p class="role">Hiring Manager @ DataCore</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="testimonial-text">
+              "I love the gamification with badges! It motivated me to complete
+              my profile and apply to more positions."
+            </p>
+            <div class="testimonial-user">
+              <div class="avatar">J</div>
+              <div>
+                <p class="name">Jelena Jankovic</p>
+                <p class="role">UX Design Student</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="container">
+        <div class="cta-inner">
+          <h2>Ready to Make Your Mark?</h2>
+          <p>
+            Join a thriving community of students and employers. Your next big
+            opportunity is just a click away.
+          </p>
+          <button class="btn btn-cta" routerLink="/auth/login">Get Started For Free</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="landing-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="nav-logo" routerLink="/">
+            <span class="nav-logo-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm-1.333 15.048c-.985.29-1.92.43-2.715.43-1.853 0-3.355-1.503-3.355-3.355 0-.8.14-1.735.43-2.715L6.64 10.088c-.29.98-.43 1.915-.43 2.715 0 2.613 2.122 4.735 4.735 4.735.8 0 1.735-.14 2.715-.43l-1.333-1.625zm4.848-4.848c.29-.98.43-1.915.43-2.715 0-1.852-1.502-3.355-3.355-3.355-.8 0-1.735.14-2.715.43l1.625 1.333c.985-.29 1.92-.43 2.715-.43 1.05 0 1.915.865 1.915 1.915 0 .8-.14 1.735-.43 2.715l1.333 1.625zm-3.182 2.133l-5.333-6.5 1.333-1.625 5.333 6.5-1.333 1.625z"
+                />
+              </svg>
+            </span>
+            <span class="nav-logo-text">e-Praksa</span>
+          </a>
+          <p>
+            Connecting the next generation of tech talent with leading
+            companies.
+          </p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h4>For Students</h4>
+            <a href="#">Find Internships</a>
+            <a href="#">Student Dashboard</a>
+            <a href="#">Resources</a>
+          </div>
+          <div class="footer-col">
+            <h4>For Companies</h4>
+            <a href="#">Post an Internship</a>
+            <a href="#">Company Dashboard</a>
+            <a href="#">Pricing</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <a href="#">LinkedIn</a>
+            <a href="#">Twitter</a>
+            <a href="#">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 e-Praksa. All rights reserved.</p>
+        <div class="footer-icons">
+          <!-- možeš dodati svg ikonice ako želiš -->
         </div>
       </div>
     </div>
-  </section>
-
-  <!-- Features Section -->
-  <section class="features-section">
-    <div class="section-header">
-      <h2 class="section-title">Zašto odabrati FIT Market?</h2>
-      <p class="section-subtitle">
-        Sve funkcionalnosti koje su vam potrebne za uspješno vođenje biznisa
-      </p>
-    </div>
-
-    <div class="features-grid">
-      <div class="feature-card mat-elevation-z2">
-        <div class="feature-icon">
-          <mat-icon>category</mat-icon>
-        </div>
-        <h3>Upravljanje kategorijama</h3>
-        <p>
-          Organizujte proizvode u logične kategorije i podkategorije. Brza pretraga i filtriranje.
-        </p>
-      </div>
-
-      <div class="feature-card mat-elevation-z2">
-        <div class="feature-icon">
-          <mat-icon>inventory</mat-icon>
-        </div>
-        <h3>Kontrola zaliha</h3>
-        <p>Praćenje stanja zaliha u realnom vremenu. Automatska obavještenja za niske zalihe.</p>
-      </div>
-
-      <div class="feature-card mat-elevation-z2">
-        <div class="feature-icon">
-          <mat-icon>analytics</mat-icon>
-        </div>
-        <h3>Analitika i izvještaji</h3>
-        <p>
-          Detaljni izvještaji o prodaji, trendovima i performansama. Donosite informisane odluke.
-        </p>
-      </div>
-
-      <div class="feature-card mat-elevation-z2">
-        <div class="feature-icon">
-          <mat-icon>speed</mat-icon>
-        </div>
-        <h3>Brz i responsivan</h3>
-        <p>
-          Optimizovana platforma koja radi brzo na svim uređajima. Pristupite bilo gdje, bilo kada.
-        </p>
-      </div>
-
-      <div class="feature-card mat-elevation-z2">
-        <div class="feature-icon">
-          <mat-icon>security</mat-icon>
-        </div>
-        <h3>Sigurnost podataka</h3>
-        <p>Vaši podaci su zaštićeni najnovijim sigurnosnim protokolima. Redovne backup kopije.</p>
-      </div>
-
-      <div class="feature-card mat-elevation-z2">
-        <div class="feature-icon">
-          <mat-icon>support_agent</mat-icon>
-        </div>
-        <h3>24/7 podrška</h3>
-        <p>Naš tim je uvijek tu da vam pomogne. Brzi odgovori i profesionalna podrška.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Stats Section -->
-  <section class="stats-section">
-    <div class="stats-grid">
-      <div class="stat-card">
-        <mat-icon class="stat-icon">groups</mat-icon>
-        <div class="stat-number">500+</div>
-        <div class="stat-label">Aktivnih korisnika</div>
-      </div>
-
-      <div class="stat-card">
-        <mat-icon class="stat-icon">shopping_cart</mat-icon>
-        <div class="stat-number">10,000+</div>
-        <div class="stat-label">Proizvoda u sistemu</div>
-      </div>
-
-      <div class="stat-card">
-        <mat-icon class="stat-icon">schedule</mat-icon>
-        <div class="stat-number">99.9%</div>
-        <div class="stat-label">Uptime garancija</div>
-      </div>
-
-      <div class="stat-card">
-        <mat-icon class="stat-icon">star</mat-icon>
-        <div class="stat-number">4.9/5</div>
-        <div class="stat-label">Prosječna ocjena</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA Section -->
-  <section class="cta-section">
-    <div class="cta-content">
-      <h2>Spremni da počnete?</h2>
-      <p>Pridružite se stotinama zadovoljnih korisnika koji su već unaprijedili svoje poslovanje</p>
-      <button mat-raised-button color="primary" class="cta-large-button" routerLink="/auth/login">
-        <mat-icon>login</mat-icon>
-        Prijavite se sada
-      </button>
-    </div>
-  </section>
+  </footer>
 </div>
