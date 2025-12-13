@@ -1,131 +1,75 @@
-<!-- src/app/pages/auth/login/login.component.html -->
-<div class="auth-container">
-  <div class="auth-background">
-    <!-- Decorative elements -->
-    <div class="bg-shape shape-1"></div>
-    <div class="bg-shape shape-2"></div>
-    <div class="bg-shape shape-3"></div>
+<div class="login-container">
+  <!-- Left Side: Image -->
+  <div class="login-image-section">
+    <div class="image-overlay"></div>
+    <div class="image-content">
+      <h1>Welcome to e-Praksa</h1>
+      <p>Connect with top companies and kickstart your career in IT.</p>
+    </div>
   </div>
 
-  <div class="auth-content">
-    <!-- Logo & Brand -->
-    <div class="auth-brand">
-      <mat-icon class="brand-icon">storefront</mat-icon>
-      <h1 class="brand-name">FIT Market</h1>
-      <p class="brand-tagline">Dobrodošli nazad</p>
-    </div>
+  <!-- Right Side: Form -->
+  <div class="login-form-section">
+    <div class="form-wrapper">
+      <div class="form-header">
+        <h2>Sign In</h2>
+        <p>Welcome back! Please enter your details.</p>
+      </div>
 
-    <!-- Login Card -->
-    <mat-card class="auth-card mat-elevation-z8">
-      <mat-card-header>
-        <mat-card-title>{{ 'AUTH.LOGIN.TITLE' | translate }}</mat-card-title>
-        <mat-card-subtitle>Unesite vaše podatke za pristup</mat-card-subtitle>
-      </mat-card-header>
+      <!-- Error message -->
+      <div *ngIf="errorMessage" class="error-alert">
+        <mat-icon>error_outline</mat-icon>
+        <span>{{ errorMessage }}</span>
+      </div>
 
-      <mat-card-content>
-        <!-- Error message -->
-        <div *ngIf="errorMessage" class="error-message" @fadeIn>
-          <mat-icon>error_outline</mat-icon>
-          <span>{{ errorMessage }}</span>
+      <form [formGroup]="form" (ngSubmit)="onSubmit()">
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email">Email</label>
+          <mat-form-field appearance="outline" class="custom-input">
+            <input matInput id="email" formControlName="email" type="email" placeholder="Enter your email" />
+            <mat-icon matSuffix>email</mat-icon>
+            <mat-error *ngIf="form.get('email')?.hasError('required')">Email is required</mat-error>
+            <mat-error *ngIf="form.get('email')?.hasError('email')">Invalid email address</mat-error>
+          </mat-form-field>
         </div>
 
-        <form [formGroup]="form" (ngSubmit)="onSubmit()">
-          <!-- Email -->
-          <mat-form-field appearance="outline" class="full-width">
-            <mat-label>{{ 'AUTH.LOGIN.EMAIL_LABEL' | translate }}</mat-label>
-            <input
-              matInput
-              formControlName="email"
-              type="email"
-              placeholder="vasa.email@primjer.com"
-              autocomplete="email"
-            />
-            <mat-icon matPrefix>person</mat-icon>
-            <mat-error *ngIf="form.get('email')?.hasError('required')">
-              Email je obavezan
-            </mat-error>
-            <mat-error *ngIf="form.get('email')?.hasError('email')">
-              Unesite validan email
-            </mat-error>
-          </mat-form-field>
-
-          <!-- Password -->
-          <mat-form-field appearance="outline" class="full-width">
-            <mat-label>{{ 'AUTH.LOGIN.PASSWORD_LABEL' | translate }}</mat-label>
-            <input
-              matInput
-              formControlName="password"
-              [type]="hidePassword ? 'password' : 'text'"
-              placeholder="••••••••"
-              autocomplete="current-password"
-            />
-            <mat-icon matPrefix>lock</mat-icon>
-            <button
-              mat-icon-button
-              matSuffix
-              type="button"
-              (click)="hidePassword = !hidePassword"
-              [attr.aria-label]="'Hide password'"
-            >
+        <!-- Password -->
+        <div class="form-group">
+          <label for="password">Password</label>
+          <mat-form-field appearance="outline" class="custom-input">
+            <input matInput id="password" formControlName="password" [type]="hidePassword ? 'password' : 'text'"
+              placeholder="••••••••" />
+            <button mat-icon-button matSuffix type="button" (click)="hidePassword = !hidePassword">
               <mat-icon>{{ hidePassword ? 'visibility_off' : 'visibility' }}</mat-icon>
             </button>
-            <mat-error *ngIf="form.get('password')?.hasError('required')">
-              Lozinka je obavezna
-            </mat-error>
+            <mat-error *ngIf="form.get('password')?.hasError('required')">Password is required</mat-error>
           </mat-form-field>
+        </div>
 
-          <!-- Remember Me & Forgot Password -->
-          <div class="form-row">
-            <mat-checkbox formControlName="rememberMe" color="primary">
-              {{ 'AUTH.LOGIN.REMEMBER_ME' | translate }}
-            </mat-checkbox>
-            <a href="#" class="forgot-link">Zaboravili ste lozinku?</a>
-          </div>
+        <!-- Remember & Forgot -->
+        <div class="form-actions-row">
+          <mat-checkbox formControlName="rememberMe" color="primary">Remember me</mat-checkbox>
+          <a routerLink="/auth/forgot-password" class="forgot-link">Forgot password?</a>
+        </div>
 
-          <!-- Submit Button -->
-          <div class="actions">
-            <button
-              mat-raised-button
-              color="primary"
-              type="submit"
-              class="submit-button"
-              [disabled]="form.invalid || isLoading"
-            >
-              <ng-container *ngIf="!isLoading; else loadingTpl">
-                <mat-icon>login</mat-icon>
-                {{ 'AUTH.LOGIN.BUTTON' | translate }}
-              </ng-container>
-              <ng-template #loadingTpl>
-                <mat-progress-spinner
-                  mode="indeterminate"
-                  diameter="20"
-                  strokeWidth="3"
-                ></mat-progress-spinner>
-                <span>Prijava u toku...</span>
-              </ng-template>
-            </button>
-          </div>
+        <!-- Submit Button -->
+        <button type="submit" class="btn-submit" [disabled]="form.invalid || isLoading">
+          <span *ngIf="!isLoading">Sign In</span>
+          <mat-spinner *ngIf="isLoading" diameter="20" color="accent"></mat-spinner>
+        </button>
+      </form>
 
-          <!-- Divider -->
-          <div class="divider">
-            <span>ili</span>
-          </div>
+      <!-- Divider -->
+      <div class="divider">
+        <span>OR</span>
+      </div>
 
-          <!-- Register Link -->
-          <div class="register-prompt">
-            <span>Nemate nalog?</span>
-            <a routerLink="/auth/register" class="register-link">Registrujte se</a>
-          </div>
-        </form>
-      </mat-card-content>
-    </mat-card>
-
-    <!-- Footer -->
-    <div class="auth-footer">
-      <a routerLink="/" class="back-link">
-        <mat-icon>arrow_back</mat-icon>
-        Nazad na početnu
-      </a>
+      <!-- Create Account -->
+      <div class="create-account">
+        <p>Don't have an account?</p>
+        <button class="btn-outline" routerLink="/auth/register">Create account</button>
+      </div>
     </div>
   </div>
 </div>
