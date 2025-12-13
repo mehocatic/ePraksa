@@ -1,0 +1,315 @@
+// Variables
+$primary: #3b82f6;
+$primary-hover: #2563eb;
+$bg-dark: #111827;
+$text-main: #f9fafb;
+$text-muted: #9ca3af;
+$border: #374151;
+
+.register-container {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    background-color: $bg-dark;
+    color: $text-main;
+    overflow: hidden;
+}
+
+// === LEFT SIDE: IMAGE ===
+.register-image-section {
+    display: none; // Hidden on mobile
+    position: relative;
+    width: 50%;
+    background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2000&auto=format&fit=crop'); // Reuse hero image or different one
+    background-size: cover;
+    background-position: center;
+
+    @media (min-width: 1024px) {
+        display: block;
+    }
+}
+
+.image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(17, 24, 39, 0.95), rgba(17, 24, 39, 0.4));
+}
+
+.image-content {
+    position: relative;
+    z-index: 10;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 4rem;
+    padding-bottom: 8rem;
+
+    h1 {
+        font-size: 3.5rem;
+        font-weight: 800;
+        margin-bottom: 1rem;
+        color: $primary;
+        line-height: 1.1;
+    }
+
+    p {
+        font-size: 1.25rem;
+        color: #d1d5db;
+        max-width: 35rem;
+        margin-bottom: 10rem;
+    }
+}
+
+// === RIGHT SIDE: CONTENT ===
+.register-content-section {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background-color: $bg-dark;
+    position: relative;
+
+    @media (min-width: 1024px) {
+        width: 50%;
+    }
+}
+
+.content-wrapper {
+    width: 100%;
+    max-width: 480px;
+}
+
+.btn-back {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    background: none;
+    border: none;
+    color: $text-muted;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    font-weight: 500;
+    transition: color 0.2s;
+
+    &:hover {
+        color: white;
+    }
+
+    mat-icon {
+        font-size: 1.2rem;
+        height: 1.2rem;
+        width: 1.2rem;
+    }
+}
+
+.header {
+    margin-bottom: 2.5rem;
+
+    h2 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+    }
+
+    p {
+        color: $text-muted;
+    }
+}
+
+// === STEP 1: ROLE SELECTION ===
+.role-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.role-card {
+    background-color: rgba(31, 41, 55, 0.5);
+    border: 1px solid $border;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    &:hover {
+        background-color: rgba(59, 130, 246, 0.1);
+        border-color: $primary;
+        transform: translateY(-2px);
+
+        .icon-wrapper {
+            background-color: $primary;
+            color: white;
+        }
+
+        .arrow {
+            color: $primary;
+            transform: translateX(5px);
+        }
+    }
+
+    .icon-wrapper {
+        width: 3rem;
+        height: 3rem;
+        border-radius: 0.75rem;
+        background-color: rgba(55, 65, 81, 0.5);
+        color: $text-muted;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 0.5rem;
+        transition: all 0.2s;
+    }
+
+    h3 {
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin: 0;
+    }
+
+    p {
+        font-size: 0.9rem;
+        color: $text-muted;
+        margin: 0;
+    }
+
+    .arrow {
+        position: absolute;
+        top: 1.5rem;
+        right: 1.5rem;
+        color: $border;
+        transition: all 0.2s;
+    }
+}
+
+.login-prompt {
+    text-align: center;
+    margin-top: 2rem;
+
+    p {
+        color: $text-muted;
+    }
+
+    a {
+        color: $primary;
+        text-decoration: none;
+        font-weight: 600;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+
+// === STEP 2: FORM ===
+.form-group {
+    margin-bottom: 1.25rem;
+
+    label {
+        display: block;
+        font-size: 0.9rem;
+        font-weight: 500;
+        margin-bottom: 0.5rem;
+        color: #e5e7eb;
+    }
+}
+
+// Reuse input styles
+::ng-deep .custom-input {
+    width: 100%;
+
+    .mdc-text-field--outlined {
+        --mdc-outlined-text-field-container-shape: 0.75rem;
+        --mdc-outlined-text-field-outline-color: #374151;
+        --mdc-outlined-text-field-focus-outline-color: #3b82f6;
+        --mdc-outlined-text-field-input-text-color: #f9fafb;
+        --mdc-outlined-text-field-label-text-color: #9ca3af;
+        background-color: rgba(31, 41, 55, 0.5);
+    }
+
+    input,
+    textarea {
+        color: white !important;
+    }
+
+    .mat-mdc-form-field-icon-suffix {
+        color: $text-muted;
+    }
+}
+
+.row {
+    display: flex;
+    gap: 1rem;
+
+    .col {
+        flex: 1;
+    }
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 0.875rem;
+    border-radius: 0.75rem;
+    background-color: $primary;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+
+    &:hover {
+        background-color: $primary-hover;
+        transform: translateY(-1px);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    }
+
+    &:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+        transform: none;
+    }
+}
+
+.error-alert {
+    background-color: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    color: #fca5a5;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+}
+
+// Animations
+.fade-in {
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -9,15 +9,25 @@ export interface UserListItem {
   isEnabled: boolean;
 }
 
+export interface CreateUserCommand {
+  email: string;
+  password?: string;
+  userType: string;
+}
+
 @Injectable({
   providedIn: 'root'
 })
 export class UsersApi {
   private baseUrl = `${environment.apiUrl}/users`;
 
-  constructor(private http: HttpClient) {}
+  constructor(private http: HttpClient) { }
 
   getAll() {
     return this.http.get<UserListItem[]>(this.baseUrl);
+  }
+
+  create(command: CreateUserCommand) {
+    return this.http.post<UserListItem>(this.baseUrl, command);
   }
 }
