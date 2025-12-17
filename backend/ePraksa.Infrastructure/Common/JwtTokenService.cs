@@ -29,15 +29,19 @@ public sealed class JwtTokenService : IJwtTokenService
         var refreshExpires = nowInstant.AddDays(_jwt.RefreshTokenDays).UtcDateTime;
 
        // ---Claims(including jti / aud for standard compliance) ---
+       // Map UserType to role claims (Student, Company, Admin)
+       var isAdmin = user.UserType?.Equals("Admin", StringComparison.OrdinalIgnoreCase) ?? false;
+       var isCompany = user.UserType?.Equals("Company", StringComparison.OrdinalIgnoreCase) ?? false;
+       var isStudent = user.UserType?.Equals("Student", StringComparison.OrdinalIgnoreCase) ?? false;
+
        var claims = new List<Claim>
        {
             new(JwtRegisteredClaimNames.Sub, user.Id.ToString()),
             new(ClaimTypes.NameIdentifier,   user.Id.ToString()),
             new(ClaimTypes.Email,            user.Email),
-            //new("is_admin",    user.IsAdmin.ToString().ToLowerInvariant()),
-            //new("is_manager",  user.IsManager.ToString().ToLowerInvariant()),
-            //new("is_employee", user.IsEmployee.ToString().ToLowerInvariant()),
-            //new("ver",         user.TokenVersion.ToString()),
+            new("is_admin",    isAdmin.ToString().ToLowerInvariant()),
+            new("is_company",  isCompany.ToString().ToLowerInvariant()),
+            new("is_student",  isStudent.ToString().ToLowerInvariant()),
             new(JwtRegisteredClaimNames.Iat, ToUnixTimeSeconds(nowInstant).ToString(), ClaimValueTypes.Integer64),
             new(JwtRegisteredClaimNames.Jti, Guid.NewGuid().ToString("N")),
             new(JwtRegisteredClaimNames.Aud, _jwt.Audience)

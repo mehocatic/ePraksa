@@ -42,6 +42,7 @@ public class UsersController : ControllerBase
 
     // POST: api/users
     [HttpPost]
+    [AllowAnonymous]
     public async Task<ActionResult<CreateUserCommandDto>> Create([FromBody] CreateUserCommand command, CancellationToken ct)
     {
         var result = await _mediator.Send(command, ct);

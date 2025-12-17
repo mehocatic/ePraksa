@@ -44,8 +44,8 @@ export class AuthFacadeService {
   /** computed signali nad current userom */
   isAuthenticated = computed(() => !!this._currentUser());
   isAdmin = computed(() => this._currentUser()?.isAdmin ?? false);
-  isManager = computed(() => this._currentUser()?.isManager ?? false);
-  isEmployee = computed(() => this._currentUser()?.isEmployee ?? false);
+  isCompany = computed(() => this._currentUser()?.isCompany ?? false);
+  isStudent = computed(() => this._currentUser()?.isStudent ?? false);
 
   constructor() {
     // pokušaj inicijalizacije iz postojećeg access tokena
@@ -156,9 +156,9 @@ export class AuthFacadeService {
         userId: Number(payload.sub),
         email: payload.email,
         isAdmin: payload.is_admin === 'true',
-        isManager: payload.is_manager === 'true',
-        isEmployee: payload.is_employee === 'true',
-        tokenVersion: Number(payload.ver),
+        isCompany: payload.is_company === 'true',
+        isStudent: payload.is_student === 'true',
+        tokenVersion: Number(payload.ver ?? 0),
       };
 
       this._currentUser.set(user);
