@@ -17,7 +17,9 @@ public class CreateUserCommandValidator : AbstractValidator<CreateUserCommand>
 
         RuleFor(x => x.UserType)
             .NotEmpty().WithMessage("UserType is required.")
-            .Must(x => x == "student" || x == "company" || x == "admin")
-            .WithMessage("UserType must be 'student', 'company', or 'admin'.");
+            .Must(x => x?.Equals("student", StringComparison.OrdinalIgnoreCase) == true || 
+                       x?.Equals("company", StringComparison.OrdinalIgnoreCase) == true || 
+                       x?.Equals("admin", StringComparison.OrdinalIgnoreCase) == true)
+            .WithMessage("UserType must be 'student', 'company', or 'admin' (case-insensitive).");
     }
 }

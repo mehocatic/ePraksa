@@ -100,7 +100,7 @@ export class RegisterComponent extends BaseComponent {
         );
       }),
       // 3. Create Profile
-      switchMap((userId) => {
+      switchMap((_) => {
         const currentUser = this.auth.currentUser();
         if (!currentUser) throw new Error('User context missing after login');
 
