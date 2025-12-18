@@ -9,8 +9,7 @@ export const myAuthGuard: CanActivateFn = (route: ActivatedRouteSnapshot) => {
 
   const requireAuth = route.data['requireAuth'] === true;
   const requireAdmin = route.data['requireAdmin'] === true;
-  const requireManager = route.data['requireManager'] === true;
-  const requireEmployee = route.data['requireEmployee'] === true;
+
 
   const isAuth = currentUser.isAuthenticated();
 
@@ -37,24 +36,12 @@ export const myAuthGuard: CanActivateFn = (route: ActivatedRouteSnapshot) => {
     return false;
   }
 
-  if (requireManager && !user.isManager) {
-    router.navigate([currentUser.getDefaultRoute()]);
-    return false;
-  }
-
-  if (requireEmployee && !user.isEmployee) {
-    router.navigate([currentUser.getDefaultRoute()]);
-    return false;
-  }
-
   return true;
 };
 
 export interface MyAuthRouteData {
   requireAuth?: boolean;
   requireAdmin?: boolean;
-  requireManager?: boolean;
-  requireEmployee?: boolean;
 }
 
 export function myAuthData(data: MyAuthRouteData): { auth: MyAuthRouteData } {
