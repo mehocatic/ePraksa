@@ -313,3 +313,48 @@ $border: #374151;
         transform: translateY(0);
     }
 }
+.password-strength {
+  margin-top: -8px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  .bar {
+    flex: 1;
+    height: 6px;
+    border-radius: 4px;
+    background-color: #e0e0e0;
+
+    &.weak {
+      background-color: #f44336; // red
+      width: 33%;
+    }
+
+    &.medium {
+      background-color: #ff9800; // orange
+      width: 66%;
+    }
+
+    &.strong {
+      background-color: #4caf50; // green
+      width: 100%;
+    }
+  }
+
+  .label {
+    font-size: 12px;
+
+    .weak {
+      color: #f44336;
+    }
+
+    .medium {
+      color: #ff9800;
+    }
+
+    .strong {
+      color: #4caf50;
+    }
+  }
+}
