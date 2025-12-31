@@ -11,8 +11,9 @@ namespace ePraksa.Application.Modules.Internships.Commands.Create
         public int DurationMonths { get; set; }
         public string? Location { get; set; }
         public DateTime? DateEnd { get; set; }
+        public bool IsActive { get; set; }
 
-        // Lista ID-eva tehnologija koje student treba znati (npr. [1, 5, 12])
+        
         public List<int> TechnologyIds { get; set; } = new List<int>();
     }
 }

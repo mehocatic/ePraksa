@@ -1,0 +1,876 @@
+import { injectQuery as __vite__injectQuery } from "/@vite/client";import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/chunk-AMA2UK3G.js");import {
+  FitLoadingBarComponent,
+  FitPaginatorBarComponent,
+  FitTableSkeletonComponent,
+  SharedModule,
+  fit_loading_bar_component_exports,
+  fit_paginator_bar_component_exports,
+  fit_table_skeleton_component_exports
+} from "/chunk-EY4NM6SP.js";
+
+// src/app/modules/public/public-module.ts
+import { NgModule as NgModule2 } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+
+// src/app/modules/public/public-routing-module.ts
+import { NgModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import { RouterModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_router.js?v=9a902004";
+
+// src/app/modules/public/public-layout/public-layout.component.ts
+import { Component } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import * as i0 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import * as i2 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_common.js?v=9a902004";
+import * as i3 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_forms.js?v=9a902004";
+import * as i6 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_cdk_scrolling.js?v=9a902004";
+import * as i7 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_autocomplete.js?v=9a902004";
+import * as i8 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_cdk_bidi.js?v=9a902004";
+import * as i9 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_badge.js?v=9a902004";
+import * as i10 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_bottom-sheet.js?v=9a902004";
+import * as i11 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_button.js?v=9a902004";
+import * as i12 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_button-toggle.js?v=9a902004";
+import * as i13 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_card.js?v=9a902004";
+import * as i14 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_checkbox.js?v=9a902004";
+import * as i15 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_chips.js?v=9a902004";
+import * as i16 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_stepper.js?v=9a902004";
+import * as i17 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_datepicker.js?v=9a902004";
+import * as i18 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_dialog.js?v=9a902004";
+import * as i19 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_divider.js?v=9a902004";
+import * as i20 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_expansion.js?v=9a902004";
+import * as i21 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_form-field.js?v=9a902004";
+import * as i22 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_grid-list.js?v=9a902004";
+import * as i23 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_icon.js?v=9a902004";
+import * as i24 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_input.js?v=9a902004";
+import * as i25 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_cdk_text-field.js?v=9a902004";
+import * as i26 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_list.js?v=9a902004";
+import * as i27 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_menu.js?v=9a902004";
+import * as i28 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_paginator.js?v=9a902004";
+import * as i29 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_progress-bar.js?v=9a902004";
+import * as i30 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_progress-spinner.js?v=9a902004";
+import * as i31 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_radio.js?v=9a902004";
+import * as i32 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_core.js?v=9a902004";
+import * as i33 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_select.js?v=9a902004";
+import * as i34 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_sidenav.js?v=9a902004";
+import * as i35 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_slider.js?v=9a902004";
+import * as i36 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_slide-toggle.js?v=9a902004";
+import * as i37 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_snack-bar.js?v=9a902004";
+import * as i38 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_sort.js?v=9a902004";
+import * as i39 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_table.js?v=9a902004";
+import * as i40 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tabs.js?v=9a902004";
+import * as i41 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_toolbar.js?v=9a902004";
+import * as i42 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tooltip.js?v=9a902004";
+import * as i43 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tree.js?v=9a902004";
+import * as i44 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_router.js?v=9a902004";
+import * as i45 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@ngx-translate_core.js?v=9a902004";
+var _c0 = () => ["/auth/login"];
+var _c1 = () => ({ returnUrl: "/dashboard/student" });
+var _c2 = () => ({ returnUrl: "/dashboard/company" });
+var PublicLayoutComponent = class _PublicLayoutComponent {
+  currentYear = "2025";
+  static \u0275fac = function PublicLayoutComponent_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _PublicLayoutComponent)();
+  };
+  static \u0275cmp = /* @__PURE__ */ i0.\u0275\u0275defineComponent({ type: _PublicLayoutComponent, selectors: [["app-public-layout"]], standalone: false, decls: 285, vars: 8, consts: [[1, "landing"], [1, "landing-header"], [1, "nav", "container"], [1, "nav-left"], ["routerLink", "/", 1, "nav-logo"], [1, "nav-logo-text"], [1, "nav-links"], ["href", "#"], [3, "routerLink", "queryParams"], [1, "nav-right"], ["routerLink", "/auth/login", 1, "btn", "btn-secondary"], ["routerLink", "/auth/register", 1, "btn", "btn-text"], [1, "landing-main"], [1, "hero"], [1, "hero-bg"], [1, "hero-overlay"], [1, "hero-inner"], [1, "hero-title"], [1, "hero-subtitle"], [1, "hero-actions"], ["routerLink", "/auth/login", 1, "btn", "btn-primary"], [1, "btn-icon"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor"], ["stroke-linecap", "round", "stroke-linejoin", "round", "stroke-width", "2", "d", "M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"], ["routerLink", "/auth/login", 1, "btn", "btn-ghost"], ["stroke-linecap", "round", "stroke-linejoin", "round", "stroke-width", "2", "d", "M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"], [1, "trusted"], [1, "container", "trusted-inner"], [1, "trusted-logos"], [1, "section", "section-dark"], [1, "container"], [1, "section-header"], [1, "card-grid"], [1, "internship-card"], [1, "card-image", "card-image-1"], [1, "card-content"], [1, "company-avatar"], [1, "company-name"], [1, "card-desc"], [1, "tag-row"], [1, "card-footer"], [1, "location"], ["stroke-linecap", "round", "stroke-linejoin", "round", "stroke-width", "2", "d", "M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "stroke-width", "2", "d", "M15 11a3 3 0 11-6 0 3 3 0 016 0z"], [1, "card-image", "card-image-2"], [1, "card-image", "card-image-3"], [1, "section-footer"], ["href", "#", 1, "link-inline"], [1, "section"], [1, "journey-grid"], [1, "journey-card"], [1, "journey-icon"], ["stroke-linecap", "round", "stroke-linejoin", "round", "stroke-width", "2", "d", "M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "stroke-width", "2", "d", "M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"], [1, "testimonial-grid"], [1, "testimonial-card"], [1, "testimonial-text"], [1, "testimonial-user"], [1, "avatar"], [1, "name"], [1, "role"], [1, "cta"], [1, "cta-inner"], ["routerLink", "/auth/login", 1, "btn", "btn-cta"], [1, "landing-footer"], [1, "container", "footer-inner"], [1, "footer-top"], [1, "footer-brand"], [1, "footer-columns"], [1, "footer-col"], [1, "footer-bottom"], [1, "footer-icons"]], template: function PublicLayoutComponent_Template(rf, ctx) {
+    if (rf & 1) {
+      i0.\u0275\u0275elementStart(0, "div", 0)(1, "header", 1)(2, "nav", 2)(3, "div", 3)(4, "a", 4)(5, "span", 5);
+      i0.\u0275\u0275text(6, "e-Praksa");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(7, "div", 6)(8, "a", 7);
+      i0.\u0275\u0275text(9, "Browse Companies");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(10, "a", 7);
+      i0.\u0275\u0275text(11, "Pricing");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(12, "a", 8);
+      i0.\u0275\u0275text(13, "For Students");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(14, "a", 8);
+      i0.\u0275\u0275text(15, "For Companies");
+      i0.\u0275\u0275elementEnd()()();
+      i0.\u0275\u0275elementStart(16, "div", 9)(17, "button", 10);
+      i0.\u0275\u0275text(18, "Log In");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(19, "button", 11);
+      i0.\u0275\u0275text(20, "Sign Up");
+      i0.\u0275\u0275elementEnd()()()();
+      i0.\u0275\u0275elementStart(21, "main", 12)(22, "section", 13);
+      i0.\u0275\u0275element(23, "div", 14)(24, "div", 15);
+      i0.\u0275\u0275elementStart(25, "div", 16)(26, "h1", 17);
+      i0.\u0275\u0275text(27, " Unlock Your Future. ");
+      i0.\u0275\u0275element(28, "br");
+      i0.\u0275\u0275elementStart(29, "span");
+      i0.\u0275\u0275text(30, "Land the Internship");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275text(31, " That Matters. ");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(32, "p", 18);
+      i0.\u0275\u0275text(33, " e-Praksa is your launchpad. We bridge the gap between ambitious students and the world's most innovative companies. Stop searching, start building your career. ");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(34, "div", 19)(35, "button", 20)(36, "span", 21);
+      i0.\u0275\u0275namespaceSVG();
+      i0.\u0275\u0275elementStart(37, "svg", 22);
+      i0.\u0275\u0275element(38, "path", 23);
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275namespaceHTML();
+      i0.\u0275\u0275elementStart(39, "span");
+      i0.\u0275\u0275text(40, "Find Internships");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(41, "button", 24)(42, "span", 21);
+      i0.\u0275\u0275namespaceSVG();
+      i0.\u0275\u0275elementStart(43, "svg", 22);
+      i0.\u0275\u0275element(44, "path", 25);
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275namespaceHTML();
+      i0.\u0275\u0275elementStart(45, "span");
+      i0.\u0275\u0275text(46, "Post a Job");
+      i0.\u0275\u0275elementEnd()()()()();
+      i0.\u0275\u0275elementStart(47, "section", 26)(48, "div", 27)(49, "h3");
+      i0.\u0275\u0275text(50, "Trusted by the World's Most Innovative Companies");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(51, "div", 28)(52, "span");
+      i0.\u0275\u0275text(53, "KLIKA");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(54, "span");
+      i0.\u0275\u0275text(55, "ATLANTBH");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(56, "span");
+      i0.\u0275\u0275text(57, "AUTHORITY");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(58, "span");
+      i0.\u0275\u0275text(59, "MINISTRY");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(60, "span");
+      i0.\u0275\u0275text(61, "MISTRAL");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(62, "span");
+      i0.\u0275\u0275text(63, "CODEFORGE");
+      i0.\u0275\u0275elementEnd()()()();
+      i0.\u0275\u0275elementStart(64, "section", 29)(65, "div", 30)(66, "div", 31)(67, "h2");
+      i0.\u0275\u0275text(68, "Hand-Picked Opportunities");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(69, "p");
+      i0.\u0275\u0275text(70, " Explore internships from top companies, curated just for you. ");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(71, "div", 32)(72, "article", 33);
+      i0.\u0275\u0275element(73, "div", 34);
+      i0.\u0275\u0275elementStart(74, "div", 35);
+      i0.\u0275\u0275element(75, "div", 36);
+      i0.\u0275\u0275elementStart(76, "h3");
+      i0.\u0275\u0275text(77, "Frontend Developer Intern");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(78, "p", 37);
+      i0.\u0275\u0275text(79, "Innovatech");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(80, "p", 38);
+      i0.\u0275\u0275text(81, " Work with our frontend team to build amazing user experiences using React and TypeScript. ");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(82, "div", 39)(83, "span");
+      i0.\u0275\u0275text(84, "React");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(85, "span");
+      i0.\u0275\u0275text(86, "TypeScript");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(87, "span");
+      i0.\u0275\u0275text(88, "Frontend");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(89, "div", 40)(90, "div", 41);
+      i0.\u0275\u0275namespaceSVG();
+      i0.\u0275\u0275elementStart(91, "svg", 22);
+      i0.\u0275\u0275element(92, "path", 42)(93, "path", 43);
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275namespaceHTML();
+      i0.\u0275\u0275elementStart(94, "span");
+      i0.\u0275\u0275text(95, "Sarajevo");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(96, "a", 7);
+      i0.\u0275\u0275text(97, "View Details");
+      i0.\u0275\u0275elementEnd()()()();
+      i0.\u0275\u0275elementStart(98, "article", 33);
+      i0.\u0275\u0275element(99, "div", 44);
+      i0.\u0275\u0275elementStart(100, "div", 35);
+      i0.\u0275\u0275element(101, "div", 36);
+      i0.\u0275\u0275elementStart(102, "h3");
+      i0.\u0275\u0275text(103, "Backend Engineer Intern");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(104, "p", 37);
+      i0.\u0275\u0275text(105, "DataCore");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(106, "p", 38);
+      i0.\u0275\u0275text(107, " Join our backend team to develop scalable APIs and microservices with Node.js and GraphQL. ");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(108, "div", 39)(109, "span");
+      i0.\u0275\u0275text(110, "Node.js");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(111, "span");
+      i0.\u0275\u0275text(112, "GraphQL");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(113, "span");
+      i0.\u0275\u0275text(114, "Backend");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(115, "div", 40)(116, "div", 41);
+      i0.\u0275\u0275namespaceSVG();
+      i0.\u0275\u0275elementStart(117, "svg", 22);
+      i0.\u0275\u0275element(118, "path", 42)(119, "path", 43);
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275namespaceHTML();
+      i0.\u0275\u0275elementStart(120, "span");
+      i0.\u0275\u0275text(121, "Banja Luka");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(122, "a", 7);
+      i0.\u0275\u0275text(123, "View Details");
+      i0.\u0275\u0275elementEnd()()()();
+      i0.\u0275\u0275elementStart(124, "article", 33);
+      i0.\u0275\u0275element(125, "div", 45);
+      i0.\u0275\u0275elementStart(126, "div", 35);
+      i0.\u0275\u0275element(127, "div", 36);
+      i0.\u0275\u0275elementStart(128, "h3");
+      i0.\u0275\u0275text(129, "UI/UX Design Intern");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(130, "p", 37);
+      i0.\u0275\u0275text(131, "Creative Minds");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(132, "p", 38);
+      i0.\u0275\u0275text(133, " Collaborate with product managers and engineers to design intuitive and beautiful interfaces. ");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(134, "div", 39)(135, "span");
+      i0.\u0275\u0275text(136, "Figma");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(137, "span");
+      i0.\u0275\u0275text(138, "UI/UX");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(139, "span");
+      i0.\u0275\u0275text(140, "Design");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(141, "div", 40)(142, "div", 41);
+      i0.\u0275\u0275namespaceSVG();
+      i0.\u0275\u0275elementStart(143, "svg", 22);
+      i0.\u0275\u0275element(144, "path", 42)(145, "path", 43);
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275namespaceHTML();
+      i0.\u0275\u0275elementStart(146, "span");
+      i0.\u0275\u0275text(147, "Mostar (Remote)");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(148, "a", 7);
+      i0.\u0275\u0275text(149, "View Details");
+      i0.\u0275\u0275elementEnd()()()()();
+      i0.\u0275\u0275elementStart(150, "div", 46)(151, "a", 47);
+      i0.\u0275\u0275text(152, "Browse All Internships \u2192");
+      i0.\u0275\u0275elementEnd()()()();
+      i0.\u0275\u0275elementStart(153, "section", 48)(154, "div", 30)(155, "div", 31)(156, "h2");
+      i0.\u0275\u0275text(157, "Your Career Journey, Simplified");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(158, "p");
+      i0.\u0275\u0275text(159, "Get started in just a few simple steps.");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(160, "div", 49)(161, "article", 50)(162, "div", 51);
+      i0.\u0275\u0275namespaceSVG();
+      i0.\u0275\u0275elementStart(163, "svg", 22);
+      i0.\u0275\u0275element(164, "path", 52);
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275namespaceHTML();
+      i0.\u0275\u0275elementStart(165, "h3");
+      i0.\u0275\u0275text(166, "Create Your Profile");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(167, "p");
+      i0.\u0275\u0275text(168, " Build a standout profile showcasing your skills, projects, and experience to attract top employers. ");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(169, "article", 50)(170, "div", 51);
+      i0.\u0275\u0275namespaceSVG();
+      i0.\u0275\u0275elementStart(171, "svg", 22);
+      i0.\u0275\u0275element(172, "path", 23);
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275namespaceHTML();
+      i0.\u0275\u0275elementStart(173, "h3");
+      i0.\u0275\u0275text(174, "Discover & Apply");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(175, "p");
+      i0.\u0275\u0275text(176, " Browse thousands of opportunities and apply with a single click. Track your application status in real-time. ");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(177, "article", 50)(178, "div", 51);
+      i0.\u0275\u0275namespaceSVG();
+      i0.\u0275\u0275elementStart(179, "svg", 22);
+      i0.\u0275\u0275element(180, "path", 53);
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275namespaceHTML();
+      i0.\u0275\u0275elementStart(181, "h3");
+      i0.\u0275\u0275text(182, "Get Hired");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(183, "p");
+      i0.\u0275\u0275text(184, " Land your dream internship and kickstart your career. Gain valuable experience and make an impact. ");
+      i0.\u0275\u0275elementEnd()()()()();
+      i0.\u0275\u0275elementStart(185, "section", 29)(186, "div", 30)(187, "div", 31)(188, "h2");
+      i0.\u0275\u0275text(189, "Hear From Our Community");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(190, "p");
+      i0.\u0275\u0275text(191, "See how e-Praksa has changed careers and companies.");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(192, "div", 54)(193, "article", 55)(194, "p", 56);
+      i0.\u0275\u0275text(195, ' "e-Praksa helped me land my dream internship! The platform is intuitive and the progress tracking is a fantastic feature." ');
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(196, "div", 57)(197, "div", 58);
+      i0.\u0275\u0275text(198, "A");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(199, "div")(200, "p", 59);
+      i0.\u0275\u0275text(201, "Aisa Redzic");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(202, "p", 60);
+      i0.\u0275\u0275text(203, "Frontend Intern @ Innovatech");
+      i0.\u0275\u0275elementEnd()()()();
+      i0.\u0275\u0275elementStart(204, "article", 55)(205, "p", 56);
+      i0.\u0275\u0275text(206, ' "We found our best interns through e-Praksa. The quality of student profiles is exceptional, making our hiring process much smoother." ');
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(207, "div", 57)(208, "div", 58);
+      i0.\u0275\u0275text(209, "M");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(210, "div")(211, "p", 59);
+      i0.\u0275\u0275text(212, "Meho Catic");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(213, "p", 60);
+      i0.\u0275\u0275text(214, "Hiring Manager @ DataCore");
+      i0.\u0275\u0275elementEnd()()()();
+      i0.\u0275\u0275elementStart(215, "article", 55)(216, "p", 56);
+      i0.\u0275\u0275text(217, ' "I love the gamification with badges! It motivated me to complete my profile and apply to more positions." ');
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(218, "div", 57)(219, "div", 58);
+      i0.\u0275\u0275text(220, "J");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(221, "div")(222, "p", 59);
+      i0.\u0275\u0275text(223, "Jana Jankovic");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(224, "p", 60);
+      i0.\u0275\u0275text(225, "UX Design Student");
+      i0.\u0275\u0275elementEnd()()()()()()();
+      i0.\u0275\u0275elementStart(226, "section", 61)(227, "div", 30)(228, "div", 62)(229, "h2");
+      i0.\u0275\u0275text(230, "Ready to Make Your Mark?");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(231, "p");
+      i0.\u0275\u0275text(232, " Join a thriving community of students and employers. Your next big opportunity is just a click away. ");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(233, "button", 63);
+      i0.\u0275\u0275text(234, "Get Started For Free");
+      i0.\u0275\u0275elementEnd()()()()();
+      i0.\u0275\u0275elementStart(235, "footer", 64)(236, "div", 65)(237, "div", 66)(238, "div", 67)(239, "a", 4)(240, "span", 5);
+      i0.\u0275\u0275text(241, "e-Praksa");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(242, "p");
+      i0.\u0275\u0275text(243, " Connecting the next generation of tech talent with leading companies. ");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(244, "div", 68)(245, "div", 69)(246, "h4");
+      i0.\u0275\u0275text(247, "For Students");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(248, "a", 7);
+      i0.\u0275\u0275text(249, "Find Internships");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(250, "a", 7);
+      i0.\u0275\u0275text(251, "Student Dashboard");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(252, "a", 7);
+      i0.\u0275\u0275text(253, "Resources");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(254, "div", 69)(255, "h4");
+      i0.\u0275\u0275text(256, "For Companies");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(257, "a", 7);
+      i0.\u0275\u0275text(258, "Post an Internship");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(259, "a", 7);
+      i0.\u0275\u0275text(260, "Company Dashboard");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(261, "a", 7);
+      i0.\u0275\u0275text(262, "Pricing");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(263, "div", 69)(264, "h4");
+      i0.\u0275\u0275text(265, "Company");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(266, "a", 7);
+      i0.\u0275\u0275text(267, "About Us");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(268, "a", 7);
+      i0.\u0275\u0275text(269, "Contact");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(270, "a", 7);
+      i0.\u0275\u0275text(271, "Privacy Policy");
+      i0.\u0275\u0275elementEnd()();
+      i0.\u0275\u0275elementStart(272, "div", 69)(273, "h4");
+      i0.\u0275\u0275text(274, "Connect");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(275, "a", 7);
+      i0.\u0275\u0275text(276, "LinkedIn");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(277, "a", 7);
+      i0.\u0275\u0275text(278, "Twitter");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275elementStart(279, "a", 7);
+      i0.\u0275\u0275text(280, "GitHub");
+      i0.\u0275\u0275elementEnd()()()();
+      i0.\u0275\u0275elementStart(281, "div", 70)(282, "p");
+      i0.\u0275\u0275text(283, "\xA9 2025 e-Praksa. All rights reserved.");
+      i0.\u0275\u0275elementEnd();
+      i0.\u0275\u0275element(284, "div", 71);
+      i0.\u0275\u0275elementEnd()()()();
+    }
+    if (rf & 2) {
+      i0.\u0275\u0275advance(12);
+      i0.\u0275\u0275property("routerLink", i0.\u0275\u0275pureFunction0(4, _c0))("queryParams", i0.\u0275\u0275pureFunction0(5, _c1));
+      i0.\u0275\u0275advance(2);
+      i0.\u0275\u0275property("routerLink", i0.\u0275\u0275pureFunction0(6, _c0))("queryParams", i0.\u0275\u0275pureFunction0(7, _c2));
+    }
+  }, dependencies: [FitPaginatorBarComponent, i2.NgClass, i2.NgComponentOutlet, i2.NgForOf, i2.NgIf, i2.NgTemplateOutlet, i2.NgStyle, i2.NgSwitch, i2.NgSwitchCase, i2.NgSwitchDefault, i2.NgPlural, i2.NgPluralCase, i3.\u0275NgNoValidate, i3.NgSelectOption, i3.\u0275NgSelectMultipleOption, i3.DefaultValueAccessor, i3.NumberValueAccessor, i3.RangeValueAccessor, i3.CheckboxControlValueAccessor, i3.SelectControlValueAccessor, i3.SelectMultipleControlValueAccessor, i3.RadioControlValueAccessor, i3.NgControlStatus, i3.NgControlStatusGroup, i3.RequiredValidator, i3.MinLengthValidator, i3.MaxLengthValidator, i3.PatternValidator, i3.CheckboxRequiredValidator, i3.EmailValidator, i3.MinValidator, i3.MaxValidator, i3.FormControlDirective, i3.FormGroupDirective, i3.FormArrayDirective, i3.FormControlName, i3.FormGroupName, i3.FormArrayName, i3.NgModel, i3.NgModelGroup, i3.NgForm, FitLoadingBarComponent, FitTableSkeletonComponent, i6.CdkScrollable, i7.MatAutocomplete, i7.MatOption, i7.MatOptgroup, i8.Dir, i7.MatAutocompleteTrigger, i7.MatAutocompleteOrigin, i9.MatBadge, i10.MatBottomSheetContainer, i11.MatButton, i11.MatMiniFabButton, i11.MatIconButton, i11.MatFabButton, i12.MatButtonToggleGroup, i12.MatButtonToggle, i13.MatCard, i13.MatCardActions, i13.MatCardAvatar, i13.MatCardContent, i13.MatCardFooter, i13.MatCardHeader, i13.MatCardImage, i13.MatCardLgImage, i13.MatCardMdImage, i13.MatCardSmImage, i13.MatCardSubtitle, i13.MatCardTitle, i13.MatCardTitleGroup, i13.MatCardXlImage, i14.MatCheckbox, i15.MatChip, i15.MatChipAvatar, i15.MatChipEdit, i15.MatChipEditInput, i15.MatChipGrid, i15.MatChipInput, i15.MatChipListbox, i15.MatChipOption, i15.MatChipRemove, i15.MatChipRow, i15.MatChipSet, i15.MatChipTrailingIcon, i16.MatStep, i16.MatStepLabel, i16.MatStepper, i16.MatStepperNext, i16.MatStepperPrevious, i16.MatStepHeader, i16.MatStepperIcon, i16.MatStepContent, i17.MatCalendar, i17.MatCalendarBody, i17.MatDatepicker, i17.MatDatepickerContent, i17.MatDatepickerInput, i17.MatDatepickerToggle, i17.MatDatepickerToggleIcon, i17.MatMonthView, i17.MatYearView, i17.MatMultiYearView, i17.MatCalendarHeader, i17.MatDateRangeInput, i17.MatStartDate, i17.MatEndDate, i17.MatDateRangePicker, i17.MatDatepickerActions, i17.MatDatepickerCancel, i17.MatDatepickerApply, i18.MatDialogContainer, i18.MatDialogClose, i18.MatDialogTitle, i18.MatDialogActions, i18.MatDialogContent, i19.MatDivider, i20.MatAccordion, i20.MatExpansionPanel, i20.MatExpansionPanelActionRow, i20.MatExpansionPanelHeader, i20.MatExpansionPanelTitle, i20.MatExpansionPanelDescription, i20.MatExpansionPanelContent, i21.MatFormField, i21.MatLabel, i21.MatHint, i21.MatError, i21.MatPrefix, i21.MatSuffix, i22.MatGridList, i22.MatGridTile, i22.MatGridTileText, i22.MatLine, i22.MatGridTileHeaderCssMatStyler, i22.MatGridTileFooterCssMatStyler, i22.MatGridAvatarCssMatStyler, i23.MatIcon, i24.MatInput, i25.CdkAutofill, i25.CdkTextareaAutosize, i26.MatList, i26.MatActionList, i26.MatNavList, i26.MatSelectionList, i26.MatListItem, i26.MatListOption, i26.MatListItemAvatar, i26.MatListItemIcon, i26.MatListSubheaderCssMatStyler, i26.MatListItemLine, i26.MatListItemTitle, i26.MatListItemMeta, i27.MatMenu, i27.MatMenuItem, i27.MatMenuContent, i27.MatMenuTrigger, i27.MatContextMenuTrigger, i28.MatPaginator, i29.MatProgressBar, i30.MatProgressSpinner, i31.MatRadioGroup, i31.MatRadioButton, i32.MatRipple, i33.MatSelect, i33.MatSelectTrigger, i34.MatDrawer, i34.MatDrawerContainer, i34.MatDrawerContent, i34.MatSidenav, i34.MatSidenavContainer, i34.MatSidenavContent, i35.MatSlider, i35.MatSliderThumb, i35.MatSliderRangeThumb, i36.MatSlideToggle, i37.MatSnackBarContainer, i37.MatSnackBarLabel, i37.MatSnackBarActions, i37.MatSnackBarAction, i38.MatSort, i38.MatSortHeader, i39.MatTable, i39.MatRecycleRows, i39.MatHeaderCellDef, i39.MatHeaderRowDef, i39.MatColumnDef, i39.MatCellDef, i39.MatRowDef, i39.MatFooterCellDef, i39.MatFooterRowDef, i39.MatHeaderCell, i39.MatCell, i39.MatFooterCell, i39.MatHeaderRow, i39.MatRow, i39.MatFooterRow, i39.MatNoDataRow, i39.MatTextColumn, i40.MatTabContent, i40.MatTabLabel, i40.MatTab, i40.MatTabGroup, i40.MatTabNav, i40.MatTabNavPanel, i40.MatTabLink, i41.MatToolbar, i41.MatToolbarRow, i42.MatTooltip, i42.TooltipComponent, i43.MatNestedTreeNode, i43.MatTreeNodeDef, i43.MatTreeNodePadding, i43.MatTreeNodeToggle, i43.MatTree, i43.MatTreeNode, i43.MatTreeNodeOutlet, i44.RouterOutlet, i44.RouterLink, i44.RouterLinkActive, i44.\u0275EmptyOutletComponent, i2.AsyncPipe, i2.UpperCasePipe, i2.LowerCasePipe, i2.JsonPipe, i2.SlicePipe, i2.DecimalPipe, i2.PercentPipe, i2.TitleCasePipe, i2.CurrencyPipe, i2.DatePipe, i2.I18nPluralPipe, i2.I18nSelectPipe, i2.KeyValuePipe, i45.TranslatePipe], styles: ['\n\n.landing[_ngcontent-%COMP%] {\n  min-height: 100vh;\n  background-color: #0d1117;\n  color: #f9fafb;\n  font-family:\n    system-ui,\n    -apple-system,\n    BlinkMacSystemFont,\n    "Segoe UI",\n    sans-serif;\n}\n.container[_ngcontent-%COMP%] {\n  max-width: 1120px;\n  margin: 0 auto;\n  padding: 0 1.5rem;\n}\n.landing-main[_ngcontent-%COMP%] {\n  padding-bottom: 4rem;\n}\n.landing-header[_ngcontent-%COMP%] {\n  position: sticky;\n  top: 0;\n  z-index: 40;\n  background: rgba(13, 17, 23, 0.9);\n  -webkit-backdrop-filter: blur(10px);\n  backdrop-filter: blur(10px);\n  border-bottom: 1px solid rgba(31, 41, 55, 0.9);\n}\n.nav[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding: 0.9rem 0;\n  gap: 1.5rem;\n}\n.nav-left[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 2rem;\n}\n.nav-logo[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.5rem;\n  text-decoration: none;\n}\n.nav-logo-icon[_ngcontent-%COMP%] {\n  width: 2rem;\n  height: 2rem;\n  border-radius: 999px;\n  background:\n    linear-gradient(\n      135deg,\n      #3b82f6,\n      #6366f1);\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n}\n.nav-logo-icon[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 1.3rem;\n  height: 1.3rem;\n  color: #fff;\n}\n.nav-logo-text[_ngcontent-%COMP%] {\n  font-weight: 700;\n  font-size: 1.1rem;\n  color: #3b82f6;\n}\n.nav-links[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 1.25rem;\n  font-size: 0.9rem;\n}\n.nav-links[_ngcontent-%COMP%]   a[_ngcontent-%COMP%] {\n  color: #d1d5db;\n  text-decoration: none;\n  transition: color 0.18s ease;\n}\n.nav-links[_ngcontent-%COMP%]   a[_ngcontent-%COMP%]:hover {\n  color: #ffffff;\n}\n@media (max-width: 900px) {\n  .nav-links[_ngcontent-%COMP%] {\n    display: none;\n  }\n}\n.nav-right[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n@media (max-width: 640px) {\n  .nav-right[_ngcontent-%COMP%]   .btn-text[_ngcontent-%COMP%] {\n    display: none;\n  }\n}\n.icon-button[_ngcontent-%COMP%] {\n  border: none;\n  background: none;\n  padding: 0;\n  cursor: pointer;\n  color: #9ca3af;\n  display: inline-flex;\n}\n.icon-button[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 1.5rem;\n  height: 1.5rem;\n}\n.icon-button[_ngcontent-%COMP%]:hover {\n  color: #ffffff;\n}\n.btn[_ngcontent-%COMP%] {\n  border-radius: 0.375rem;\n  padding: 0.55rem 1.4rem;\n  font-size: 0.9rem;\n  font-weight: 500;\n  border: 1px solid transparent;\n  cursor: pointer;\n  display: inline-flex;\n  align-items: center;\n  gap: 0.45rem;\n  transition:\n    background-color 0.18s ease,\n    border-color 0.18s ease,\n    color 0.18s ease,\n    box-shadow 0.18s ease;\n}\n.btn-primary[_ngcontent-%COMP%] {\n  background: rgba(255, 255, 255, 0.1);\n  border-color: rgba(255, 255, 255, 0.2);\n  color: #ffffff;\n}\n.btn-primary[_ngcontent-%COMP%]:hover {\n  background: rgba(255, 255, 255, 0.2);\n}\n.btn-ghost[_ngcontent-%COMP%] {\n  background: rgba(55, 65, 81, 0.5);\n  border-color: rgba(75, 85, 99, 0.8);\n  color: #ffffff;\n}\n.btn-ghost[_ngcontent-%COMP%]:hover {\n  background: rgba(75, 85, 99, 0.6);\n}\n.btn-secondary[_ngcontent-%COMP%] {\n  background: #111827;\n  color: #ffffff;\n  border-color: #1f2937;\n}\n.btn-secondary[_ngcontent-%COMP%]:hover {\n  background: #374151;\n}\n.btn-text[_ngcontent-%COMP%] {\n  border: none;\n  background: none;\n  color: #d1d5db;\n}\n.btn-text[_ngcontent-%COMP%]:hover {\n  color: #ffffff;\n}\n.btn-icon[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 1.1rem;\n  height: 1.1rem;\n}\n.hero[_ngcontent-%COMP%] {\n  position: relative;\n  height: 100vh;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  text-align: center;\n  color: #ffffff;\n  overflow: hidden;\n}\n@media (max-width: 768px) {\n  .hero[_ngcontent-%COMP%] {\n    height: 520px;\n  }\n}\n.hero-bg[_ngcontent-%COMP%] {\n  position: absolute;\n  inset: 0;\n  background-image: url(https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2000&auto=format&fit=crop);\n  background-size: cover;\n  background-position: center;\n}\n.hero-overlay[_ngcontent-%COMP%] {\n  position: absolute;\n  inset: 0;\n  background-color: rgba(13, 17, 23, 0.75);\n}\n.hero-inner[_ngcontent-%COMP%] {\n  position: relative;\n  z-index: 1;\n  padding: 0 1.5rem;\n  max-width: 960px;\n}\n.hero-title[_ngcontent-%COMP%] {\n  font-size: clamp(2.4rem, 4vw, 3.5rem);\n  font-weight: 800;\n  margin-bottom: 1rem;\n  line-height: 1.15;\n}\n.hero-title[_ngcontent-%COMP%]   span[_ngcontent-%COMP%] {\n  color: #60a5fa;\n}\n.hero-subtitle[_ngcontent-%COMP%] {\n  font-size: 1.05rem;\n  max-width: 48rem;\n  margin: 0 auto 1.8rem auto;\n  color: #d1d5db;\n}\n.hero-actions[_ngcontent-%COMP%] {\n  display: flex;\n  justify-content: center;\n  gap: 1rem;\n  flex-wrap: wrap;\n}\n.trusted[_ngcontent-%COMP%] {\n  padding: 3.5rem 0;\n  background-color: #0d1117;\n}\n.trusted-inner[_ngcontent-%COMP%] {\n  text-align: center;\n}\n.trusted-inner[_ngcontent-%COMP%]   h3[_ngcontent-%COMP%] {\n  font-size: 0.8rem;\n  text-transform: uppercase;\n  letter-spacing: 0.18em;\n  color: #6b7280;\n  margin-bottom: 2rem;\n}\n.trusted-logos[_ngcontent-%COMP%] {\n  display: flex;\n  flex-wrap: wrap;\n  justify-content: center;\n  gap: 2.5rem 3rem;\n}\n.trusted-logos[_ngcontent-%COMP%]   span[_ngcontent-%COMP%] {\n  color: #6b7280;\n  font-weight: 700;\n  font-size: 1.35rem;\n  letter-spacing: 0.25em;\n}\n.section[_ngcontent-%COMP%] {\n  padding: 5rem 0;\n}\n.section.section-dark[_ngcontent-%COMP%] {\n  background-color: #101827;\n}\n.section-header[_ngcontent-%COMP%] {\n  text-align: center;\n  margin-bottom: 3rem;\n}\n.section-header[_ngcontent-%COMP%]   h2[_ngcontent-%COMP%] {\n  font-size: 2rem;\n  font-weight: 800;\n  margin-bottom: 0.5rem;\n}\n.section-header[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n  font-size: 1rem;\n  color: #9ca3af;\n  max-width: 32rem;\n  margin: 0 auto;\n}\n.card-grid[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: 1fr;\n  gap: 2rem;\n}\n@media (min-width: 768px) {\n  .card-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(2, 1fr);\n  }\n}\n@media (min-width: 1024px) {\n  .card-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(3, 1fr);\n  }\n}\n.internship-card[_ngcontent-%COMP%] {\n  background-color: #0d1117;\n  border-radius: 1rem;\n  border: 1px solid rgba(55, 65, 81, 0.5);\n  overflow: hidden;\n  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);\n  transform: translateY(0);\n  transition: transform 0.25s ease;\n}\n.internship-card[_ngcontent-%COMP%]:hover {\n  transform: translateY(-8px);\n}\n.card-image[_ngcontent-%COMP%] {\n  height: 10rem;\n  background-size: cover;\n  background-position: center;\n  position: relative;\n}\n.card-image[_ngcontent-%COMP%]::after {\n  content: "";\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.5);\n}\n.card-image-1[_ngcontent-%COMP%] {\n  background-image: url(https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=800&auto=format&fit=crop);\n}\n.card-image-2[_ngcontent-%COMP%] {\n  background-image: url(https://images.unsplash.com/photo-1550439062-609e1531270e?q=80&w=800&auto=format&fit=crop);\n}\n.card-image-3[_ngcontent-%COMP%] {\n  background-image: url(https://images.unsplash.com/photo-1587440871875-191322ee64b0?q=80&w=800&auto=format&fit=crop);\n}\n.card-content[_ngcontent-%COMP%] {\n  position: relative;\n  padding: 1.5rem;\n  padding-top: 2.5rem;\n}\n.company-avatar[_ngcontent-%COMP%] {\n  position: absolute;\n  top: -1.7rem;\n  left: 1.5rem;\n  width: 3.2rem;\n  height: 3.2rem;\n  border-radius: 999px;\n  border: 4px solid #0d1117;\n  background-color: #374151;\n}\n.card-content[_ngcontent-%COMP%]   h3[_ngcontent-%COMP%] {\n  font-size: 1.1rem;\n  font-weight: 700;\n  margin-bottom: 0.25rem;\n}\n.company-name[_ngcontent-%COMP%] {\n  font-size: 0.85rem;\n  color: #60a5fa;\n  margin-bottom: 0.6rem;\n}\n.card-desc[_ngcontent-%COMP%] {\n  font-size: 0.85rem;\n  color: #9ca3af;\n  margin-bottom: 0.9rem;\n  min-height: 2.2rem;\n}\n.tag-row[_ngcontent-%COMP%] {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.4rem;\n  margin-bottom: 1rem;\n}\n.tag-row[_ngcontent-%COMP%]   span[_ngcontent-%COMP%] {\n  font-size: 0.75rem;\n  padding: 0.25rem 0.7rem;\n  border-radius: 999px;\n  background-color: #111827;\n  color: #e5e7eb;\n}\n.card-footer[_ngcontent-%COMP%] {\n  border-top: 1px solid rgba(55, 65, 81, 0.5);\n  padding-top: 0.9rem;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  font-size: 0.8rem;\n  color: #9ca3af;\n}\n.card-footer[_ngcontent-%COMP%]   a[_ngcontent-%COMP%] {\n  color: #ffffff;\n  font-weight: 600;\n  text-decoration: none;\n}\n.card-footer[_ngcontent-%COMP%]   a[_ngcontent-%COMP%]:hover {\n  color: #60a5fa;\n}\n.location[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 0.35rem;\n}\n.location[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 1rem;\n  height: 1rem;\n}\n.section-footer[_ngcontent-%COMP%] {\n  text-align: center;\n  margin-top: 2.5rem;\n}\n.link-inline[_ngcontent-%COMP%] {\n  color: #60a5fa;\n  font-weight: 500;\n  text-decoration: none;\n}\n.link-inline[_ngcontent-%COMP%]:hover {\n  color: #93c5fd;\n}\n.journey-grid[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: 1fr;\n  gap: 2rem;\n  text-align: center;\n}\n@media (min-width: 768px) {\n  .journey-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(3, 1fr);\n  }\n}\n.journey-card[_ngcontent-%COMP%] {\n  background-color: #101827;\n  border-radius: 1rem;\n  padding: 2rem;\n  border: 1px solid rgba(31, 41, 55, 0.9);\n}\n.journey-card[_ngcontent-%COMP%]   h3[_ngcontent-%COMP%] {\n  font-size: 1.1rem;\n  margin-bottom: 0.4rem;\n}\n.journey-card[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n  font-size: 0.9rem;\n  color: #9ca3af;\n}\n.journey-icon[_ngcontent-%COMP%] {\n  width: 4rem;\n  height: 4rem;\n  border-radius: 0.9rem;\n  margin: 0 auto 1rem auto;\n  background-color: rgba(59, 130, 246, 0.12);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n.journey-icon[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 2rem;\n  height: 2rem;\n  color: #60a5fa;\n}\n.testimonial-grid[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: 1fr;\n  gap: 2rem;\n}\n@media (min-width: 768px) {\n  .testimonial-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(3, 1fr);\n  }\n}\n.testimonial-card[_ngcontent-%COMP%] {\n  background-color: #0d1117;\n  border-radius: 1rem;\n  border: 1px solid rgba(31, 41, 55, 0.8);\n  padding: 2rem;\n}\n.testimonial-text[_ngcontent-%COMP%] {\n  font-size: 0.95rem;\n  color: #e5e7eb;\n  font-style: italic;\n  margin-bottom: 1.5rem;\n}\n.testimonial-user[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 0.8rem;\n}\n.avatar[_ngcontent-%COMP%] {\n  width: 3rem;\n  height: 3rem;\n  border-radius: 999px;\n  background:\n    linear-gradient(\n      135deg,\n      #3b82f6,\n      #6366f1);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  font-weight: 600;\n}\n.name[_ngcontent-%COMP%] {\n  font-size: 0.95rem;\n  font-weight: 600;\n}\n.role[_ngcontent-%COMP%] {\n  font-size: 0.8rem;\n  color: #9ca3af;\n}\n.cta[_ngcontent-%COMP%] {\n  padding: 4rem 0;\n  background-color: #0d1117;\n}\n.cta-inner[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      90deg,\n      #2563eb,\n      #4f46e5);\n  border-radius: 1rem;\n  text-align: center;\n  padding: 3.5rem 2rem;\n  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.8);\n}\n.cta-inner[_ngcontent-%COMP%]   h2[_ngcontent-%COMP%] {\n  font-size: 2rem;\n  font-weight: 800;\n  margin-bottom: 0.75rem;\n}\n.cta-inner[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n  font-size: 1rem;\n  color: #dbeafe;\n  max-width: 32rem;\n  margin: 0 auto 1.9rem auto;\n}\n.btn-cta[_ngcontent-%COMP%] {\n  background: #ffffff;\n  color: #1d4ed8;\n  padding-inline: 2.2rem;\n  padding-block: 0.8rem;\n  border-radius: 0.5rem;\n  font-weight: 600;\n  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.7);\n}\n.btn-cta[_ngcontent-%COMP%]:hover {\n  background: #f3f4f6;\n}\n.landing-footer[_ngcontent-%COMP%] {\n  background-color: #0d1117;\n  border-top: 1px solid rgba(31, 41, 55, 0.6);\n  padding: 3rem 0 2.5rem;\n}\n.footer-inner[_ngcontent-%COMP%] {\n  display: flex;\n  flex-direction: column;\n  gap: 2.5rem;\n}\n.footer-top[_ngcontent-%COMP%] {\n  display: flex;\n  flex-direction: column;\n  gap: 2.5rem;\n}\n@media (min-width: 768px) {\n  .footer-top[_ngcontent-%COMP%] {\n    flex-direction: row;\n    justify-content: space-between;\n    align-items: flex-start;\n  }\n}\n.footer-brand[_ngcontent-%COMP%] {\n  max-width: 320px;\n}\n.footer-brand[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n  margin-top: 0.75rem;\n  font-size: 0.85rem;\n  color: #9ca3af;\n}\n.footer-columns[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 1.5rem;\n  grid-template-columns: repeat(2, minmax(120px, 1fr));\n}\n@media (min-width: 640px) {\n  .footer-columns[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(4, minmax(120px, 1fr));\n  }\n}\n.footer-col[_ngcontent-%COMP%]   h4[_ngcontent-%COMP%] {\n  font-size: 0.9rem;\n  font-weight: 600;\n  margin-bottom: 0.6rem;\n}\n.footer-col[_ngcontent-%COMP%]   a[_ngcontent-%COMP%] {\n  display: block;\n  font-size: 0.85rem;\n  color: #9ca3af;\n  margin-top: 0.25rem;\n  text-decoration: none;\n}\n.footer-col[_ngcontent-%COMP%]   a[_ngcontent-%COMP%]:hover {\n  color: #ffffff;\n}\n.footer-bottom[_ngcontent-%COMP%] {\n  border-top: 1px solid rgba(31, 41, 55, 0.7);\n  padding-top: 1.2rem;\n  display: flex;\n  flex-direction: column;\n  gap: 0.75rem;\n  justify-content: space-between;\n  align-items: center;\n  font-size: 0.8rem;\n  color: #6b7280;\n}\n@media (min-width: 640px) {\n  .footer-bottom[_ngcontent-%COMP%] {\n    flex-direction: row;\n  }\n}\n.footer-icons[_ngcontent-%COMP%] {\n  display: flex;\n  gap: 0.75rem;\n}\n/*# sourceMappingURL=public-layout.component.css.map */'] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i0.\u0275setClassMetadata(PublicLayoutComponent, [{
+    type: Component,
+    args: [{ selector: "app-public-layout", standalone: false, template: `<div class="landing">\r
+  <!-- HEADER -->\r
+  <header class="landing-header">\r
+    <nav class="nav container">\r
+      <div class="nav-left">\r
+        <a class="nav-logo" routerLink="/">\r
+\r
+          <span class="nav-logo-text">e-Praksa</span>\r
+        </a>\r
+\r
+        <div class="nav-links">\r
+          <a href="#">Browse Companies</a>\r
+\r
+          <a href="#">Pricing</a>\r
+          <a [routerLink]="['/auth/login']" [queryParams]="{ returnUrl: '/dashboard/student' }">For Students</a>\r
+          <a [routerLink]="['/auth/login']" [queryParams]="{ returnUrl: '/dashboard/company' }">For Companies</a>\r
+        </div>\r
+      </div>\r
+\r
+      <div class="nav-right">\r
+\r
+        <button class="btn btn-secondary" routerLink="/auth/login">Log In</button>\r
+        <button class="btn btn-text" routerLink="/auth/register">Sign Up</button>\r
+      </div>\r
+    </nav>\r
+  </header>\r
+\r
+  <main class="landing-main">\r
+    <!-- HERO -->\r
+    <section class="hero">\r
+      <div class="hero-bg"></div>\r
+      <div class="hero-overlay"></div>\r
+\r
+      <div class="hero-inner">\r
+        <h1 class="hero-title">\r
+          Unlock Your Future.\r
+          <br />\r
+          <span>Land the Internship</span> That Matters.\r
+        </h1>\r
+        <p class="hero-subtitle">\r
+          e-Praksa is your launchpad. We bridge the gap between ambitious\r
+          students and the world's most innovative companies. Stop searching,\r
+          start building your career.\r
+        </p>\r
+\r
+        <div class="hero-actions">\r
+          <button class="btn btn-primary" routerLink="/auth/login">\r
+            <span class="btn-icon">\r
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">\r
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"\r
+                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />\r
+              </svg>\r
+            </span>\r
+            <span>Find Internships</span>\r
+          </button>\r
+\r
+          <button class="btn btn-ghost" routerLink="/auth/login">\r
+            <span class="btn-icon">\r
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">\r
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"\r
+                  d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />\r
+              </svg>\r
+            </span>\r
+            <span>Post a Job</span>\r
+          </button>\r
+        </div>\r
+      </div>\r
+    </section>\r
+\r
+    <!-- TRUSTED BY -->\r
+    <section class="trusted">\r
+      <div class="container trusted-inner">\r
+        <h3>Trusted by the World's Most Innovative Companies</h3>\r
+        <div class="trusted-logos">\r
+          <span>KLIKA</span>\r
+          <span>ATLANTBH</span>\r
+          <span>AUTHORITY</span>\r
+          <span>MINISTRY</span>\r
+          <span>MISTRAL</span>\r
+          <span>CODEFORGE</span>\r
+        </div>\r
+      </div>\r
+    </section>\r
+\r
+    <!-- HAND-PICKED OPPORTUNITIES -->\r
+    <section class="section section-dark">\r
+      <div class="container">\r
+        <div class="section-header">\r
+          <h2>Hand-Picked Opportunities</h2>\r
+          <p>\r
+            Explore internships from top companies, curated just for you.\r
+          </p>\r
+        </div>\r
+\r
+        <div class="card-grid">\r
+          <!-- Card 1 -->\r
+          <article class="internship-card">\r
+            <div class="card-image card-image-1"></div>\r
+            <div class="card-content">\r
+              <div class="company-avatar"></div>\r
+              <h3>Frontend Developer Intern</h3>\r
+              <p class="company-name">Innovatech</p>\r
+              <p class="card-desc">\r
+                Work with our frontend team to build amazing user experiences\r
+                using React and TypeScript.\r
+              </p>\r
+              <div class="tag-row">\r
+                <span>React</span>\r
+                <span>TypeScript</span>\r
+                <span>Frontend</span>\r
+              </div>\r
+              <div class="card-footer">\r
+                <div class="location">\r
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">\r
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"\r
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />\r
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"\r
+                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />\r
+                  </svg>\r
+                  <span>Sarajevo</span>\r
+                </div>\r
+                <a href="#">View Details</a>\r
+              </div>\r
+            </div>\r
+          </article>\r
+\r
+          <!-- Card 2 -->\r
+          <article class="internship-card">\r
+            <div class="card-image card-image-2"></div>\r
+            <div class="card-content">\r
+              <div class="company-avatar"></div>\r
+              <h3>Backend Engineer Intern</h3>\r
+              <p class="company-name">DataCore</p>\r
+              <p class="card-desc">\r
+                Join our backend team to develop scalable APIs and microservices\r
+                with Node.js and GraphQL.\r
+              </p>\r
+              <div class="tag-row">\r
+                <span>Node.js</span>\r
+                <span>GraphQL</span>\r
+                <span>Backend</span>\r
+              </div>\r
+              <div class="card-footer">\r
+                <div class="location">\r
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">\r
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"\r
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />\r
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"\r
+                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />\r
+                  </svg>\r
+                  <span>Banja Luka</span>\r
+                </div>\r
+                <a href="#">View Details</a>\r
+              </div>\r
+            </div>\r
+          </article>\r
+\r
+          <!-- Card 3 -->\r
+          <article class="internship-card">\r
+            <div class="card-image card-image-3"></div>\r
+            <div class="card-content">\r
+              <div class="company-avatar"></div>\r
+              <h3>UI/UX Design Intern</h3>\r
+              <p class="company-name">Creative Minds</p>\r
+              <p class="card-desc">\r
+                Collaborate with product managers and engineers to design\r
+                intuitive and beautiful interfaces.\r
+              </p>\r
+              <div class="tag-row">\r
+                <span>Figma</span>\r
+                <span>UI/UX</span>\r
+                <span>Design</span>\r
+              </div>\r
+              <div class="card-footer">\r
+                <div class="location">\r
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">\r
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"\r
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />\r
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"\r
+                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />\r
+                  </svg>\r
+                  <span>Mostar (Remote)</span>\r
+                </div>\r
+                <a href="#">View Details</a>\r
+              </div>\r
+            </div>\r
+          </article>\r
+        </div>\r
+\r
+        <div class="section-footer">\r
+          <a href="#" class="link-inline">Browse All Internships \u2192</a>\r
+        </div>\r
+      </div>\r
+    </section>\r
+\r
+    <!-- JOURNEY -->\r
+    <section class="section">\r
+      <div class="container">\r
+        <div class="section-header">\r
+          <h2>Your Career Journey, Simplified</h2>\r
+          <p>Get started in just a few simple steps.</p>\r
+        </div>\r
+\r
+        <div class="journey-grid">\r
+          <article class="journey-card">\r
+            <div class="journey-icon">\r
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">\r
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"\r
+                  d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />\r
+              </svg>\r
+            </div>\r
+            <h3>Create Your Profile</h3>\r
+            <p>\r
+              Build a standout profile showcasing your skills, projects, and\r
+              experience to attract top employers.\r
+            </p>\r
+          </article>\r
+\r
+          <article class="journey-card">\r
+            <div class="journey-icon">\r
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">\r
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"\r
+                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />\r
+              </svg>\r
+            </div>\r
+            <h3>Discover & Apply</h3>\r
+            <p>\r
+              Browse thousands of opportunities and apply with a single click.\r
+              Track your application status in real-time.\r
+            </p>\r
+          </article>\r
+\r
+          <article class="journey-card">\r
+            <div class="journey-icon">\r
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">\r
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"\r
+                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />\r
+              </svg>\r
+            </div>\r
+            <h3>Get Hired</h3>\r
+            <p>\r
+              Land your dream internship and kickstart your career. Gain\r
+              valuable experience and make an impact.\r
+            </p>\r
+          </article>\r
+        </div>\r
+      </div>\r
+    </section>\r
+\r
+    <!-- TESTIMONIALS -->\r
+    <section class="section section-dark">\r
+      <div class="container">\r
+        <div class="section-header">\r
+          <h2>Hear From Our Community</h2>\r
+          <p>See how e-Praksa has changed careers and companies.</p>\r
+        </div>\r
+\r
+        <div class="testimonial-grid">\r
+          <article class="testimonial-card">\r
+            <p class="testimonial-text">\r
+              "e-Praksa helped me land my dream internship! The platform is\r
+              intuitive and the progress tracking is a fantastic feature."\r
+            </p>\r
+            <div class="testimonial-user">\r
+              <div class="avatar">A</div>\r
+              <div>\r
+                <p class="name">Aisa Redzic</p>\r
+                <p class="role">Frontend Intern @ Innovatech</p>\r
+              </div>\r
+            </div>\r
+          </article>\r
+\r
+          <article class="testimonial-card">\r
+            <p class="testimonial-text">\r
+              "We found our best interns through e-Praksa. The quality of\r
+              student profiles is exceptional, making our hiring process much\r
+              smoother."\r
+            </p>\r
+            <div class="testimonial-user">\r
+              <div class="avatar">M</div>\r
+              <div>\r
+                <p class="name">Meho Catic</p>\r
+                <p class="role">Hiring Manager @ DataCore</p>\r
+              </div>\r
+            </div>\r
+          </article>\r
+\r
+          <article class="testimonial-card">\r
+            <p class="testimonial-text">\r
+              "I love the gamification with badges! It motivated me to complete\r
+              my profile and apply to more positions."\r
+            </p>\r
+            <div class="testimonial-user">\r
+              <div class="avatar">J</div>\r
+              <div>\r
+                <p class="name">Jana Jankovic</p>\r
+                <p class="role">UX Design Student</p>\r
+              </div>\r
+            </div>\r
+          </article>\r
+        </div>\r
+      </div>\r
+    </section>\r
+\r
+    <!-- CTA -->\r
+    <section class="cta">\r
+      <div class="container">\r
+        <div class="cta-inner">\r
+          <h2>Ready to Make Your Mark?</h2>\r
+          <p>\r
+            Join a thriving community of students and employers. Your next big\r
+            opportunity is just a click away.\r
+          </p>\r
+          <button class="btn btn-cta" routerLink="/auth/login">Get Started For Free</button>\r
+        </div>\r
+      </div>\r
+    </section>\r
+  </main>\r
+\r
+  <!-- FOOTER -->\r
+  <footer class="landing-footer">\r
+    <div class="container footer-inner">\r
+      <div class="footer-top">\r
+        <div class="footer-brand">\r
+          <a class="nav-logo" routerLink="/">\r
+            <!-- <span class="nav-logo-icon">\r
+              <svg viewBox="0 0 24 24" fill="currentColor">\r
+                <path fill-rule="evenodd" clip-rule="evenodd"\r
+                  d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm-1.333 15.048c-.985.29-1.92.43-2.715.43-1.853 0-3.355-1.503-3.355-3.355 0-.8.14-1.735.43-2.715L6.64 10.088c-.29.98-.43 1.915-.43 2.715 0 2.613 2.122 4.735 4.735 4.735.8 0 1.735-.14 2.715-.43l-1.333-1.625zm4.848-4.848c.29-.98.43-1.915.43-2.715 0-1.852-1.502-3.355-3.355-3.355-.8 0-1.735.14-2.715.43l1.625 1.333c.985-.29 1.92-.43 2.715-.43 1.05 0 1.915.865 1.915 1.915 0 .8-.14 1.735-.43 2.715l1.333 1.625zm-3.182 2.133l-5.333-6.5 1.333-1.625 5.333 6.5-1.333 1.625z" />\r
+              </svg>\r
+            </span> -->\r
+            <span class="nav-logo-text">e-Praksa</span>\r
+          </a>\r
+          <p>\r
+            Connecting the next generation of tech talent with leading\r
+            companies.\r
+          </p>\r
+        </div>\r
+\r
+        <div class="footer-columns">\r
+          <div class="footer-col">\r
+            <h4>For Students</h4>\r
+            <a href="#">Find Internships</a>\r
+            <a href="#">Student Dashboard</a>\r
+            <a href="#">Resources</a>\r
+          </div>\r
+          <div class="footer-col">\r
+            <h4>For Companies</h4>\r
+            <a href="#">Post an Internship</a>\r
+            <a href="#">Company Dashboard</a>\r
+            <a href="#">Pricing</a>\r
+          </div>\r
+          <div class="footer-col">\r
+            <h4>Company</h4>\r
+            <a href="#">About Us</a>\r
+            <a href="#">Contact</a>\r
+            <a href="#">Privacy Policy</a>\r
+          </div>\r
+          <div class="footer-col">\r
+            <h4>Connect</h4>\r
+            <a href="#">LinkedIn</a>\r
+            <a href="#">Twitter</a>\r
+            <a href="#">GitHub</a>\r
+          </div>\r
+        </div>\r
+      </div>\r
+\r
+      <div class="footer-bottom">\r
+        <p>\xA9 2025 e-Praksa. All rights reserved.</p>\r
+        <div class="footer-icons">\r
+        </div>\r
+      </div>\r
+    </div>\r
+  </footer>\r
+</div>`, styles: ['/* src/app/modules/public/public-layout/public-layout.component.scss */\n.landing {\n  min-height: 100vh;\n  background-color: #0d1117;\n  color: #f9fafb;\n  font-family:\n    system-ui,\n    -apple-system,\n    BlinkMacSystemFont,\n    "Segoe UI",\n    sans-serif;\n}\n.container {\n  max-width: 1120px;\n  margin: 0 auto;\n  padding: 0 1.5rem;\n}\n.landing-main {\n  padding-bottom: 4rem;\n}\n.landing-header {\n  position: sticky;\n  top: 0;\n  z-index: 40;\n  background: rgba(13, 17, 23, 0.9);\n  -webkit-backdrop-filter: blur(10px);\n  backdrop-filter: blur(10px);\n  border-bottom: 1px solid rgba(31, 41, 55, 0.9);\n}\n.nav {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding: 0.9rem 0;\n  gap: 1.5rem;\n}\n.nav-left {\n  display: flex;\n  align-items: center;\n  gap: 2rem;\n}\n.nav-logo {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.5rem;\n  text-decoration: none;\n}\n.nav-logo-icon {\n  width: 2rem;\n  height: 2rem;\n  border-radius: 999px;\n  background:\n    linear-gradient(\n      135deg,\n      #3b82f6,\n      #6366f1);\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n}\n.nav-logo-icon svg {\n  width: 1.3rem;\n  height: 1.3rem;\n  color: #fff;\n}\n.nav-logo-text {\n  font-weight: 700;\n  font-size: 1.1rem;\n  color: #3b82f6;\n}\n.nav-links {\n  display: flex;\n  align-items: center;\n  gap: 1.25rem;\n  font-size: 0.9rem;\n}\n.nav-links a {\n  color: #d1d5db;\n  text-decoration: none;\n  transition: color 0.18s ease;\n}\n.nav-links a:hover {\n  color: #ffffff;\n}\n@media (max-width: 900px) {\n  .nav-links {\n    display: none;\n  }\n}\n.nav-right {\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n@media (max-width: 640px) {\n  .nav-right .btn-text {\n    display: none;\n  }\n}\n.icon-button {\n  border: none;\n  background: none;\n  padding: 0;\n  cursor: pointer;\n  color: #9ca3af;\n  display: inline-flex;\n}\n.icon-button svg {\n  width: 1.5rem;\n  height: 1.5rem;\n}\n.icon-button:hover {\n  color: #ffffff;\n}\n.btn {\n  border-radius: 0.375rem;\n  padding: 0.55rem 1.4rem;\n  font-size: 0.9rem;\n  font-weight: 500;\n  border: 1px solid transparent;\n  cursor: pointer;\n  display: inline-flex;\n  align-items: center;\n  gap: 0.45rem;\n  transition:\n    background-color 0.18s ease,\n    border-color 0.18s ease,\n    color 0.18s ease,\n    box-shadow 0.18s ease;\n}\n.btn-primary {\n  background: rgba(255, 255, 255, 0.1);\n  border-color: rgba(255, 255, 255, 0.2);\n  color: #ffffff;\n}\n.btn-primary:hover {\n  background: rgba(255, 255, 255, 0.2);\n}\n.btn-ghost {\n  background: rgba(55, 65, 81, 0.5);\n  border-color: rgba(75, 85, 99, 0.8);\n  color: #ffffff;\n}\n.btn-ghost:hover {\n  background: rgba(75, 85, 99, 0.6);\n}\n.btn-secondary {\n  background: #111827;\n  color: #ffffff;\n  border-color: #1f2937;\n}\n.btn-secondary:hover {\n  background: #374151;\n}\n.btn-text {\n  border: none;\n  background: none;\n  color: #d1d5db;\n}\n.btn-text:hover {\n  color: #ffffff;\n}\n.btn-icon svg {\n  width: 1.1rem;\n  height: 1.1rem;\n}\n.hero {\n  position: relative;\n  height: 100vh;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  text-align: center;\n  color: #ffffff;\n  overflow: hidden;\n}\n@media (max-width: 768px) {\n  .hero {\n    height: 520px;\n  }\n}\n.hero-bg {\n  position: absolute;\n  inset: 0;\n  background-image: url(https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2000&auto=format&fit=crop);\n  background-size: cover;\n  background-position: center;\n}\n.hero-overlay {\n  position: absolute;\n  inset: 0;\n  background-color: rgba(13, 17, 23, 0.75);\n}\n.hero-inner {\n  position: relative;\n  z-index: 1;\n  padding: 0 1.5rem;\n  max-width: 960px;\n}\n.hero-title {\n  font-size: clamp(2.4rem, 4vw, 3.5rem);\n  font-weight: 800;\n  margin-bottom: 1rem;\n  line-height: 1.15;\n}\n.hero-title span {\n  color: #60a5fa;\n}\n.hero-subtitle {\n  font-size: 1.05rem;\n  max-width: 48rem;\n  margin: 0 auto 1.8rem auto;\n  color: #d1d5db;\n}\n.hero-actions {\n  display: flex;\n  justify-content: center;\n  gap: 1rem;\n  flex-wrap: wrap;\n}\n.trusted {\n  padding: 3.5rem 0;\n  background-color: #0d1117;\n}\n.trusted-inner {\n  text-align: center;\n}\n.trusted-inner h3 {\n  font-size: 0.8rem;\n  text-transform: uppercase;\n  letter-spacing: 0.18em;\n  color: #6b7280;\n  margin-bottom: 2rem;\n}\n.trusted-logos {\n  display: flex;\n  flex-wrap: wrap;\n  justify-content: center;\n  gap: 2.5rem 3rem;\n}\n.trusted-logos span {\n  color: #6b7280;\n  font-weight: 700;\n  font-size: 1.35rem;\n  letter-spacing: 0.25em;\n}\n.section {\n  padding: 5rem 0;\n}\n.section.section-dark {\n  background-color: #101827;\n}\n.section-header {\n  text-align: center;\n  margin-bottom: 3rem;\n}\n.section-header h2 {\n  font-size: 2rem;\n  font-weight: 800;\n  margin-bottom: 0.5rem;\n}\n.section-header p {\n  font-size: 1rem;\n  color: #9ca3af;\n  max-width: 32rem;\n  margin: 0 auto;\n}\n.card-grid {\n  display: grid;\n  grid-template-columns: 1fr;\n  gap: 2rem;\n}\n@media (min-width: 768px) {\n  .card-grid {\n    grid-template-columns: repeat(2, 1fr);\n  }\n}\n@media (min-width: 1024px) {\n  .card-grid {\n    grid-template-columns: repeat(3, 1fr);\n  }\n}\n.internship-card {\n  background-color: #0d1117;\n  border-radius: 1rem;\n  border: 1px solid rgba(55, 65, 81, 0.5);\n  overflow: hidden;\n  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);\n  transform: translateY(0);\n  transition: transform 0.25s ease;\n}\n.internship-card:hover {\n  transform: translateY(-8px);\n}\n.card-image {\n  height: 10rem;\n  background-size: cover;\n  background-position: center;\n  position: relative;\n}\n.card-image::after {\n  content: "";\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.5);\n}\n.card-image-1 {\n  background-image: url(https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=800&auto=format&fit=crop);\n}\n.card-image-2 {\n  background-image: url(https://images.unsplash.com/photo-1550439062-609e1531270e?q=80&w=800&auto=format&fit=crop);\n}\n.card-image-3 {\n  background-image: url(https://images.unsplash.com/photo-1587440871875-191322ee64b0?q=80&w=800&auto=format&fit=crop);\n}\n.card-content {\n  position: relative;\n  padding: 1.5rem;\n  padding-top: 2.5rem;\n}\n.company-avatar {\n  position: absolute;\n  top: -1.7rem;\n  left: 1.5rem;\n  width: 3.2rem;\n  height: 3.2rem;\n  border-radius: 999px;\n  border: 4px solid #0d1117;\n  background-color: #374151;\n}\n.card-content h3 {\n  font-size: 1.1rem;\n  font-weight: 700;\n  margin-bottom: 0.25rem;\n}\n.company-name {\n  font-size: 0.85rem;\n  color: #60a5fa;\n  margin-bottom: 0.6rem;\n}\n.card-desc {\n  font-size: 0.85rem;\n  color: #9ca3af;\n  margin-bottom: 0.9rem;\n  min-height: 2.2rem;\n}\n.tag-row {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.4rem;\n  margin-bottom: 1rem;\n}\n.tag-row span {\n  font-size: 0.75rem;\n  padding: 0.25rem 0.7rem;\n  border-radius: 999px;\n  background-color: #111827;\n  color: #e5e7eb;\n}\n.card-footer {\n  border-top: 1px solid rgba(55, 65, 81, 0.5);\n  padding-top: 0.9rem;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  font-size: 0.8rem;\n  color: #9ca3af;\n}\n.card-footer a {\n  color: #ffffff;\n  font-weight: 600;\n  text-decoration: none;\n}\n.card-footer a:hover {\n  color: #60a5fa;\n}\n.location {\n  display: flex;\n  align-items: center;\n  gap: 0.35rem;\n}\n.location svg {\n  width: 1rem;\n  height: 1rem;\n}\n.section-footer {\n  text-align: center;\n  margin-top: 2.5rem;\n}\n.link-inline {\n  color: #60a5fa;\n  font-weight: 500;\n  text-decoration: none;\n}\n.link-inline:hover {\n  color: #93c5fd;\n}\n.journey-grid {\n  display: grid;\n  grid-template-columns: 1fr;\n  gap: 2rem;\n  text-align: center;\n}\n@media (min-width: 768px) {\n  .journey-grid {\n    grid-template-columns: repeat(3, 1fr);\n  }\n}\n.journey-card {\n  background-color: #101827;\n  border-radius: 1rem;\n  padding: 2rem;\n  border: 1px solid rgba(31, 41, 55, 0.9);\n}\n.journey-card h3 {\n  font-size: 1.1rem;\n  margin-bottom: 0.4rem;\n}\n.journey-card p {\n  font-size: 0.9rem;\n  color: #9ca3af;\n}\n.journey-icon {\n  width: 4rem;\n  height: 4rem;\n  border-radius: 0.9rem;\n  margin: 0 auto 1rem auto;\n  background-color: rgba(59, 130, 246, 0.12);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n.journey-icon svg {\n  width: 2rem;\n  height: 2rem;\n  color: #60a5fa;\n}\n.testimonial-grid {\n  display: grid;\n  grid-template-columns: 1fr;\n  gap: 2rem;\n}\n@media (min-width: 768px) {\n  .testimonial-grid {\n    grid-template-columns: repeat(3, 1fr);\n  }\n}\n.testimonial-card {\n  background-color: #0d1117;\n  border-radius: 1rem;\n  border: 1px solid rgba(31, 41, 55, 0.8);\n  padding: 2rem;\n}\n.testimonial-text {\n  font-size: 0.95rem;\n  color: #e5e7eb;\n  font-style: italic;\n  margin-bottom: 1.5rem;\n}\n.testimonial-user {\n  display: flex;\n  align-items: center;\n  gap: 0.8rem;\n}\n.avatar {\n  width: 3rem;\n  height: 3rem;\n  border-radius: 999px;\n  background:\n    linear-gradient(\n      135deg,\n      #3b82f6,\n      #6366f1);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  font-weight: 600;\n}\n.name {\n  font-size: 0.95rem;\n  font-weight: 600;\n}\n.role {\n  font-size: 0.8rem;\n  color: #9ca3af;\n}\n.cta {\n  padding: 4rem 0;\n  background-color: #0d1117;\n}\n.cta-inner {\n  background:\n    linear-gradient(\n      90deg,\n      #2563eb,\n      #4f46e5);\n  border-radius: 1rem;\n  text-align: center;\n  padding: 3.5rem 2rem;\n  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.8);\n}\n.cta-inner h2 {\n  font-size: 2rem;\n  font-weight: 800;\n  margin-bottom: 0.75rem;\n}\n.cta-inner p {\n  font-size: 1rem;\n  color: #dbeafe;\n  max-width: 32rem;\n  margin: 0 auto 1.9rem auto;\n}\n.btn-cta {\n  background: #ffffff;\n  color: #1d4ed8;\n  padding-inline: 2.2rem;\n  padding-block: 0.8rem;\n  border-radius: 0.5rem;\n  font-weight: 600;\n  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.7);\n}\n.btn-cta:hover {\n  background: #f3f4f6;\n}\n.landing-footer {\n  background-color: #0d1117;\n  border-top: 1px solid rgba(31, 41, 55, 0.6);\n  padding: 3rem 0 2.5rem;\n}\n.footer-inner {\n  display: flex;\n  flex-direction: column;\n  gap: 2.5rem;\n}\n.footer-top {\n  display: flex;\n  flex-direction: column;\n  gap: 2.5rem;\n}\n@media (min-width: 768px) {\n  .footer-top {\n    flex-direction: row;\n    justify-content: space-between;\n    align-items: flex-start;\n  }\n}\n.footer-brand {\n  max-width: 320px;\n}\n.footer-brand p {\n  margin-top: 0.75rem;\n  font-size: 0.85rem;\n  color: #9ca3af;\n}\n.footer-columns {\n  display: grid;\n  gap: 1.5rem;\n  grid-template-columns: repeat(2, minmax(120px, 1fr));\n}\n@media (min-width: 640px) {\n  .footer-columns {\n    grid-template-columns: repeat(4, minmax(120px, 1fr));\n  }\n}\n.footer-col h4 {\n  font-size: 0.9rem;\n  font-weight: 600;\n  margin-bottom: 0.6rem;\n}\n.footer-col a {\n  display: block;\n  font-size: 0.85rem;\n  color: #9ca3af;\n  margin-top: 0.25rem;\n  text-decoration: none;\n}\n.footer-col a:hover {\n  color: #ffffff;\n}\n.footer-bottom {\n  border-top: 1px solid rgba(31, 41, 55, 0.7);\n  padding-top: 1.2rem;\n  display: flex;\n  flex-direction: column;\n  gap: 0.75rem;\n  justify-content: space-between;\n  align-items: center;\n  font-size: 0.8rem;\n  color: #6b7280;\n}\n@media (min-width: 640px) {\n  .footer-bottom {\n    flex-direction: row;\n  }\n}\n.footer-icons {\n  display: flex;\n  gap: 0.75rem;\n}\n/*# sourceMappingURL=public-layout.component.css.map */\n'] }]
+  }], null, null);
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i0.\u0275setClassDebugInfo(PublicLayoutComponent, { className: "PublicLayoutComponent", filePath: "src/app/modules/public/public-layout/public-layout.component.ts", lineNumber: 9 });
+})();
+(() => {
+  const id = "src%2Fapp%2Fmodules%2Fpublic%2Fpublic-layout%2Fpublic-layout.component.ts%40PublicLayoutComponent";
+  function PublicLayoutComponent_HmrLoad(t) {
+    import(
+      /* @vite-ignore */
+      __vite__injectQuery(i0.\u0275\u0275getReplaceMetadataURL(id, t, import.meta.url), 'import')
+    ).then((m) => m.default && i0.\u0275\u0275replaceMetadata(PublicLayoutComponent, m.default, [i0, fit_paginator_bar_component_exports, i2, i3, fit_loading_bar_component_exports, fit_table_skeleton_component_exports, i6, i7, i8, i9, i10, i11, i12, i13, i14, i15, i16, i17, i18, i19, i20, i21, i22, i23, i24, i25, i26, i27, i28, i29, i30, i31, i32, i33, i34, i35, i36, i37, i38, i39, i40, i41, i42, i43, i44, i45], [Component], import.meta, id));
+  }
+  (typeof ngDevMode === "undefined" || ngDevMode) && PublicLayoutComponent_HmrLoad(Date.now());
+  (typeof ngDevMode === "undefined" || ngDevMode) && (import.meta.hot && import.meta.hot.on("angular:component-update", (d) => d.id === id && PublicLayoutComponent_HmrLoad(d.timestamp)));
+})();
+
+// src/app/modules/public/public-routing-module.ts
+import * as i02 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import * as i1 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_router.js?v=9a902004";
+var routes = [
+  {
+    path: "",
+    component: PublicLayoutComponent,
+    children: [
+      // privremeno prazna početna ruta – možeš kasnije dodati npr. HomeComponent
+      // { path: '', component: HomeComponent },
+      { path: "**", redirectTo: "" }
+    ]
+  }
+];
+var PublicRoutingModule = class _PublicRoutingModule {
+  static \u0275fac = function PublicRoutingModule_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _PublicRoutingModule)();
+  };
+  static \u0275mod = /* @__PURE__ */ i02.\u0275\u0275defineNgModule({ type: _PublicRoutingModule });
+  static \u0275inj = /* @__PURE__ */ i02.\u0275\u0275defineInjector({ imports: [RouterModule.forChild(routes), RouterModule] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i02.\u0275setClassMetadata(PublicRoutingModule, [{
+    type: NgModule,
+    args: [{
+      imports: [RouterModule.forChild(routes)],
+      exports: [RouterModule]
+    }]
+  }], null, null);
+})();
+
+// src/app/modules/public/public-module.ts
+import * as i03 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+var PublicModule = class _PublicModule {
+  static \u0275fac = function PublicModule_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _PublicModule)();
+  };
+  static \u0275mod = /* @__PURE__ */ i03.\u0275\u0275defineNgModule({ type: _PublicModule });
+  static \u0275inj = /* @__PURE__ */ i03.\u0275\u0275defineInjector({ imports: [
+    SharedModule,
+    PublicRoutingModule
+  ] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i03.\u0275setClassMetadata(PublicModule, [{
+    type: NgModule2,
+    args: [{
+      declarations: [
+        PublicLayoutComponent
+        //SearchProductsComponent
+      ],
+      imports: [
+        SharedModule,
+        PublicRoutingModule
+      ]
+    }]
+  }], null, null);
+})();
+export {
+  PublicModule
+};
+
+
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbInNyYy9hcHAvbW9kdWxlcy9wdWJsaWMvcHVibGljLW1vZHVsZS50cyIsInNyYy9hcHAvbW9kdWxlcy9wdWJsaWMvcHVibGljLXJvdXRpbmctbW9kdWxlLnRzIiwic3JjL2FwcC9tb2R1bGVzL3B1YmxpYy9wdWJsaWMtbGF5b3V0L3B1YmxpYy1sYXlvdXQuY29tcG9uZW50LnRzIiwic3JjL2FwcC9tb2R1bGVzL3B1YmxpYy9wdWJsaWMtbGF5b3V0L3B1YmxpYy1sYXlvdXQuY29tcG9uZW50Lmh0bWwiXSwic291cmNlc0NvbnRlbnQiOlsiaW1wb3J0IHtOZ01vZHVsZX0gZnJvbSAnQGFuZ3VsYXIvY29yZSc7XHJcblxyXG5pbXBvcnQge1B1YmxpY1JvdXRpbmdNb2R1bGV9IGZyb20gJy4vcHVibGljLXJvdXRpbmctbW9kdWxlJztcclxuaW1wb3J0IHtQdWJsaWNMYXlvdXRDb21wb25lbnR9IGZyb20gJy4vcHVibGljLWxheW91dC9wdWJsaWMtbGF5b3V0LmNvbXBvbmVudCc7XHJcbi8vaW1wb3J0IHtTZWFyY2hQcm9kdWN0c0NvbXBvbmVudH0gZnJvbSAnLi9zZWFyY2gtcHJvZHVjdHMvc2VhcmNoLXByb2R1Y3RzLmNvbXBvbmVudCc7XHJcbmltcG9ydCB7U2hhcmVkTW9kdWxlfSBmcm9tICcuLi9zaGFyZWQvc2hhcmVkLW1vZHVsZSc7XHJcblxyXG5cclxuQE5nTW9kdWxlKHtcclxuICBkZWNsYXJhdGlvbnM6IFtcclxuICAgIFB1YmxpY0xheW91dENvbXBvbmVudCxcclxuICAgIC8vU2VhcmNoUHJvZHVjdHNDb21wb25lbnRcclxuICBdLFxyXG4gIGltcG9ydHM6IFtcclxuICAgIFNoYXJlZE1vZHVsZSxcclxuICAgIFB1YmxpY1JvdXRpbmdNb2R1bGUsXHJcbiAgXVxyXG59KVxyXG5leHBvcnQgY2xhc3MgUHVibGljTW9kdWxlIHsgfVxyXG4iLCJpbXBvcnQgeyBOZ01vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL2NvcmUnO1xyXG5pbXBvcnQgeyBSb3V0ZXJNb2R1bGUsIFJvdXRlcyB9IGZyb20gJ0Bhbmd1bGFyL3JvdXRlcic7XHJcblxyXG5pbXBvcnQgeyBQdWJsaWNMYXlvdXRDb21wb25lbnQgfSBmcm9tICcuL3B1YmxpYy1sYXlvdXQvcHVibGljLWxheW91dC5jb21wb25lbnQnO1xyXG4vLyBpbXBvcnQgeyBTZWFyY2hQcm9kdWN0c0NvbXBvbmVudCB9IGZyb20gJy4vc2VhcmNoLXByb2R1Y3RzL3NlYXJjaC1wcm9kdWN0cy5jb21wb25lbnQnO1xyXG5cclxuY29uc3Qgcm91dGVzOiBSb3V0ZXMgPSBbXHJcbiAge1xyXG4gICAgcGF0aDogJycsXHJcbiAgICBjb21wb25lbnQ6IFB1YmxpY0xheW91dENvbXBvbmVudCxcclxuICAgIGNoaWxkcmVuOiBbXHJcbiAgICAgIC8vIHByaXZyZW1lbm8gcHJhem5hIHBvxI1ldG5hIHJ1dGEg4oCTIG1vxb5lxaEga2FzbmlqZSBkb2RhdGkgbnByLiBIb21lQ29tcG9uZW50XHJcbiAgICAgIC8vIHsgcGF0aDogJycsIGNvbXBvbmVudDogSG9tZUNvbXBvbmVudCB9LFxyXG5cclxuICAgICAgeyBwYXRoOiAnKionLCByZWRpcmVjdFRvOiAnJyB9XHJcbiAgICBdXHJcbiAgfVxyXG5dO1xyXG5cclxuQE5nTW9kdWxlKHtcclxuICBpbXBvcnRzOiBbUm91dGVyTW9kdWxlLmZvckNoaWxkKHJvdXRlcyldLFxyXG4gIGV4cG9ydHM6IFtSb3V0ZXJNb2R1bGVdXHJcbn0pXHJcbmV4cG9ydCBjbGFzcyBQdWJsaWNSb3V0aW5nTW9kdWxlIHt9XHJcbiIsImltcG9ydCB7IENvbXBvbmVudCB9IGZyb20gJ0Bhbmd1bGFyL2NvcmUnO1xyXG5cclxuQENvbXBvbmVudCh7XHJcbiAgc2VsZWN0b3I6ICdhcHAtcHVibGljLWxheW91dCcsXHJcbiAgc3RhbmRhbG9uZTogZmFsc2UsXHJcbiAgdGVtcGxhdGVVcmw6ICcuL3B1YmxpYy1sYXlvdXQuY29tcG9uZW50Lmh0bWwnLFxyXG4gIHN0eWxlVXJsOiAnLi9wdWJsaWMtbGF5b3V0LmNvbXBvbmVudC5zY3NzJyxcclxufSlcclxuZXhwb3J0IGNsYXNzIFB1YmxpY0xheW91dENvbXBvbmVudCB7XHJcbiAgY3VycmVudFllYXI6IHN0cmluZyA9IFwiMjAyNVwiO1xyXG5cclxufVxyXG4iLCI8ZGl2IGNsYXNzPVwibGFuZGluZ1wiPlxyXG4gIDwhLS0gSEVBREVSIC0tPlxyXG4gIDxoZWFkZXIgY2xhc3M9XCJsYW5kaW5nLWhlYWRlclwiPlxyXG4gICAgPG5hdiBjbGFzcz1cIm5hdiBjb250YWluZXJcIj5cclxuICAgICAgPGRpdiBjbGFzcz1cIm5hdi1sZWZ0XCI+XHJcbiAgICAgICAgPGEgY2xhc3M9XCJuYXYtbG9nb1wiIHJvdXRlckxpbms9XCIvXCI+XHJcblxyXG4gICAgICAgICAgPHNwYW4gY2xhc3M9XCJuYXYtbG9nby10ZXh0XCI+ZS1QcmFrc2E8L3NwYW4+XHJcbiAgICAgICAgPC9hPlxyXG5cclxuICAgICAgICA8ZGl2IGNsYXNzPVwibmF2LWxpbmtzXCI+XHJcbiAgICAgICAgICA8YSBocmVmPVwiI1wiPkJyb3dzZSBDb21wYW5pZXM8L2E+XHJcblxyXG4gICAgICAgICAgPGEgaHJlZj1cIiNcIj5QcmljaW5nPC9hPlxyXG4gICAgICAgICAgPGEgW3JvdXRlckxpbmtdPVwiWycvYXV0aC9sb2dpbiddXCIgW3F1ZXJ5UGFyYW1zXT1cInsgcmV0dXJuVXJsOiAnL2Rhc2hib2FyZC9zdHVkZW50JyB9XCI+Rm9yIFN0dWRlbnRzPC9hPlxyXG4gICAgICAgICAgPGEgW3JvdXRlckxpbmtdPVwiWycvYXV0aC9sb2dpbiddXCIgW3F1ZXJ5UGFyYW1zXT1cInsgcmV0dXJuVXJsOiAnL2Rhc2hib2FyZC9jb21wYW55JyB9XCI+Rm9yIENvbXBhbmllczwvYT5cclxuICAgICAgICA8L2Rpdj5cclxuICAgICAgPC9kaXY+XHJcblxyXG4gICAgICA8ZGl2IGNsYXNzPVwibmF2LXJpZ2h0XCI+XHJcblxyXG4gICAgICAgIDxidXR0b24gY2xhc3M9XCJidG4gYnRuLXNlY29uZGFyeVwiIHJvdXRlckxpbms9XCIvYXV0aC9sb2dpblwiPkxvZyBJbjwvYnV0dG9uPlxyXG4gICAgICAgIDxidXR0b24gY2xhc3M9XCJidG4gYnRuLXRleHRcIiByb3V0ZXJMaW5rPVwiL2F1dGgvcmVnaXN0ZXJcIj5TaWduIFVwPC9idXR0b24+XHJcbiAgICAgIDwvZGl2PlxyXG4gICAgPC9uYXY+XHJcbiAgPC9oZWFkZXI+XHJcblxyXG4gIDxtYWluIGNsYXNzPVwibGFuZGluZy1tYWluXCI+XHJcbiAgICA8IS0tIEhFUk8gLS0+XHJcbiAgICA8c2VjdGlvbiBjbGFzcz1cImhlcm9cIj5cclxuICAgICAgPGRpdiBjbGFzcz1cImhlcm8tYmdcIj48L2Rpdj5cclxuICAgICAgPGRpdiBjbGFzcz1cImhlcm8tb3ZlcmxheVwiPjwvZGl2PlxyXG5cclxuICAgICAgPGRpdiBjbGFzcz1cImhlcm8taW5uZXJcIj5cclxuICAgICAgICA8aDEgY2xhc3M9XCJoZXJvLXRpdGxlXCI+XHJcbiAgICAgICAgICBVbmxvY2sgWW91ciBGdXR1cmUuXHJcbiAgICAgICAgICA8YnIgLz5cclxuICAgICAgICAgIDxzcGFuPkxhbmQgdGhlIEludGVybnNoaXA8L3NwYW4+IFRoYXQgTWF0dGVycy5cclxuICAgICAgICA8L2gxPlxyXG4gICAgICAgIDxwIGNsYXNzPVwiaGVyby1zdWJ0aXRsZVwiPlxyXG4gICAgICAgICAgZS1QcmFrc2EgaXMgeW91ciBsYXVuY2hwYWQuIFdlIGJyaWRnZSB0aGUgZ2FwIGJldHdlZW4gYW1iaXRpb3VzXHJcbiAgICAgICAgICBzdHVkZW50cyBhbmQgdGhlIHdvcmxkJ3MgbW9zdCBpbm5vdmF0aXZlIGNvbXBhbmllcy4gU3RvcCBzZWFyY2hpbmcsXHJcbiAgICAgICAgICBzdGFydCBidWlsZGluZyB5b3VyIGNhcmVlci5cclxuICAgICAgICA8L3A+XHJcblxyXG4gICAgICAgIDxkaXYgY2xhc3M9XCJoZXJvLWFjdGlvbnNcIj5cclxuICAgICAgICAgIDxidXR0b24gY2xhc3M9XCJidG4gYnRuLXByaW1hcnlcIiByb3V0ZXJMaW5rPVwiL2F1dGgvbG9naW5cIj5cclxuICAgICAgICAgICAgPHNwYW4gY2xhc3M9XCJidG4taWNvblwiPlxyXG4gICAgICAgICAgICAgIDxzdmcgdmlld0JveD1cIjAgMCAyNCAyNFwiIGZpbGw9XCJub25lXCIgc3Ryb2tlPVwiY3VycmVudENvbG9yXCI+XHJcbiAgICAgICAgICAgICAgICA8cGF0aCBzdHJva2UtbGluZWNhcD1cInJvdW5kXCIgc3Ryb2tlLWxpbmVqb2luPVwicm91bmRcIiBzdHJva2Utd2lkdGg9XCIyXCJcclxuICAgICAgICAgICAgICAgICAgZD1cIk0yMSAyMWwtNi02bTItNWE3IDcgMCAxMS0xNCAwIDcgNyAwIDAxMTQgMHpcIiAvPlxyXG4gICAgICAgICAgICAgIDwvc3ZnPlxyXG4gICAgICAgICAgICA8L3NwYW4+XHJcbiAgICAgICAgICAgIDxzcGFuPkZpbmQgSW50ZXJuc2hpcHM8L3NwYW4+XHJcbiAgICAgICAgICA8L2J1dHRvbj5cclxuXHJcbiAgICAgICAgICA8YnV0dG9uIGNsYXNzPVwiYnRuIGJ0bi1naG9zdFwiIHJvdXRlckxpbms9XCIvYXV0aC9sb2dpblwiPlxyXG4gICAgICAgICAgICA8c3BhbiBjbGFzcz1cImJ0bi1pY29uXCI+XHJcbiAgICAgICAgICAgICAgPHN2ZyB2aWV3Qm94PVwiMCAwIDI0IDI0XCIgZmlsbD1cIm5vbmVcIiBzdHJva2U9XCJjdXJyZW50Q29sb3JcIj5cclxuICAgICAgICAgICAgICAgIDxwYXRoIHN0cm9rZS1saW5lY2FwPVwicm91bmRcIiBzdHJva2UtbGluZWpvaW49XCJyb3VuZFwiIHN0cm9rZS13aWR0aD1cIjJcIlxyXG4gICAgICAgICAgICAgICAgICBkPVwiTTIxIDEzLjI1NUEyMy45MzEgMjMuOTMxIDAgMDExMiAxNWMtMy4xODMgMC02LjIyLS42Mi05LTEuNzQ1TTE2IDZWNGEyIDIgMCAwMC0yLTJoLTRhMiAyIDAgMDAtMiAydjJtNCA2aC4wMU01IDIwaDE0YTIgMiAwIDAwMi0yVjhhMiAyIDAgMDAtMi0ySDVhMiAyIDAgMDAtMiAydjEwYTIgMiAwIDAwMiAyelwiIC8+XHJcbiAgICAgICAgICAgICAgPC9zdmc+XHJcbiAgICAgICAgICAgIDwvc3Bhbj5cclxuICAgICAgICAgICAgPHNwYW4+UG9zdCBhIEpvYjwvc3Bhbj5cclxuICAgICAgICAgIDwvYnV0dG9uPlxyXG4gICAgICAgIDwvZGl2PlxyXG4gICAgICA8L2Rpdj5cclxuICAgIDwvc2VjdGlvbj5cclxuXHJcbiAgICA8IS0tIFRSVVNURUQgQlkgLS0+XHJcbiAgICA8c2VjdGlvbiBjbGFzcz1cInRydXN0ZWRcIj5cclxuICAgICAgPGRpdiBjbGFzcz1cImNvbnRhaW5lciB0cnVzdGVkLWlubmVyXCI+XHJcbiAgICAgICAgPGgzPlRydXN0ZWQgYnkgdGhlIFdvcmxkJ3MgTW9zdCBJbm5vdmF0aXZlIENvbXBhbmllczwvaDM+XHJcbiAgICAgICAgPGRpdiBjbGFzcz1cInRydXN0ZWQtbG9nb3NcIj5cclxuICAgICAgICAgIDxzcGFuPktMSUtBPC9zcGFuPlxyXG4gICAgICAgICAgPHNwYW4+QVRMQU5UQkg8L3NwYW4+XHJcbiAgICAgICAgICA8c3Bhbj5BVVRIT1JJVFk8L3NwYW4+XHJcbiAgICAgICAgICA8c3Bhbj5NSU5JU1RSWTwvc3Bhbj5cclxuICAgICAgICAgIDxzcGFuPk1JU1RSQUw8L3NwYW4+XHJcbiAgICAgICAgICA8c3Bhbj5DT0RFRk9SR0U8L3NwYW4+XHJcbiAgICAgICAgPC9kaXY+XHJcbiAgICAgIDwvZGl2PlxyXG4gICAgPC9zZWN0aW9uPlxyXG5cclxuICAgIDwhLS0gSEFORC1QSUNLRUQgT1BQT1JUVU5JVElFUyAtLT5cclxuICAgIDxzZWN0aW9uIGNsYXNzPVwic2VjdGlvbiBzZWN0aW9uLWRhcmtcIj5cclxuICAgICAgPGRpdiBjbGFzcz1cImNvbnRhaW5lclwiPlxyXG4gICAgICAgIDxkaXYgY2xhc3M9XCJzZWN0aW9uLWhlYWRlclwiPlxyXG4gICAgICAgICAgPGgyPkhhbmQtUGlja2VkIE9wcG9ydHVuaXRpZXM8L2gyPlxyXG4gICAgICAgICAgPHA+XHJcbiAgICAgICAgICAgIEV4cGxvcmUgaW50ZXJuc2hpcHMgZnJvbSB0b3AgY29tcGFuaWVzLCBjdXJhdGVkIGp1c3QgZm9yIHlvdS5cclxuICAgICAgICAgIDwvcD5cclxuICAgICAgICA8L2Rpdj5cclxuXHJcbiAgICAgICAgPGRpdiBjbGFzcz1cImNhcmQtZ3JpZFwiPlxyXG4gICAgICAgICAgPCEtLSBDYXJkIDEgLS0+XHJcbiAgICAgICAgICA8YXJ0aWNsZSBjbGFzcz1cImludGVybnNoaXAtY2FyZFwiPlxyXG4gICAgICAgICAgICA8ZGl2IGNsYXNzPVwiY2FyZC1pbWFnZSBjYXJkLWltYWdlLTFcIj48L2Rpdj5cclxuICAgICAgICAgICAgPGRpdiBjbGFzcz1cImNhcmQtY29udGVudFwiPlxyXG4gICAgICAgICAgICAgIDxkaXYgY2xhc3M9XCJjb21wYW55LWF2YXRhclwiPjwvZGl2PlxyXG4gICAgICAgICAgICAgIDxoMz5Gcm9udGVuZCBEZXZlbG9wZXIgSW50ZXJuPC9oMz5cclxuICAgICAgICAgICAgICA8cCBjbGFzcz1cImNvbXBhbnktbmFtZVwiPklubm92YXRlY2g8L3A+XHJcbiAgICAgICAgICAgICAgPHAgY2xhc3M9XCJjYXJkLWRlc2NcIj5cclxuICAgICAgICAgICAgICAgIFdvcmsgd2l0aCBvdXIgZnJvbnRlbmQgdGVhbSB0byBidWlsZCBhbWF6aW5nIHVzZXIgZXhwZXJpZW5jZXNcclxuICAgICAgICAgICAgICAgIHVzaW5nIFJlYWN0IGFuZCBUeXBlU2NyaXB0LlxyXG4gICAgICAgICAgICAgIDwvcD5cclxuICAgICAgICAgICAgICA8ZGl2IGNsYXNzPVwidGFnLXJvd1wiPlxyXG4gICAgICAgICAgICAgICAgPHNwYW4+UmVhY3Q8L3NwYW4+XHJcbiAgICAgICAgICAgICAgICA8c3Bhbj5UeXBlU2NyaXB0PC9zcGFuPlxyXG4gICAgICAgICAgICAgICAgPHNwYW4+RnJvbnRlbmQ8L3NwYW4+XHJcbiAgICAgICAgICAgICAgPC9kaXY+XHJcbiAgICAgICAgICAgICAgPGRpdiBjbGFzcz1cImNhcmQtZm9vdGVyXCI+XHJcbiAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzPVwibG9jYXRpb25cIj5cclxuICAgICAgICAgICAgICAgICAgPHN2ZyB2aWV3Qm94PVwiMCAwIDI0IDI0XCIgZmlsbD1cIm5vbmVcIiBzdHJva2U9XCJjdXJyZW50Q29sb3JcIj5cclxuICAgICAgICAgICAgICAgICAgICA8cGF0aCBzdHJva2UtbGluZWNhcD1cInJvdW5kXCIgc3Ryb2tlLWxpbmVqb2luPVwicm91bmRcIiBzdHJva2Utd2lkdGg9XCIyXCJcclxuICAgICAgICAgICAgICAgICAgICAgIGQ9XCJNMTcuNjU3IDE2LjY1N0wxMy40MTQgMjAuOWExLjk5OCAxLjk5OCAwIDAxLTIuODI3IDBsLTQuMjQ0LTQuMjQzYTggOCAwIDExMTEuMzE0IDB6XCIgLz5cclxuICAgICAgICAgICAgICAgICAgICA8cGF0aCBzdHJva2UtbGluZWNhcD1cInJvdW5kXCIgc3Ryb2tlLWxpbmVqb2luPVwicm91bmRcIiBzdHJva2Utd2lkdGg9XCIyXCJcclxuICAgICAgICAgICAgICAgICAgICAgIGQ9XCJNMTUgMTFhMyAzIDAgMTEtNiAwIDMgMyAwIDAxNiAwelwiIC8+XHJcbiAgICAgICAgICAgICAgICAgIDwvc3ZnPlxyXG4gICAgICAgICAgICAgICAgICA8c3Bhbj5TYXJhamV2bzwvc3Bhbj5cclxuICAgICAgICAgICAgICAgIDwvZGl2PlxyXG4gICAgICAgICAgICAgICAgPGEgaHJlZj1cIiNcIj5WaWV3IERldGFpbHM8L2E+XHJcbiAgICAgICAgICAgICAgPC9kaXY+XHJcbiAgICAgICAgICAgIDwvZGl2PlxyXG4gICAgICAgICAgPC9hcnRpY2xlPlxyXG5cclxuICAgICAgICAgIDwhLS0gQ2FyZCAyIC0tPlxyXG4gICAgICAgICAgPGFydGljbGUgY2xhc3M9XCJpbnRlcm5zaGlwLWNhcmRcIj5cclxuICAgICAgICAgICAgPGRpdiBjbGFzcz1cImNhcmQtaW1hZ2UgY2FyZC1pbWFnZS0yXCI+PC9kaXY+XHJcbiAgICAgICAgICAgIDxkaXYgY2xhc3M9XCJjYXJkLWNvbnRlbnRcIj5cclxuICAgICAgICAgICAgICA8ZGl2IGNsYXNzPVwiY29tcGFueS1hdmF0YXJcIj48L2Rpdj5cclxuICAgICAgICAgICAgICA8aDM+QmFja2VuZCBFbmdpbmVlciBJbnRlcm48L2gzPlxyXG4gICAgICAgICAgICAgIDxwIGNsYXNzPVwiY29tcGFueS1uYW1lXCI+RGF0YUNvcmU8L3A+XHJcbiAgICAgICAgICAgICAgPHAgY2xhc3M9XCJjYXJkLWRlc2NcIj5cclxuICAgICAgICAgICAgICAgIEpvaW4gb3VyIGJhY2tlbmQgdGVhbSB0byBkZXZlbG9wIHNjYWxhYmxlIEFQSXMgYW5kIG1pY3Jvc2VydmljZXNcclxuICAgICAgICAgICAgICAgIHdpdGggTm9kZS5qcyBhbmQgR3JhcGhRTC5cclxuICAgICAgICAgICAgICA8L3A+XHJcbiAgICAgICAgICAgICAgPGRpdiBjbGFzcz1cInRhZy1yb3dcIj5cclxuICAgICAgICAgICAgICAgIDxzcGFuPk5vZGUuanM8L3NwYW4+XHJcbiAgICAgICAgICAgICAgICA8c3Bhbj5HcmFwaFFMPC9zcGFuPlxyXG4gICAgICAgICAgICAgICAgPHNwYW4+QmFja2VuZDwvc3Bhbj5cclxuICAgICAgICAgICAgICA8L2Rpdj5cclxuICAgICAgICAgICAgICA8ZGl2IGNsYXNzPVwiY2FyZC1mb290ZXJcIj5cclxuICAgICAgICAgICAgICAgIDxkaXYgY2xhc3M9XCJsb2NhdGlvblwiPlxyXG4gICAgICAgICAgICAgICAgICA8c3ZnIHZpZXdCb3g9XCIwIDAgMjQgMjRcIiBmaWxsPVwibm9uZVwiIHN0cm9rZT1cImN1cnJlbnRDb2xvclwiPlxyXG4gICAgICAgICAgICAgICAgICAgIDxwYXRoIHN0cm9rZS1saW5lY2FwPVwicm91bmRcIiBzdHJva2UtbGluZWpvaW49XCJyb3VuZFwiIHN0cm9rZS13aWR0aD1cIjJcIlxyXG4gICAgICAgICAgICAgICAgICAgICAgZD1cIk0xNy42NTcgMTYuNjU3TDEzLjQxNCAyMC45YTEuOTk4IDEuOTk4IDAgMDEtMi44MjcgMGwtNC4yNDQtNC4yNDNhOCA4IDAgMTExMS4zMTQgMHpcIiAvPlxyXG4gICAgICAgICAgICAgICAgICAgIDxwYXRoIHN0cm9rZS1saW5lY2FwPVwicm91bmRcIiBzdHJva2UtbGluZWpvaW49XCJyb3VuZFwiIHN0cm9rZS13aWR0aD1cIjJcIlxyXG4gICAgICAgICAgICAgICAgICAgICAgZD1cIk0xNSAxMWEzIDMgMCAxMS02IDAgMyAzIDAgMDE2IDB6XCIgLz5cclxuICAgICAgICAgICAgICAgICAgPC9zdmc+XHJcbiAgICAgICAgICAgICAgICAgIDxzcGFuPkJhbmphIEx1a2E8L3NwYW4+XHJcbiAgICAgICAgICAgICAgICA8L2Rpdj5cclxuICAgICAgICAgICAgICAgIDxhIGhyZWY9XCIjXCI+VmlldyBEZXRhaWxzPC9hPlxyXG4gICAgICAgICAgICAgIDwvZGl2PlxyXG4gICAgICAgICAgICA8L2Rpdj5cclxuICAgICAgICAgIDwvYXJ0aWNsZT5cclxuXHJcbiAgICAgICAgICA8IS0tIENhcmQgMyAtLT5cclxuICAgICAgICAgIDxhcnRpY2xlIGNsYXNzPVwiaW50ZXJuc2hpcC1jYXJkXCI+XHJcbiAgICAgICAgICAgIDxkaXYgY2xhc3M9XCJjYXJkLWltYWdlIGNhcmQtaW1hZ2UtM1wiPjwvZGl2PlxyXG4gICAgICAgICAgICA8ZGl2IGNsYXNzPVwiY2FyZC1jb250ZW50XCI+XHJcbiAgICAgICAgICAgICAgPGRpdiBjbGFzcz1cImNvbXBhbnktYXZhdGFyXCI+PC9kaXY+XHJcbiAgICAgICAgICAgICAgPGgzPlVJL1VYIERlc2lnbiBJbnRlcm48L2gzPlxyXG4gICAgICAgICAgICAgIDxwIGNsYXNzPVwiY29tcGFueS1uYW1lXCI+Q3JlYXRpdmUgTWluZHM8L3A+XHJcbiAgICAgICAgICAgICAgPHAgY2xhc3M9XCJjYXJkLWRlc2NcIj5cclxuICAgICAgICAgICAgICAgIENvbGxhYm9yYXRlIHdpdGggcHJvZHVjdCBtYW5hZ2VycyBhbmQgZW5naW5lZXJzIHRvIGRlc2lnblxyXG4gICAgICAgICAgICAgICAgaW50dWl0aXZlIGFuZCBiZWF1dGlmdWwgaW50ZXJmYWNlcy5cclxuICAgICAgICAgICAgICA8L3A+XHJcbiAgICAgICAgICAgICAgPGRpdiBjbGFzcz1cInRhZy1yb3dcIj5cclxuICAgICAgICAgICAgICAgIDxzcGFuPkZpZ21hPC9zcGFuPlxyXG4gICAgICAgICAgICAgICAgPHNwYW4+VUkvVVg8L3NwYW4+XHJcbiAgICAgICAgICAgICAgICA8c3Bhbj5EZXNpZ248L3NwYW4+XHJcbiAgICAgICAgICAgICAgPC9kaXY+XHJcbiAgICAgICAgICAgICAgPGRpdiBjbGFzcz1cImNhcmQtZm9vdGVyXCI+XHJcbiAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzPVwibG9jYXRpb25cIj5cclxuICAgICAgICAgICAgICAgICAgPHN2ZyB2aWV3Qm94PVwiMCAwIDI0IDI0XCIgZmlsbD1cIm5vbmVcIiBzdHJva2U9XCJjdXJyZW50Q29sb3JcIj5cclxuICAgICAgICAgICAgICAgICAgICA8cGF0aCBzdHJva2UtbGluZWNhcD1cInJvdW5kXCIgc3Ryb2tlLWxpbmVqb2luPVwicm91bmRcIiBzdHJva2Utd2lkdGg9XCIyXCJcclxuICAgICAgICAgICAgICAgICAgICAgIGQ9XCJNMTcuNjU3IDE2LjY1N0wxMy40MTQgMjAuOWExLjk5OCAxLjk5OCAwIDAxLTIuODI3IDBsLTQuMjQ0LTQuMjQzYTggOCAwIDExMTEuMzE0IDB6XCIgLz5cclxuICAgICAgICAgICAgICAgICAgICA8cGF0aCBzdHJva2UtbGluZWNhcD1cInJvdW5kXCIgc3Ryb2tlLWxpbmVqb2luPVwicm91bmRcIiBzdHJva2Utd2lkdGg9XCIyXCJcclxuICAgICAgICAgICAgICAgICAgICAgIGQ9XCJNMTUgMTFhMyAzIDAgMTEtNiAwIDMgMyAwIDAxNiAwelwiIC8+XHJcbiAgICAgICAgICAgICAgICAgIDwvc3ZnPlxyXG4gICAgICAgICAgICAgICAgICA8c3Bhbj5Nb3N0YXIgKFJlbW90ZSk8L3NwYW4+XHJcbiAgICAgICAgICAgICAgICA8L2Rpdj5cclxuICAgICAgICAgICAgICAgIDxhIGhyZWY9XCIjXCI+VmlldyBEZXRhaWxzPC9hPlxyXG4gICAgICAgICAgICAgIDwvZGl2PlxyXG4gICAgICAgICAgICA8L2Rpdj5cclxuICAgICAgICAgIDwvYXJ0aWNsZT5cclxuICAgICAgICA8L2Rpdj5cclxuXHJcbiAgICAgICAgPGRpdiBjbGFzcz1cInNlY3Rpb24tZm9vdGVyXCI+XHJcbiAgICAgICAgICA8YSBocmVmPVwiI1wiIGNsYXNzPVwibGluay1pbmxpbmVcIj5Ccm93c2UgQWxsIEludGVybnNoaXBzIOKGkjwvYT5cclxuICAgICAgICA8L2Rpdj5cclxuICAgICAgPC9kaXY+XHJcbiAgICA8L3NlY3Rpb24+XHJcblxyXG4gICAgPCEtLSBKT1VSTkVZIC0tPlxyXG4gICAgPHNlY3Rpb24gY2xhc3M9XCJzZWN0aW9uXCI+XHJcbiAgICAgIDxkaXYgY2xhc3M9XCJjb250YWluZXJcIj5cclxuICAgICAgICA8ZGl2IGNsYXNzPVwic2VjdGlvbi1oZWFkZXJcIj5cclxuICAgICAgICAgIDxoMj5Zb3VyIENhcmVlciBKb3VybmV5LCBTaW1wbGlmaWVkPC9oMj5cclxuICAgICAgICAgIDxwPkdldCBzdGFydGVkIGluIGp1c3QgYSBmZXcgc2ltcGxlIHN0ZXBzLjwvcD5cclxuICAgICAgICA8L2Rpdj5cclxuXHJcbiAgICAgICAgPGRpdiBjbGFzcz1cImpvdXJuZXktZ3JpZFwiPlxyXG4gICAgICAgICAgPGFydGljbGUgY2xhc3M9XCJqb3VybmV5LWNhcmRcIj5cclxuICAgICAgICAgICAgPGRpdiBjbGFzcz1cImpvdXJuZXktaWNvblwiPlxyXG4gICAgICAgICAgICAgIDxzdmcgdmlld0JveD1cIjAgMCAyNCAyNFwiIGZpbGw9XCJub25lXCIgc3Ryb2tlPVwiY3VycmVudENvbG9yXCI+XHJcbiAgICAgICAgICAgICAgICA8cGF0aCBzdHJva2UtbGluZWNhcD1cInJvdW5kXCIgc3Ryb2tlLWxpbmVqb2luPVwicm91bmRcIiBzdHJva2Utd2lkdGg9XCIyXCJcclxuICAgICAgICAgICAgICAgICAgZD1cIk0xNiA3YTQgNCAwIDExLTggMCA0IDQgMCAwMTggMHpNMTIgMTRhNyA3IDAgMDAtNyA3aDE0YTcgNyAwIDAwLTctN3pcIiAvPlxyXG4gICAgICAgICAgICAgIDwvc3ZnPlxyXG4gICAgICAgICAgICA8L2Rpdj5cclxuICAgICAgICAgICAgPGgzPkNyZWF0ZSBZb3VyIFByb2ZpbGU8L2gzPlxyXG4gICAgICAgICAgICA8cD5cclxuICAgICAgICAgICAgICBCdWlsZCBhIHN0YW5kb3V0IHByb2ZpbGUgc2hvd2Nhc2luZyB5b3VyIHNraWxscywgcHJvamVjdHMsIGFuZFxyXG4gICAgICAgICAgICAgIGV4cGVyaWVuY2UgdG8gYXR0cmFjdCB0b3AgZW1wbG95ZXJzLlxyXG4gICAgICAgICAgICA8L3A+XHJcbiAgICAgICAgICA8L2FydGljbGU+XHJcblxyXG4gICAgICAgICAgPGFydGljbGUgY2xhc3M9XCJqb3VybmV5LWNhcmRcIj5cclxuICAgICAgICAgICAgPGRpdiBjbGFzcz1cImpvdXJuZXktaWNvblwiPlxyXG4gICAgICAgICAgICAgIDxzdmcgdmlld0JveD1cIjAgMCAyNCAyNFwiIGZpbGw9XCJub25lXCIgc3Ryb2tlPVwiY3VycmVudENvbG9yXCI+XHJcbiAgICAgICAgICAgICAgICA8cGF0aCBzdHJva2UtbGluZWNhcD1cInJvdW5kXCIgc3Ryb2tlLWxpbmVqb2luPVwicm91bmRcIiBzdHJva2Utd2lkdGg9XCIyXCJcclxuICAgICAgICAgICAgICAgICAgZD1cIk0yMSAyMWwtNi02bTItNWE3IDcgMCAxMS0xNCAwIDcgNyAwIDAxMTQgMHpcIiAvPlxyXG4gICAgICAgICAgICAgIDwvc3ZnPlxyXG4gICAgICAgICAgICA8L2Rpdj5cclxuICAgICAgICAgICAgPGgzPkRpc2NvdmVyICYgQXBwbHk8L2gzPlxyXG4gICAgICAgICAgICA8cD5cclxuICAgICAgICAgICAgICBCcm93c2UgdGhvdXNhbmRzIG9mIG9wcG9ydHVuaXRpZXMgYW5kIGFwcGx5IHdpdGggYSBzaW5nbGUgY2xpY2suXHJcbiAgICAgICAgICAgICAgVHJhY2sgeW91ciBhcHBsaWNhdGlvbiBzdGF0dXMgaW4gcmVhbC10aW1lLlxyXG4gICAgICAgICAgICA8L3A+XHJcbiAgICAgICAgICA8L2FydGljbGU+XHJcblxyXG4gICAgICAgICAgPGFydGljbGUgY2xhc3M9XCJqb3VybmV5LWNhcmRcIj5cclxuICAgICAgICAgICAgPGRpdiBjbGFzcz1cImpvdXJuZXktaWNvblwiPlxyXG4gICAgICAgICAgICAgIDxzdmcgdmlld0JveD1cIjAgMCAyNCAyNFwiIGZpbGw9XCJub25lXCIgc3Ryb2tlPVwiY3VycmVudENvbG9yXCI+XHJcbiAgICAgICAgICAgICAgICA8cGF0aCBzdHJva2UtbGluZWNhcD1cInJvdW5kXCIgc3Ryb2tlLWxpbmVqb2luPVwicm91bmRcIiBzdHJva2Utd2lkdGg9XCIyXCJcclxuICAgICAgICAgICAgICAgICAgZD1cIk05IDEybDIgMiA0LTRtNiAyYTkgOSAwIDExLTE4IDAgOSA5IDAgMDExOCAwelwiIC8+XHJcbiAgICAgICAgICAgICAgPC9zdmc+XHJcbiAgICAgICAgICAgIDwvZGl2PlxyXG4gICAgICAgICAgICA8aDM+R2V0IEhpcmVkPC9oMz5cclxuICAgICAgICAgICAgPHA+XHJcbiAgICAgICAgICAgICAgTGFuZCB5b3VyIGRyZWFtIGludGVybnNoaXAgYW5kIGtpY2tzdGFydCB5b3VyIGNhcmVlci4gR2FpblxyXG4gICAgICAgICAgICAgIHZhbHVhYmxlIGV4cGVyaWVuY2UgYW5kIG1ha2UgYW4gaW1wYWN0LlxyXG4gICAgICAgICAgICA8L3A+XHJcbiAgICAgICAgICA8L2FydGljbGU+XHJcbiAgICAgICAgPC9kaXY+XHJcbiAgICAgIDwvZGl2PlxyXG4gICAgPC9zZWN0aW9uPlxyXG5cclxuICAgIDwhLS0gVEVTVElNT05JQUxTIC0tPlxyXG4gICAgPHNlY3Rpb24gY2xhc3M9XCJzZWN0aW9uIHNlY3Rpb24tZGFya1wiPlxyXG4gICAgICA8ZGl2IGNsYXNzPVwiY29udGFpbmVyXCI+XHJcbiAgICAgICAgPGRpdiBjbGFzcz1cInNlY3Rpb24taGVhZGVyXCI+XHJcbiAgICAgICAgICA8aDI+SGVhciBGcm9tIE91ciBDb21tdW5pdHk8L2gyPlxyXG4gICAgICAgICAgPHA+U2VlIGhvdyBlLVByYWtzYSBoYXMgY2hhbmdlZCBjYXJlZXJzIGFuZCBjb21wYW5pZXMuPC9wPlxyXG4gICAgICAgIDwvZGl2PlxyXG5cclxuICAgICAgICA8ZGl2IGNsYXNzPVwidGVzdGltb25pYWwtZ3JpZFwiPlxyXG4gICAgICAgICAgPGFydGljbGUgY2xhc3M9XCJ0ZXN0aW1vbmlhbC1jYXJkXCI+XHJcbiAgICAgICAgICAgIDxwIGNsYXNzPVwidGVzdGltb25pYWwtdGV4dFwiPlxyXG4gICAgICAgICAgICAgIFwiZS1QcmFrc2EgaGVscGVkIG1lIGxhbmQgbXkgZHJlYW0gaW50ZXJuc2hpcCEgVGhlIHBsYXRmb3JtIGlzXHJcbiAgICAgICAgICAgICAgaW50dWl0aXZlIGFuZCB0aGUgcHJvZ3Jlc3MgdHJhY2tpbmcgaXMgYSBmYW50YXN0aWMgZmVhdHVyZS5cIlxyXG4gICAgICAgICAgICA8L3A+XHJcbiAgICAgICAgICAgIDxkaXYgY2xhc3M9XCJ0ZXN0aW1vbmlhbC11c2VyXCI+XHJcbiAgICAgICAgICAgICAgPGRpdiBjbGFzcz1cImF2YXRhclwiPkE8L2Rpdj5cclxuICAgICAgICAgICAgICA8ZGl2PlxyXG4gICAgICAgICAgICAgICAgPHAgY2xhc3M9XCJuYW1lXCI+QWlzYSBSZWR6aWM8L3A+XHJcbiAgICAgICAgICAgICAgICA8cCBjbGFzcz1cInJvbGVcIj5Gcm9udGVuZCBJbnRlcm4gQCBJbm5vdmF0ZWNoPC9wPlxyXG4gICAgICAgICAgICAgIDwvZGl2PlxyXG4gICAgICAgICAgICA8L2Rpdj5cclxuICAgICAgICAgIDwvYXJ0aWNsZT5cclxuXHJcbiAgICAgICAgICA8YXJ0aWNsZSBjbGFzcz1cInRlc3RpbW9uaWFsLWNhcmRcIj5cclxuICAgICAgICAgICAgPHAgY2xhc3M9XCJ0ZXN0aW1vbmlhbC10ZXh0XCI+XHJcbiAgICAgICAgICAgICAgXCJXZSBmb3VuZCBvdXIgYmVzdCBpbnRlcm5zIHRocm91Z2ggZS1QcmFrc2EuIFRoZSBxdWFsaXR5IG9mXHJcbiAgICAgICAgICAgICAgc3R1ZGVudCBwcm9maWxlcyBpcyBleGNlcHRpb25hbCwgbWFraW5nIG91ciBoaXJpbmcgcHJvY2VzcyBtdWNoXHJcbiAgICAgICAgICAgICAgc21vb3RoZXIuXCJcclxuICAgICAgICAgICAgPC9wPlxyXG4gICAgICAgICAgICA8ZGl2IGNsYXNzPVwidGVzdGltb25pYWwtdXNlclwiPlxyXG4gICAgICAgICAgICAgIDxkaXYgY2xhc3M9XCJhdmF0YXJcIj5NPC9kaXY+XHJcbiAgICAgICAgICAgICAgPGRpdj5cclxuICAgICAgICAgICAgICAgIDxwIGNsYXNzPVwibmFtZVwiPk1laG8gQ2F0aWM8L3A+XHJcbiAgICAgICAgICAgICAgICA8cCBjbGFzcz1cInJvbGVcIj5IaXJpbmcgTWFuYWdlciBAIERhdGFDb3JlPC9wPlxyXG4gICAgICAgICAgICAgIDwvZGl2PlxyXG4gICAgICAgICAgICA8L2Rpdj5cclxuICAgICAgICAgIDwvYXJ0aWNsZT5cclxuXHJcbiAgICAgICAgICA8YXJ0aWNsZSBjbGFzcz1cInRlc3RpbW9uaWFsLWNhcmRcIj5cclxuICAgICAgICAgICAgPHAgY2xhc3M9XCJ0ZXN0aW1vbmlhbC10ZXh0XCI+XHJcbiAgICAgICAgICAgICAgXCJJIGxvdmUgdGhlIGdhbWlmaWNhdGlvbiB3aXRoIGJhZGdlcyEgSXQgbW90aXZhdGVkIG1lIHRvIGNvbXBsZXRlXHJcbiAgICAgICAgICAgICAgbXkgcHJvZmlsZSBhbmQgYXBwbHkgdG8gbW9yZSBwb3NpdGlvbnMuXCJcclxuICAgICAgICAgICAgPC9wPlxyXG4gICAgICAgICAgICA8ZGl2IGNsYXNzPVwidGVzdGltb25pYWwtdXNlclwiPlxyXG4gICAgICAgICAgICAgIDxkaXYgY2xhc3M9XCJhdmF0YXJcIj5KPC9kaXY+XHJcbiAgICAgICAgICAgICAgPGRpdj5cclxuICAgICAgICAgICAgICAgIDxwIGNsYXNzPVwibmFtZVwiPkphbmEgSmFua292aWM8L3A+XHJcbiAgICAgICAgICAgICAgICA8cCBjbGFzcz1cInJvbGVcIj5VWCBEZXNpZ24gU3R1ZGVudDwvcD5cclxuICAgICAgICAgICAgICA8L2Rpdj5cclxuICAgICAgICAgICAgPC9kaXY+XHJcbiAgICAgICAgICA8L2FydGljbGU+XHJcbiAgICAgICAgPC9kaXY+XHJcbiAgICAgIDwvZGl2PlxyXG4gICAgPC9zZWN0aW9uPlxyXG5cclxuICAgIDwhLS0gQ1RBIC0tPlxyXG4gICAgPHNlY3Rpb24gY2xhc3M9XCJjdGFcIj5cclxuICAgICAgPGRpdiBjbGFzcz1cImNvbnRhaW5lclwiPlxyXG4gICAgICAgIDxkaXYgY2xhc3M9XCJjdGEtaW5uZXJcIj5cclxuICAgICAgICAgIDxoMj5SZWFkeSB0byBNYWtlIFlvdXIgTWFyaz88L2gyPlxyXG4gICAgICAgICAgPHA+XHJcbiAgICAgICAgICAgIEpvaW4gYSB0aHJpdmluZyBjb21tdW5pdHkgb2Ygc3R1ZGVudHMgYW5kIGVtcGxveWVycy4gWW91ciBuZXh0IGJpZ1xyXG4gICAgICAgICAgICBvcHBvcnR1bml0eSBpcyBqdXN0IGEgY2xpY2sgYXdheS5cclxuICAgICAgICAgIDwvcD5cclxuICAgICAgICAgIDxidXR0b24gY2xhc3M9XCJidG4gYnRuLWN0YVwiIHJvdXRlckxpbms9XCIvYXV0aC9sb2dpblwiPkdldCBTdGFydGVkIEZvciBGcmVlPC9idXR0b24+XHJcbiAgICAgICAgPC9kaXY+XHJcbiAgICAgIDwvZGl2PlxyXG4gICAgPC9zZWN0aW9uPlxyXG4gIDwvbWFpbj5cclxuXHJcbiAgPCEtLSBGT09URVIgLS0+XHJcbiAgPGZvb3RlciBjbGFzcz1cImxhbmRpbmctZm9vdGVyXCI+XHJcbiAgICA8ZGl2IGNsYXNzPVwiY29udGFpbmVyIGZvb3Rlci1pbm5lclwiPlxyXG4gICAgICA8ZGl2IGNsYXNzPVwiZm9vdGVyLXRvcFwiPlxyXG4gICAgICAgIDxkaXYgY2xhc3M9XCJmb290ZXItYnJhbmRcIj5cclxuICAgICAgICAgIDxhIGNsYXNzPVwibmF2LWxvZ29cIiByb3V0ZXJMaW5rPVwiL1wiPlxyXG4gICAgICAgICAgICA8IS0tIDxzcGFuIGNsYXNzPVwibmF2LWxvZ28taWNvblwiPlxyXG4gICAgICAgICAgICAgIDxzdmcgdmlld0JveD1cIjAgMCAyNCAyNFwiIGZpbGw9XCJjdXJyZW50Q29sb3JcIj5cclxuICAgICAgICAgICAgICAgIDxwYXRoIGZpbGwtcnVsZT1cImV2ZW5vZGRcIiBjbGlwLXJ1bGU9XCJldmVub2RkXCJcclxuICAgICAgICAgICAgICAgICAgZD1cIk0xMiAyQzYuNDc3IDIgMiA2LjQ3NyAyIDEyczQuNDc3IDEwIDEwIDEwIDEwLTQuNDc3IDEwLTEwUzE3LjUyMyAyIDEyIDJ6bS0xLjMzMyAxNS4wNDhjLS45ODUuMjktMS45Mi40My0yLjcxNS40My0xLjg1MyAwLTMuMzU1LTEuNTAzLTMuMzU1LTMuMzU1IDAtLjguMTQtMS43MzUuNDMtMi43MTVMNi42NCAxMC4wODhjLS4yOS45OC0uNDMgMS45MTUtLjQzIDIuNzE1IDAgMi42MTMgMi4xMjIgNC43MzUgNC43MzUgNC43MzUuOCAwIDEuNzM1LS4xNCAyLjcxNS0uNDNsLTEuMzMzLTEuNjI1em00Ljg0OC00Ljg0OGMuMjktLjk4LjQzLTEuOTE1LjQzLTIuNzE1IDAtMS44NTItMS41MDItMy4zNTUtMy4zNTUtMy4zNTUtLjggMC0xLjczNS4xNC0yLjcxNS40M2wxLjYyNSAxLjMzM2MuOTg1LS4yOSAxLjkyLS40MyAyLjcxNS0uNDMgMS4wNSAwIDEuOTE1Ljg2NSAxLjkxNSAxLjkxNSAwIC44LS4xNCAxLjczNS0uNDMgMi43MTVsMS4zMzMgMS42MjV6bS0zLjE4MiAyLjEzM2wtNS4zMzMtNi41IDEuMzMzLTEuNjI1IDUuMzMzIDYuNS0xLjMzMyAxLjYyNXpcIiAvPlxyXG4gICAgICAgICAgICAgIDwvc3ZnPlxyXG4gICAgICAgICAgICA8L3NwYW4+IC0tPlxyXG4gICAgICAgICAgICA8c3BhbiBjbGFzcz1cIm5hdi1sb2dvLXRleHRcIj5lLVByYWtzYTwvc3Bhbj5cclxuICAgICAgICAgIDwvYT5cclxuICAgICAgICAgIDxwPlxyXG4gICAgICAgICAgICBDb25uZWN0aW5nIHRoZSBuZXh0IGdlbmVyYXRpb24gb2YgdGVjaCB0YWxlbnQgd2l0aCBsZWFkaW5nXHJcbiAgICAgICAgICAgIGNvbXBhbmllcy5cclxuICAgICAgICAgIDwvcD5cclxuICAgICAgICA8L2Rpdj5cclxuXHJcbiAgICAgICAgPGRpdiBjbGFzcz1cImZvb3Rlci1jb2x1bW5zXCI+XHJcbiAgICAgICAgICA8ZGl2IGNsYXNzPVwiZm9vdGVyLWNvbFwiPlxyXG4gICAgICAgICAgICA8aDQ+Rm9yIFN0dWRlbnRzPC9oND5cclxuICAgICAgICAgICAgPGEgaHJlZj1cIiNcIj5GaW5kIEludGVybnNoaXBzPC9hPlxyXG4gICAgICAgICAgICA8YSBocmVmPVwiI1wiPlN0dWRlbnQgRGFzaGJvYXJkPC9hPlxyXG4gICAgICAgICAgICA8YSBocmVmPVwiI1wiPlJlc291cmNlczwvYT5cclxuICAgICAgICAgIDwvZGl2PlxyXG4gICAgICAgICAgPGRpdiBjbGFzcz1cImZvb3Rlci1jb2xcIj5cclxuICAgICAgICAgICAgPGg0PkZvciBDb21wYW5pZXM8L2g0PlxyXG4gICAgICAgICAgICA8YSBocmVmPVwiI1wiPlBvc3QgYW4gSW50ZXJuc2hpcDwvYT5cclxuICAgICAgICAgICAgPGEgaHJlZj1cIiNcIj5Db21wYW55IERhc2hib2FyZDwvYT5cclxuICAgICAgICAgICAgPGEgaHJlZj1cIiNcIj5QcmljaW5nPC9hPlxyXG4gICAgICAgICAgPC9kaXY+XHJcbiAgICAgICAgICA8ZGl2IGNsYXNzPVwiZm9vdGVyLWNvbFwiPlxyXG4gICAgICAgICAgICA8aDQ+Q29tcGFueTwvaDQ+XHJcbiAgICAgICAgICAgIDxhIGhyZWY9XCIjXCI+QWJvdXQgVXM8L2E+XHJcbiAgICAgICAgICAgIDxhIGhyZWY9XCIjXCI+Q29udGFjdDwvYT5cclxuICAgICAgICAgICAgPGEgaHJlZj1cIiNcIj5Qcml2YWN5IFBvbGljeTwvYT5cclxuICAgICAgICAgIDwvZGl2PlxyXG4gICAgICAgICAgPGRpdiBjbGFzcz1cImZvb3Rlci1jb2xcIj5cclxuICAgICAgICAgICAgPGg0PkNvbm5lY3Q8L2g0PlxyXG4gICAgICAgICAgICA8YSBocmVmPVwiI1wiPkxpbmtlZEluPC9hPlxyXG4gICAgICAgICAgICA8YSBocmVmPVwiI1wiPlR3aXR0ZXI8L2E+XHJcbiAgICAgICAgICAgIDxhIGhyZWY9XCIjXCI+R2l0SHViPC9hPlxyXG4gICAgICAgICAgPC9kaXY+XHJcbiAgICAgICAgPC9kaXY+XHJcbiAgICAgIDwvZGl2PlxyXG5cclxuICAgICAgPGRpdiBjbGFzcz1cImZvb3Rlci1ib3R0b21cIj5cclxuICAgICAgICA8cD7CqSAyMDI1IGUtUHJha3NhLiBBbGwgcmlnaHRzIHJlc2VydmVkLjwvcD5cclxuICAgICAgICA8ZGl2IGNsYXNzPVwiZm9vdGVyLWljb25zXCI+XHJcbiAgICAgICAgPC9kaXY+XHJcbiAgICAgIDwvZGl2PlxyXG4gICAgPC9kaXY+XHJcbiAgPC9mb290ZXI+XHJcbjwvZGl2PiJdLCJtYXBwaW5ncyI6Ijs7Ozs7Ozs7Ozs7QUFBQSxTQUFRLFlBQUFBLGlCQUFlOzs7QUNBdkIsU0FBUyxnQkFBZ0I7QUFDekIsU0FBUyxvQkFBNEI7OztBQ0RyQyxTQUFTLGlCQUFpQjs7QTs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7O0FBUXBCLElBQU8sd0JBQVAsTUFBTyx1QkFBcUI7RUFDaEMsY0FBc0I7O3FDQURYLHdCQUFxQjtFQUFBOzRFQUFyQix3QkFBcUIsV0FBQSxDQUFBLENBQUEsbUJBQUEsQ0FBQSxHQUFBLFlBQUEsT0FBQSxPQUFBLEtBQUEsTUFBQSxHQUFBLFFBQUEsQ0FBQSxDQUFBLEdBQUEsU0FBQSxHQUFBLENBQUEsR0FBQSxnQkFBQSxHQUFBLENBQUEsR0FBQSxPQUFBLFdBQUEsR0FBQSxDQUFBLEdBQUEsVUFBQSxHQUFBLENBQUEsY0FBQSxLQUFBLEdBQUEsVUFBQSxHQUFBLENBQUEsR0FBQSxlQUFBLEdBQUEsQ0FBQSxHQUFBLFdBQUEsR0FBQSxDQUFBLFFBQUEsR0FBQSxHQUFBLENBQUEsR0FBQSxjQUFBLGFBQUEsR0FBQSxDQUFBLEdBQUEsV0FBQSxHQUFBLENBQUEsY0FBQSxlQUFBLEdBQUEsT0FBQSxlQUFBLEdBQUEsQ0FBQSxjQUFBLGtCQUFBLEdBQUEsT0FBQSxVQUFBLEdBQUEsQ0FBQSxHQUFBLGNBQUEsR0FBQSxDQUFBLEdBQUEsTUFBQSxHQUFBLENBQUEsR0FBQSxTQUFBLEdBQUEsQ0FBQSxHQUFBLGNBQUEsR0FBQSxDQUFBLEdBQUEsWUFBQSxHQUFBLENBQUEsR0FBQSxZQUFBLEdBQUEsQ0FBQSxHQUFBLGVBQUEsR0FBQSxDQUFBLEdBQUEsY0FBQSxHQUFBLENBQUEsY0FBQSxlQUFBLEdBQUEsT0FBQSxhQUFBLEdBQUEsQ0FBQSxHQUFBLFVBQUEsR0FBQSxDQUFBLFdBQUEsYUFBQSxRQUFBLFFBQUEsVUFBQSxjQUFBLEdBQUEsQ0FBQSxrQkFBQSxTQUFBLG1CQUFBLFNBQUEsZ0JBQUEsS0FBQSxLQUFBLDZDQUFBLEdBQUEsQ0FBQSxjQUFBLGVBQUEsR0FBQSxPQUFBLFdBQUEsR0FBQSxDQUFBLGtCQUFBLFNBQUEsbUJBQUEsU0FBQSxnQkFBQSxLQUFBLEtBQUEsOEtBQUEsR0FBQSxDQUFBLEdBQUEsU0FBQSxHQUFBLENBQUEsR0FBQSxhQUFBLGVBQUEsR0FBQSxDQUFBLEdBQUEsZUFBQSxHQUFBLENBQUEsR0FBQSxXQUFBLGNBQUEsR0FBQSxDQUFBLEdBQUEsV0FBQSxHQUFBLENBQUEsR0FBQSxnQkFBQSxHQUFBLENBQUEsR0FBQSxXQUFBLEdBQUEsQ0FBQSxHQUFBLGlCQUFBLEdBQUEsQ0FBQSxHQUFBLGNBQUEsY0FBQSxHQUFBLENBQUEsR0FBQSxjQUFBLEdBQUEsQ0FBQSxHQUFBLGdCQUFBLEdBQUEsQ0FBQSxHQUFBLGNBQUEsR0FBQSxDQUFBLEdBQUEsV0FBQSxHQUFBLENBQUEsR0FBQSxTQUFBLEdBQUEsQ0FBQSxHQUFBLGFBQUEsR0FBQSxDQUFBLEdBQUEsVUFBQSxHQUFBLENBQUEsa0JBQUEsU0FBQSxtQkFBQSxTQUFBLGdCQUFBLEtBQUEsS0FBQSxvRkFBQSxHQUFBLENBQUEsa0JBQUEsU0FBQSxtQkFBQSxTQUFBLGdCQUFBLEtBQUEsS0FBQSxrQ0FBQSxHQUFBLENBQUEsR0FBQSxjQUFBLGNBQUEsR0FBQSxDQUFBLEdBQUEsY0FBQSxjQUFBLEdBQUEsQ0FBQSxHQUFBLGdCQUFBLEdBQUEsQ0FBQSxRQUFBLEtBQUEsR0FBQSxhQUFBLEdBQUEsQ0FBQSxHQUFBLFNBQUEsR0FBQSxDQUFBLEdBQUEsY0FBQSxHQUFBLENBQUEsR0FBQSxjQUFBLEdBQUEsQ0FBQSxHQUFBLGNBQUEsR0FBQSxDQUFBLGtCQUFBLFNBQUEsbUJBQUEsU0FBQSxnQkFBQSxLQUFBLEtBQUEscUVBQUEsR0FBQSxDQUFBLGtCQUFBLFNBQUEsbUJBQUEsU0FBQSxnQkFBQSxLQUFBLEtBQUEsK0NBQUEsR0FBQSxDQUFBLEdBQUEsa0JBQUEsR0FBQSxDQUFBLEdBQUEsa0JBQUEsR0FBQSxDQUFBLEdBQUEsa0JBQUEsR0FBQSxDQUFBLEdBQUEsa0JBQUEsR0FBQSxDQUFBLEdBQUEsUUFBQSxHQUFBLENBQUEsR0FBQSxNQUFBLEdBQUEsQ0FBQSxHQUFBLE1BQUEsR0FBQSxDQUFBLEdBQUEsS0FBQSxHQUFBLENBQUEsR0FBQSxXQUFBLEdBQUEsQ0FBQSxjQUFBLGVBQUEsR0FBQSxPQUFBLFNBQUEsR0FBQSxDQUFBLEdBQUEsZ0JBQUEsR0FBQSxDQUFBLEdBQUEsYUFBQSxjQUFBLEdBQUEsQ0FBQSxHQUFBLFlBQUEsR0FBQSxDQUFBLEdBQUEsY0FBQSxHQUFBLENBQUEsR0FBQSxnQkFBQSxHQUFBLENBQUEsR0FBQSxZQUFBLEdBQUEsQ0FBQSxHQUFBLGVBQUEsR0FBQSxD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

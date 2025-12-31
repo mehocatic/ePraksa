@@ -284,6 +284,21 @@
             "schema": {
               "type": "boolean"
             }
+          },
+          {
+            "name": "Location",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "DurationMin",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
           }
         ],
         "responses": {
@@ -1079,6 +1094,9 @@
             "type": "string",
             "format": "date-time",
             "nullable": true
+          },
+          "isActive": {
+            "type": "boolean"
           },
           "technologyIds": {
             "type": "array",

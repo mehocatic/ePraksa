@@ -3,7 +3,8 @@ using Microsoft.EntityFrameworkCore;
 using ePraksa.Application.Abstractions;
 using ePraksa.Application.Internships.DTOs;
 
-namespace ePraksa.Application.Internships.Queries.GetInternshipById
+namespace ePraksa.Application.Internships.Queries.GetById
+
 {
     public class GetInternshipByIdQueryHandler : IRequestHandler<GetInternshipByIdQuery, InternshipDto?>
     {

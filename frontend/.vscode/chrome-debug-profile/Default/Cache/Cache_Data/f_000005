@@ -1,0 +1,1852 @@
+import { injectQuery as __vite__injectQuery } from "/@vite/client";import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/chunk-EY4NM6SP.js");var __defProp = Object.defineProperty;
+var __getOwnPropSymbols = Object.getOwnPropertySymbols;
+var __hasOwnProp = Object.prototype.hasOwnProperty;
+var __propIsEnum = Object.prototype.propertyIsEnumerable;
+var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
+var __spreadValues = (a, b) => {
+  for (var prop in b ||= {})
+    if (__hasOwnProp.call(b, prop))
+      __defNormalProp(a, prop, b[prop]);
+  if (__getOwnPropSymbols)
+    for (var prop of __getOwnPropSymbols(b)) {
+      if (__propIsEnum.call(b, prop))
+        __defNormalProp(a, prop, b[prop]);
+    }
+  return a;
+};
+var __export = (target, all) => {
+  for (var name in all)
+    __defProp(target, name, { get: all[name], enumerable: true });
+};
+
+// src/app/modules/shared/components/fit-loading-bar/fit-loading-bar.component.ts
+var fit_loading_bar_component_exports = {};
+__export(fit_loading_bar_component_exports, {
+  FitLoadingBarComponent: () => FitLoadingBarComponent
+});
+import { Component, inject } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+
+// src/app/core/services/loading-bar.service.ts
+import { Injectable } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import { BehaviorSubject } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/rxjs.js?v=9a902004";
+import * as i0 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+var LoadingBarService = class _LoadingBarService {
+  /**
+   * Counter for active HTTP requests
+   * When counter > 0, loading bar is visible
+   */
+  activeRequests = 0;
+  /**
+   * BehaviorSubject to track loading state
+   * Components can subscribe to this to react to loading state changes
+   */
+  loadingSubject = new BehaviorSubject(false);
+  /**
+   * Public observable that components can subscribe to
+   * Emits true when loading starts, false when loading stops
+   */
+  loading$ = this.loadingSubject.asObservable();
+  /**
+   * Increment active requests counter and show loading bar
+   *
+   * Called when an HTTP request starts
+   * If this is the first active request, shows the loading bar
+   */
+  show() {
+    this.activeRequests++;
+    if (this.activeRequests === 1) {
+      this.loadingSubject.next(true);
+    }
+  }
+  /**
+   * Decrement active requests counter and hide loading bar when all complete
+   *
+   * Called when an HTTP request completes (success or error)
+   * Only hides loading bar when all active requests have completed
+   */
+  hide() {
+    this.activeRequests--;
+    if (this.activeRequests <= 0) {
+      this.activeRequests = 0;
+      this.loadingSubject.next(false);
+    }
+  }
+  /**
+   * Force hide loading bar and reset counter
+   *
+   * Useful for error recovery or manual control
+   * Use with caution as it may hide loading bar while requests are still active
+   */
+  forceHide() {
+    this.activeRequests = 0;
+    this.loadingSubject.next(false);
+  }
+  /**
+   * Check if currently loading
+   *
+   * @returns true if loading bar is visible
+   */
+  isLoading() {
+    return this.loadingSubject.value;
+  }
+  /**
+   * Get current number of active requests
+   *
+   * Useful for debugging
+   * @returns number of active HTTP requests
+   */
+  getActiveRequestsCount() {
+    return this.activeRequests;
+  }
+  static \u0275fac = function LoadingBarService_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _LoadingBarService)();
+  };
+  static \u0275prov = /* @__PURE__ */ i0.\u0275\u0275defineInjectable({ token: _LoadingBarService, factory: _LoadingBarService.\u0275fac, providedIn: "root" });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i0.\u0275setClassMetadata(LoadingBarService, [{
+    type: Injectable,
+    args: [{
+      providedIn: "root"
+    }]
+  }], null, null);
+})();
+
+// src/app/modules/shared/components/fit-loading-bar/fit-loading-bar.component.ts
+import * as i02 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+function FitLoadingBarComponent_div_0_Template(rf, ctx) {
+  if (rf & 1) {
+    i02.\u0275\u0275elementStart(0, "div", 1);
+    i02.\u0275\u0275element(1, "div", 2);
+    i02.\u0275\u0275elementEnd();
+  }
+}
+var FitLoadingBarComponent = class _FitLoadingBarComponent {
+  /**
+   * Inject LoadingBarService to access loading state
+   * Component subscribes to loading$ observable to show/hide bar
+   */
+  loadingBar = inject(LoadingBarService);
+  static \u0275fac = function FitLoadingBarComponent_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _FitLoadingBarComponent)();
+  };
+  static \u0275cmp = /* @__PURE__ */ i02.\u0275\u0275defineComponent({ type: _FitLoadingBarComponent, selectors: [["app-fit-loading-bar"]], standalone: false, decls: 2, vars: 3, consts: [["class", "loading-bar-container", 4, "ngIf"], [1, "loading-bar-container"], [1, "loading-bar"]], template: function FitLoadingBarComponent_Template(rf, ctx) {
+    if (rf & 1) {
+      i02.\u0275\u0275template(0, FitLoadingBarComponent_div_0_Template, 2, 0, "div", 0);
+      i02.\u0275\u0275pipe(1, "async");
+    }
+    if (rf & 2) {
+      i02.\u0275\u0275property("ngIf", i02.\u0275\u0275pipeBind1(1, 1, ctx.loadingBar.loading$));
+    }
+  }, styles: ["\n\n.loading-bar-container[_ngcontent-%COMP%] {\n  position: fixed;\n  top: 0;\n  left: 0;\n  right: 0;\n  height: 3px;\n  z-index: 9999;\n  overflow: hidden;\n  pointer-events: none;\n}\n.loading-bar[_ngcontent-%COMP%] {\n  height: 100%;\n  width: 100%;\n  background:\n    linear-gradient(\n      90deg,\n      #4976b5 0%,\n      #6b96d1 25%,\n      #7ba7db 50%,\n      #6b96d1 75%,\n      #4976b5 100%);\n  background-size: 200% 100%;\n  animation: _ngcontent-%COMP%_loading-wave 1.5s ease-in-out infinite;\n  box-shadow: 0 2px 8px rgba(73, 118, 181, 0.4);\n}\n@keyframes _ngcontent-%COMP%_loading-wave {\n  0% {\n    background-position: 200% 0;\n  }\n  100% {\n    background-position: -200% 0;\n  }\n}\n.loading-bar-container[_ngcontent-%COMP%] {\n  animation: _ngcontent-%COMP%_fadeIn 0.2s ease-in;\n}\n@keyframes _ngcontent-%COMP%_fadeIn {\n  from {\n    opacity: 0;\n  }\n  to {\n    opacity: 1;\n  }\n}\n/*# sourceMappingURL=fit-loading-bar.component.css.map */"] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i02.\u0275setClassMetadata(FitLoadingBarComponent, [{
+    type: Component,
+    args: [{ selector: "app-fit-loading-bar", standalone: false, template: '<div class="loading-bar-container" *ngIf="loadingBar.loading$ | async">\r\n  <div class="loading-bar"></div>\r\n</div>\r\n', styles: ["/* src/app/modules/shared/components/fit-loading-bar/fit-loading-bar.component.scss */\n.loading-bar-container {\n  position: fixed;\n  top: 0;\n  left: 0;\n  right: 0;\n  height: 3px;\n  z-index: 9999;\n  overflow: hidden;\n  pointer-events: none;\n}\n.loading-bar {\n  height: 100%;\n  width: 100%;\n  background:\n    linear-gradient(\n      90deg,\n      #4976b5 0%,\n      #6b96d1 25%,\n      #7ba7db 50%,\n      #6b96d1 75%,\n      #4976b5 100%);\n  background-size: 200% 100%;\n  animation: loading-wave 1.5s ease-in-out infinite;\n  box-shadow: 0 2px 8px rgba(73, 118, 181, 0.4);\n}\n@keyframes loading-wave {\n  0% {\n    background-position: 200% 0;\n  }\n  100% {\n    background-position: -200% 0;\n  }\n}\n.loading-bar-container {\n  animation: fadeIn 0.2s ease-in;\n}\n@keyframes fadeIn {\n  from {\n    opacity: 0;\n  }\n  to {\n    opacity: 1;\n  }\n}\n/*# sourceMappingURL=fit-loading-bar.component.css.map */\n"] }]
+  }], null, null);
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i02.\u0275setClassDebugInfo(FitLoadingBarComponent, { className: "FitLoadingBarComponent", filePath: "src/app/modules/shared/components/fit-loading-bar/fit-loading-bar.component.ts", lineNumber: 10 });
+})();
+(() => {
+  const id = "src%2Fapp%2Fmodules%2Fshared%2Fcomponents%2Ffit-loading-bar%2Ffit-loading-bar.component.ts%40FitLoadingBarComponent";
+  function FitLoadingBarComponent_HmrLoad(t) {
+    import(
+      /* @vite-ignore */
+      __vite__injectQuery(i02.\u0275\u0275getReplaceMetadataURL(id, t, import.meta.url), 'import')
+    ).then((m) => m.default && i02.\u0275\u0275replaceMetadata(FitLoadingBarComponent, m.default, [i02], [Component], import.meta, id));
+  }
+  (typeof ngDevMode === "undefined" || ngDevMode) && FitLoadingBarComponent_HmrLoad(Date.now());
+  (typeof ngDevMode === "undefined" || ngDevMode) && (import.meta.hot && import.meta.hot.on("angular:component-update", (d) => d.id === id && FitLoadingBarComponent_HmrLoad(d.timestamp)));
+})();
+
+// src/app/modules/shared/components/fit-table-skeleton/fit-table-skeleton.component.ts
+var fit_table_skeleton_component_exports = {};
+__export(fit_table_skeleton_component_exports, {
+  FitTableSkeletonComponent: () => FitTableSkeletonComponent
+});
+import { Component as Component2, Input } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import * as i03 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+function FitTableSkeletonComponent_div_2_Template(rf, ctx) {
+  if (rf & 1) {
+    i03.\u0275\u0275element(0, "div", 4);
+  }
+}
+function FitTableSkeletonComponent_div_3_div_1_Template(rf, ctx) {
+  if (rf & 1) {
+    i03.\u0275\u0275elementStart(0, "div", 8);
+    i03.\u0275\u0275element(1, "div", 9);
+    i03.\u0275\u0275elementEnd();
+  }
+}
+function FitTableSkeletonComponent_div_3_div_2_Template(rf, ctx) {
+  if (rf & 1) {
+    i03.\u0275\u0275elementStart(0, "div", 8)(1, "div", 10);
+    i03.\u0275\u0275element(2, "div", 11)(3, "div", 11);
+    i03.\u0275\u0275elementEnd()();
+  }
+}
+function FitTableSkeletonComponent_div_3_Template(rf, ctx) {
+  if (rf & 1) {
+    i03.\u0275\u0275elementStart(0, "div", 5);
+    i03.\u0275\u0275template(1, FitTableSkeletonComponent_div_3_div_1_Template, 2, 0, "div", 6)(2, FitTableSkeletonComponent_div_3_div_2_Template, 4, 0, "div", 7);
+    i03.\u0275\u0275elementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = i03.\u0275\u0275nextContext();
+    i03.\u0275\u0275advance();
+    i03.\u0275\u0275property("ngForOf", ctx_r0.columnsArray);
+    i03.\u0275\u0275advance();
+    i03.\u0275\u0275property("ngIf", ctx_r0.showActions);
+  }
+}
+var FitTableSkeletonComponent = class _FitTableSkeletonComponent {
+  rows = 5;
+  columns = 3;
+  showActions = true;
+  get rowsArray() {
+    return Array(this.rows).fill(0).map((_, i) => i);
+  }
+  get columnsArray() {
+    return Array(this.columns).fill(0).map((_, i) => i);
+  }
+  static \u0275fac = function FitTableSkeletonComponent_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _FitTableSkeletonComponent)();
+  };
+  static \u0275cmp = /* @__PURE__ */ i03.\u0275\u0275defineComponent({ type: _FitTableSkeletonComponent, selectors: [["app-fit-table-skeleton"]], inputs: { rows: "rows", columns: "columns", showActions: "showActions" }, standalone: false, decls: 4, vars: 2, consts: [[1, "skeleton-table"], [1, "skeleton-header"], ["class", "skeleton-cell skeleton-shine", 4, "ngFor", "ngForOf"], ["class", "skeleton-row", 4, "ngFor", "ngForOf"], [1, "skeleton-cell", "skeleton-shine"], [1, "skeleton-row"], ["class", "skeleton-cell", 4, "ngFor", "ngForOf"], ["class", "skeleton-cell", 4, "ngIf"], [1, "skeleton-cell"], [1, "skeleton-text", "skeleton-shine"], [1, "skeleton-actions"], [1, "skeleton-button", "skeleton-shine"]], template: function FitTableSkeletonComponent_Template(rf, ctx) {
+    if (rf & 1) {
+      i03.\u0275\u0275elementStart(0, "div", 0)(1, "div", 1);
+      i03.\u0275\u0275template(2, FitTableSkeletonComponent_div_2_Template, 1, 0, "div", 2);
+      i03.\u0275\u0275elementEnd();
+      i03.\u0275\u0275template(3, FitTableSkeletonComponent_div_3_Template, 3, 2, "div", 3);
+      i03.\u0275\u0275elementEnd();
+    }
+    if (rf & 2) {
+      i03.\u0275\u0275advance(2);
+      i03.\u0275\u0275property("ngForOf", ctx.columnsArray);
+      i03.\u0275\u0275advance();
+      i03.\u0275\u0275property("ngForOf", ctx.rowsArray);
+    }
+  }, styles: ['\n\n.skeleton-table[_ngcontent-%COMP%] {\n  background: white;\n  border-radius: 16px;\n  overflow: hidden;\n  box-shadow: 0 2px 8px rgba(73, 118, 181, 0.08), 0 1px 3px rgba(0, 0, 0, 0.06);\n  border: 1px solid rgba(73, 118, 181, 0.15);\n}\n.skeleton-table[_ngcontent-%COMP%]   .skeleton-header[_ngcontent-%COMP%] {\n  display: flex;\n  gap: 16px;\n  padding: 20px 16px;\n  background:\n    linear-gradient(\n      135deg,\n      #e8f0f9 0%,\n      #f5f9fd 100%);\n  border-bottom: 2px solid rgba(73, 118, 181, 0.15);\n}\n.skeleton-table[_ngcontent-%COMP%]   .skeleton-header[_ngcontent-%COMP%]   .skeleton-cell[_ngcontent-%COMP%] {\n  flex: 1;\n  height: 24px;\n  border-radius: 4px;\n  background: rgba(73, 118, 181, 0.1);\n}\n.skeleton-table[_ngcontent-%COMP%]   .skeleton-row[_ngcontent-%COMP%] {\n  display: flex;\n  gap: 16px;\n  padding: 16px;\n  border-bottom: 1px solid rgba(73, 118, 181, 0.15);\n}\n.skeleton-table[_ngcontent-%COMP%]   .skeleton-row[_ngcontent-%COMP%]   .skeleton-cell[_ngcontent-%COMP%] {\n  flex: 1;\n}\n.skeleton-table[_ngcontent-%COMP%]   .skeleton-row[_ngcontent-%COMP%]   .skeleton-cell[_ngcontent-%COMP%]   .skeleton-text[_ngcontent-%COMP%] {\n  height: 20px;\n  border-radius: 4px;\n  background: #e0e0e0;\n  width: 80%;\n}\n.skeleton-table[_ngcontent-%COMP%]   .skeleton-row[_ngcontent-%COMP%]   .skeleton-cell[_ngcontent-%COMP%]   .skeleton-actions[_ngcontent-%COMP%] {\n  display: flex;\n  gap: 8px;\n}\n.skeleton-table[_ngcontent-%COMP%]   .skeleton-row[_ngcontent-%COMP%]   .skeleton-cell[_ngcontent-%COMP%]   .skeleton-actions[_ngcontent-%COMP%]   .skeleton-button[_ngcontent-%COMP%] {\n  width: 40px;\n  height: 40px;\n  border-radius: 8px;\n  background: #e0e0e0;\n}\n.skeleton-shine[_ngcontent-%COMP%] {\n  position: relative;\n  overflow: hidden;\n}\n.skeleton-shine[_ngcontent-%COMP%]::after {\n  content: "";\n  position: absolute;\n  top: 0;\n  right: 0;\n  bottom: 0;\n  left: 0;\n  transform: translateX(-100%);\n  background:\n    linear-gradient(\n      90deg,\n      rgba(255, 255, 255, 0) 0%,\n      rgba(255, 255, 255, 0.3) 20%,\n      rgba(255, 255, 255, 0.5) 50%,\n      rgba(255, 255, 255, 0.3) 80%,\n      rgba(255, 255, 255, 0) 100%);\n  animation: _ngcontent-%COMP%_shimmer 2s infinite;\n}\n@keyframes _ngcontent-%COMP%_shimmer {\n  100% {\n    transform: translateX(100%);\n  }\n}\n@media (max-width: 768px) {\n  .skeleton-table[_ngcontent-%COMP%]   .skeleton-header[_ngcontent-%COMP%], \n   .skeleton-table[_ngcontent-%COMP%]   .skeleton-row[_ngcontent-%COMP%] {\n    padding: 12px;\n  }\n  .skeleton-table[_ngcontent-%COMP%]   .skeleton-header[_ngcontent-%COMP%]   .skeleton-cell[_ngcontent-%COMP%]   .skeleton-button[_ngcontent-%COMP%], \n   .skeleton-table[_ngcontent-%COMP%]   .skeleton-row[_ngcontent-%COMP%]   .skeleton-cell[_ngcontent-%COMP%]   .skeleton-button[_ngcontent-%COMP%] {\n    width: 36px;\n    height: 36px;\n  }\n}\n/*# sourceMappingURL=fit-table-skeleton.component.css.map */'] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i03.\u0275setClassMetadata(FitTableSkeletonComponent, [{
+    type: Component2,
+    args: [{ selector: "app-fit-table-skeleton", standalone: false, template: '<div class="skeleton-table">\r\n  <!-- Header -->\r\n  <div class="skeleton-header">\r\n    <div\r\n      class="skeleton-cell skeleton-shine"\r\n      *ngFor="let col of columnsArray">\r\n    </div>\r\n  </div>\r\n\r\n  <!-- Rows -->\r\n  <div class="skeleton-row" *ngFor="let row of rowsArray">\r\n    <div class="skeleton-cell" *ngFor="let col of columnsArray">\r\n      <div class="skeleton-text skeleton-shine"></div>\r\n    </div>\r\n\r\n    <!-- Actions column (optional) -->\r\n    <div class="skeleton-cell" *ngIf="showActions">\r\n      <div class="skeleton-actions">\r\n        <div class="skeleton-button skeleton-shine"></div>\r\n        <div class="skeleton-button skeleton-shine"></div>\r\n      </div>\r\n    </div>\r\n  </div>\r\n</div>\r\n', styles: ['/* src/app/modules/shared/components/fit-table-skeleton/fit-table-skeleton.component.scss */\n.skeleton-table {\n  background: white;\n  border-radius: 16px;\n  overflow: hidden;\n  box-shadow: 0 2px 8px rgba(73, 118, 181, 0.08), 0 1px 3px rgba(0, 0, 0, 0.06);\n  border: 1px solid rgba(73, 118, 181, 0.15);\n}\n.skeleton-table .skeleton-header {\n  display: flex;\n  gap: 16px;\n  padding: 20px 16px;\n  background:\n    linear-gradient(\n      135deg,\n      #e8f0f9 0%,\n      #f5f9fd 100%);\n  border-bottom: 2px solid rgba(73, 118, 181, 0.15);\n}\n.skeleton-table .skeleton-header .skeleton-cell {\n  flex: 1;\n  height: 24px;\n  border-radius: 4px;\n  background: rgba(73, 118, 181, 0.1);\n}\n.skeleton-table .skeleton-row {\n  display: flex;\n  gap: 16px;\n  padding: 16px;\n  border-bottom: 1px solid rgba(73, 118, 181, 0.15);\n}\n.skeleton-table .skeleton-row .skeleton-cell {\n  flex: 1;\n}\n.skeleton-table .skeleton-row .skeleton-cell .skeleton-text {\n  height: 20px;\n  border-radius: 4px;\n  background: #e0e0e0;\n  width: 80%;\n}\n.skeleton-table .skeleton-row .skeleton-cell .skeleton-actions {\n  display: flex;\n  gap: 8px;\n}\n.skeleton-table .skeleton-row .skeleton-cell .skeleton-actions .skeleton-button {\n  width: 40px;\n  height: 40px;\n  border-radius: 8px;\n  background: #e0e0e0;\n}\n.skeleton-shine {\n  position: relative;\n  overflow: hidden;\n}\n.skeleton-shine::after {\n  content: "";\n  position: absolute;\n  top: 0;\n  right: 0;\n  bottom: 0;\n  left: 0;\n  transform: translateX(-100%);\n  background:\n    linear-gradient(\n      90deg,\n      rgba(255, 255, 255, 0) 0%,\n      rgba(255, 255, 255, 0.3) 20%,\n      rgba(255, 255, 255, 0.5) 50%,\n      rgba(255, 255, 255, 0.3) 80%,\n      rgba(255, 255, 255, 0) 100%);\n  animation: shimmer 2s infinite;\n}\n@keyframes shimmer {\n  100% {\n    transform: translateX(100%);\n  }\n}\n@media (max-width: 768px) {\n  .skeleton-table .skeleton-header,\n  .skeleton-table .skeleton-row {\n    padding: 12px;\n  }\n  .skeleton-table .skeleton-header .skeleton-cell .skeleton-button,\n  .skeleton-table .skeleton-row .skeleton-cell .skeleton-button {\n    width: 36px;\n    height: 36px;\n  }\n}\n/*# sourceMappingURL=fit-table-skeleton.component.css.map */\n'] }]
+  }], null, { rows: [{
+    type: Input
+  }], columns: [{
+    type: Input
+  }], showActions: [{
+    type: Input
+  }] });
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i03.\u0275setClassDebugInfo(FitTableSkeletonComponent, { className: "FitTableSkeletonComponent", filePath: "src/app/modules/shared/components/fit-table-skeleton/fit-table-skeleton.component.ts", lineNumber: 9 });
+})();
+(() => {
+  const id = "src%2Fapp%2Fmodules%2Fshared%2Fcomponents%2Ffit-table-skeleton%2Ffit-table-skeleton.component.ts%40FitTableSkeletonComponent";
+  function FitTableSkeletonComponent_HmrLoad(t) {
+    import(
+      /* @vite-ignore */
+      __vite__injectQuery(i03.\u0275\u0275getReplaceMetadataURL(id, t, import.meta.url), 'import')
+    ).then((m) => m.default && i03.\u0275\u0275replaceMetadata(FitTableSkeletonComponent, m.default, [i03], [Component2, Input], import.meta, id));
+  }
+  (typeof ngDevMode === "undefined" || ngDevMode) && FitTableSkeletonComponent_HmrLoad(Date.now());
+  (typeof ngDevMode === "undefined" || ngDevMode) && (import.meta.hot && import.meta.hot.on("angular:component-update", (d) => d.id === id && FitTableSkeletonComponent_HmrLoad(d.timestamp)));
+})();
+
+// src/app/modules/shared/components/fit-paginator-bar/fit-paginator-bar.component.ts
+var fit_paginator_bar_component_exports = {};
+__export(fit_paginator_bar_component_exports, {
+  FitPaginatorBarComponent: () => FitPaginatorBarComponent
+});
+import { Component as Component4, Input as Input2 } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import * as i05 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import * as i12 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_common.js?v=9a902004";
+import * as i22 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_forms.js?v=9a902004";
+import * as i3 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_cdk_scrolling.js?v=9a902004";
+import * as i4 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_autocomplete.js?v=9a902004";
+import * as i5 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_cdk_bidi.js?v=9a902004";
+import * as i6 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_badge.js?v=9a902004";
+import * as i7 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_bottom-sheet.js?v=9a902004";
+import * as i8 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_button.js?v=9a902004";
+import * as i9 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_button-toggle.js?v=9a902004";
+import * as i10 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_card.js?v=9a902004";
+import * as i11 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_checkbox.js?v=9a902004";
+import * as i122 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_chips.js?v=9a902004";
+import * as i13 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_stepper.js?v=9a902004";
+import * as i14 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_datepicker.js?v=9a902004";
+import * as i15 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_dialog.js?v=9a902004";
+import * as i16 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_divider.js?v=9a902004";
+import * as i17 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_expansion.js?v=9a902004";
+import * as i18 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_form-field.js?v=9a902004";
+import * as i19 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_grid-list.js?v=9a902004";
+import * as i20 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_icon.js?v=9a902004";
+import * as i21 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_input.js?v=9a902004";
+import * as i222 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_cdk_text-field.js?v=9a902004";
+import * as i23 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_list.js?v=9a902004";
+import * as i24 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_menu.js?v=9a902004";
+import * as i25 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_paginator.js?v=9a902004";
+import * as i26 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_progress-bar.js?v=9a902004";
+import * as i27 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_progress-spinner.js?v=9a902004";
+import * as i28 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_radio.js?v=9a902004";
+import * as i29 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_core.js?v=9a902004";
+import * as i30 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_select.js?v=9a902004";
+import * as i31 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_sidenav.js?v=9a902004";
+import * as i32 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_slider.js?v=9a902004";
+import * as i33 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_slide-toggle.js?v=9a902004";
+import * as i34 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_snack-bar.js?v=9a902004";
+import * as i35 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_sort.js?v=9a902004";
+import * as i36 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_table.js?v=9a902004";
+import * as i37 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tabs.js?v=9a902004";
+import * as i38 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_toolbar.js?v=9a902004";
+import * as i39 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tooltip.js?v=9a902004";
+import * as i40 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tree.js?v=9a902004";
+
+// src/app/modules/shared/components/fit-confirm-dialog/fit-confirm-dialog.component.ts
+var fit_confirm_dialog_component_exports = {};
+__export(fit_confirm_dialog_component_exports, {
+  FitConfirmDialogComponent: () => FitConfirmDialogComponent
+});
+import { Component as Component3, Inject } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import { MAT_DIALOG_DATA } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_dialog.js?v=9a902004";
+
+// src/app/modules/shared/models/dialog-config.model.ts
+var DialogType;
+(function(DialogType2) {
+  DialogType2["INFO"] = "info";
+  DialogType2["SUCCESS"] = "success";
+  DialogType2["WARNING"] = "warning";
+  DialogType2["ERROR"] = "error";
+  DialogType2["QUESTION"] = "question";
+  DialogType2["CUSTOM"] = "custom";
+})(DialogType || (DialogType = {}));
+var DialogButton;
+(function(DialogButton2) {
+  DialogButton2["OK"] = "ok";
+  DialogButton2["CANCEL"] = "cancel";
+  DialogButton2["YES"] = "yes";
+  DialogButton2["NO"] = "no";
+  DialogButton2["CLOSE"] = "close";
+  DialogButton2["DELETE"] = "delete";
+  DialogButton2["SAVE"] = "save";
+})(DialogButton || (DialogButton = {}));
+
+// src/app/modules/shared/components/fit-confirm-dialog/fit-confirm-dialog.component.ts
+import * as i04 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import * as i1 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_dialog.js?v=9a902004";
+import * as i2 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@ngx-translate_core.js?v=9a902004";
+function FitConfirmDialogComponent_ng_container_10_button_1_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r1 = i04.\u0275\u0275getCurrentView();
+    i04.\u0275\u0275elementStart(0, "button", 8);
+    i04.\u0275\u0275listener("click", function FitConfirmDialogComponent_ng_container_10_button_1_Template_button_click_0_listener() {
+      i04.\u0275\u0275restoreView(_r1);
+      const button_r2 = i04.\u0275\u0275nextContext().$implicit;
+      const ctx_r2 = i04.\u0275\u0275nextContext();
+      return i04.\u0275\u0275resetView(ctx_r2.onButtonClick(button_r2.type, button_r2.result));
+    });
+    i04.\u0275\u0275elementStart(1, "mat-icon");
+    i04.\u0275\u0275text(2);
+    i04.\u0275\u0275elementEnd();
+    i04.\u0275\u0275elementStart(3, "span");
+    i04.\u0275\u0275text(4);
+    i04.\u0275\u0275elementEnd()();
+  }
+  if (rf & 2) {
+    const button_r2 = i04.\u0275\u0275nextContext().$implicit;
+    const ctx_r2 = i04.\u0275\u0275nextContext();
+    i04.\u0275\u0275property("color", button_r2.color || "primary");
+    i04.\u0275\u0275advance(2);
+    i04.\u0275\u0275textInterpolate(ctx_r2.getButtonIcon(button_r2.type));
+    i04.\u0275\u0275advance(2);
+    i04.\u0275\u0275textInterpolate(ctx_r2.getButtonLabel(button_r2));
+  }
+}
+function FitConfirmDialogComponent_ng_container_10_button_2_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r4 = i04.\u0275\u0275getCurrentView();
+    i04.\u0275\u0275elementStart(0, "button", 9);
+    i04.\u0275\u0275listener("click", function FitConfirmDialogComponent_ng_container_10_button_2_Template_button_click_0_listener() {
+      i04.\u0275\u0275restoreView(_r4);
+      const button_r2 = i04.\u0275\u0275nextContext().$implicit;
+      const ctx_r2 = i04.\u0275\u0275nextContext();
+      return i04.\u0275\u0275resetView(ctx_r2.onButtonClick(button_r2.type, button_r2.result));
+    });
+    i04.\u0275\u0275elementStart(1, "mat-icon");
+    i04.\u0275\u0275text(2);
+    i04.\u0275\u0275elementEnd();
+    i04.\u0275\u0275elementStart(3, "span");
+    i04.\u0275\u0275text(4);
+    i04.\u0275\u0275elementEnd()();
+  }
+  if (rf & 2) {
+    const button_r2 = i04.\u0275\u0275nextContext().$implicit;
+    const ctx_r2 = i04.\u0275\u0275nextContext();
+    i04.\u0275\u0275property("color", button_r2.color || (button_r2.type === "delete" ? "warn" : "primary"));
+    i04.\u0275\u0275advance(2);
+    i04.\u0275\u0275textInterpolate(ctx_r2.getButtonIcon(button_r2.type));
+    i04.\u0275\u0275advance(2);
+    i04.\u0275\u0275textInterpolate(ctx_r2.getButtonLabel(button_r2));
+  }
+}
+function FitConfirmDialogComponent_ng_container_10_Template(rf, ctx) {
+  if (rf & 1) {
+    i04.\u0275\u0275elementContainerStart(0);
+    i04.\u0275\u0275template(1, FitConfirmDialogComponent_ng_container_10_button_1_Template, 5, 3, "button", 6)(2, FitConfirmDialogComponent_ng_container_10_button_2_Template, 5, 3, "button", 7);
+    i04.\u0275\u0275elementContainerEnd();
+  }
+  if (rf & 2) {
+    const button_r2 = ctx.$implicit;
+    i04.\u0275\u0275advance();
+    i04.\u0275\u0275property("ngIf", button_r2.type === "cancel" || button_r2.type === "no" || button_r2.type === "close");
+    i04.\u0275\u0275advance();
+    i04.\u0275\u0275property("ngIf", button_r2.type !== "cancel" && button_r2.type !== "no" && button_r2.type !== "close");
+  }
+}
+var FitConfirmDialogComponent = class _FitConfirmDialogComponent {
+  dialogRef;
+  config;
+  translate;
+  DialogType = DialogType;
+  constructor(dialogRef, config, translate) {
+    this.dialogRef = dialogRef;
+    this.config = config;
+    this.translate = translate;
+  }
+  onButtonClick(button, result) {
+    const dialogResult = {
+      button,
+      data: result || this.config.data
+    };
+    this.dialogRef.close(dialogResult);
+  }
+  getIconClass() {
+    switch (this.config.type) {
+      case DialogType.SUCCESS:
+        return "icon-success";
+      case DialogType.ERROR:
+        return "icon-error";
+      case DialogType.WARNING:
+        return "icon-warning";
+      case DialogType.QUESTION:
+        return "icon-question";
+      case DialogType.INFO:
+      default:
+        return "icon-info";
+    }
+  }
+  getDefaultIcon() {
+    if (this.config.icon) {
+      return this.config.icon;
+    }
+    switch (this.config.type) {
+      case DialogType.SUCCESS:
+        return "check_circle";
+      case DialogType.ERROR:
+        return "error";
+      case DialogType.WARNING:
+        return "warning";
+      case DialogType.QUESTION:
+        return "help";
+      case DialogType.INFO:
+      default:
+        return "info";
+    }
+  }
+  getButtonIcon(buttonType) {
+    switch (buttonType) {
+      case DialogButton.OK:
+        return "check";
+      case DialogButton.YES:
+        return "check";
+      case DialogButton.NO:
+        return "close";
+      case DialogButton.CANCEL:
+        return "close";
+      case DialogButton.DELETE:
+        return "delete";
+      case DialogButton.SAVE:
+        return "save";
+      case DialogButton.CLOSE:
+        return "close";
+      default:
+        return "check";
+    }
+  }
+  getButtonLabel(button) {
+    if (button.label) {
+      return button.label;
+    }
+    if (button.translationKey) {
+      return this.translate.instant(button.translationKey);
+    }
+    return this.translate.instant(`DIALOGS.BUTTONS.${button.type.toUpperCase()}`);
+  }
+  getTitle() {
+    return this.config.titleKey ? this.translate.instant(this.config.titleKey, this.config.titleParams) : this.config.title ?? "";
+  }
+  getMessage() {
+    return this.config.messageKey ? this.translate.instant(this.config.messageKey, this.config.messageParams) : this.config.message ?? "";
+  }
+  static \u0275fac = function FitConfirmDialogComponent_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _FitConfirmDialogComponent)(i04.\u0275\u0275directiveInject(i1.MatDialogRef), i04.\u0275\u0275directiveInject(MAT_DIALOG_DATA), i04.\u0275\u0275directiveInject(i2.TranslateService));
+  };
+  static \u0275cmp = /* @__PURE__ */ i04.\u0275\u0275defineComponent({ type: _FitConfirmDialogComponent, selectors: [["app-fit-confirm-dialog"]], standalone: false, decls: 11, vars: 5, consts: [[1, "confirm-dialog"], [1, "dialog-icon", 3, "ngClass"], ["mat-dialog-title", ""], [1, "dialog-message"], ["align", "end"], [4, "ngFor", "ngForOf"], ["mat-stroked-button", "", "class", "dialog-button", 3, "color", "click", 4, "ngIf"], ["mat-raised-button", "", "class", "dialog-button", 3, "color", "click", 4, "ngIf"], ["mat-stroked-button", "", 1, "dialog-button", 3, "click", "color"], ["mat-raised-button", "", 1, "dialog-button", 3, "click", "color"]], template: function FitConfirmDialogComponent_Template(rf, ctx) {
+    if (rf & 1) {
+      i04.\u0275\u0275elementStart(0, "div", 0)(1, "div", 1)(2, "mat-icon");
+      i04.\u0275\u0275text(3);
+      i04.\u0275\u0275elementEnd()();
+      i04.\u0275\u0275elementStart(4, "h2", 2);
+      i04.\u0275\u0275text(5);
+      i04.\u0275\u0275elementEnd();
+      i04.\u0275\u0275elementStart(6, "mat-dialog-content")(7, "p", 3);
+      i04.\u0275\u0275text(8);
+      i04.\u0275\u0275elementEnd()();
+      i04.\u0275\u0275elementStart(9, "mat-dialog-actions", 4);
+      i04.\u0275\u0275template(10, FitConfirmDialogComponent_ng_container_10_Template, 3, 2, "ng-container", 5);
+      i04.\u0275\u0275elementEnd()();
+    }
+    if (rf & 2) {
+      i04.\u0275\u0275advance();
+      i04.\u0275\u0275property("ngClass", ctx.getIconClass());
+      i04.\u0275\u0275advance(2);
+      i04.\u0275\u0275textInterpolate(ctx.getDefaultIcon());
+      i04.\u0275\u0275advance(2);
+      i04.\u0275\u0275textInterpolate(ctx.getTitle());
+      i04.\u0275\u0275advance(3);
+      i04.\u0275\u0275textInterpolate(ctx.getMessage());
+      i04.\u0275\u0275advance(2);
+      i04.\u0275\u0275property("ngForOf", ctx.config.buttons);
+    }
+  }, styles: ["\n\n.confirm-dialog[_ngcontent-%COMP%] {\n  padding: 8px;\n  min-width: 400px;\n}\n.confirm-dialog[_ngcontent-%COMP%]   .dialog-icon[_ngcontent-%COMP%] {\n  width: 80px;\n  height: 80px;\n  margin: 0 auto 24px;\n  border-radius: 50%;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  animation: _ngcontent-%COMP%_scaleIn 0.3s ease-out;\n}\n.confirm-dialog[_ngcontent-%COMP%]   .dialog-icon[_ngcontent-%COMP%]   mat-icon[_ngcontent-%COMP%] {\n  font-size: 48px;\n  width: 48px;\n  height: 48px;\n  color: white;\n}\n.confirm-dialog[_ngcontent-%COMP%]   .dialog-icon.icon-success[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      135deg,\n      #66bb6a 0%,\n      rgb(73.2307692308, 164.7692307692, 77.5384615385) 100%);\n  box-shadow: 0 4px 20px rgba(102, 187, 106, 0.3);\n}\n.confirm-dialog[_ngcontent-%COMP%]   .dialog-icon.icon-error[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      135deg,\n      #ef5350 0%,\n      rgb(234.7277486911, 37.0732984293, 33.2722513089) 100%);\n  box-shadow: 0 4px 20px rgba(239, 83, 80, 0.3);\n}\n.confirm-dialog[_ngcontent-%COMP%]   .dialog-icon.icon-warning[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      135deg,\n      #ffa726 0%,\n      rgb(242, 143.8617511521, 0) 100%);\n  box-shadow: 0 4px 20px rgba(255, 167, 38, 0.3);\n}\n.confirm-dialog[_ngcontent-%COMP%]   .dialog-icon.icon-question[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      135deg,\n      #4976b5 0%,\n      #6b96d1 100%);\n  box-shadow: 0 4px 20px rgba(73, 118, 181, 0.3);\n}\n.confirm-dialog[_ngcontent-%COMP%]   .dialog-icon.icon-info[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      135deg,\n      #42a5f5 0%,\n      rgb(17.5628140704, 141.9346733668, 242.4371859296) 100%);\n  box-shadow: 0 4px 20px rgba(66, 165, 245, 0.3);\n}\n.confirm-dialog[_ngcontent-%COMP%]   h2[mat-dialog-title][_ngcontent-%COMP%] {\n  text-align: center;\n  font-size: 24px;\n  font-weight: 600;\n  color: #2c3e50;\n  margin: 0 0 16px;\n}\n.confirm-dialog[_ngcontent-%COMP%]   mat-dialog-content[_ngcontent-%COMP%] {\n  text-align: center;\n  padding: 0 24px 24px;\n}\n.confirm-dialog[_ngcontent-%COMP%]   mat-dialog-content[_ngcontent-%COMP%]   .dialog-message[_ngcontent-%COMP%] {\n  color: #546e7a;\n  font-size: 16px;\n  line-height: 1.6;\n  margin: 0;\n}\n.confirm-dialog[_ngcontent-%COMP%]   mat-dialog-actions[_ngcontent-%COMP%] {\n  padding: 16px 24px 24px;\n  gap: 12px;\n  justify-content: center;\n}\n.confirm-dialog[_ngcontent-%COMP%]   mat-dialog-actions[_ngcontent-%COMP%]   .dialog-button[_ngcontent-%COMP%] {\n  min-width: 120px;\n  height: 44px;\n  font-weight: 600;\n  font-size: 14px;\n  text-transform: uppercase;\n  letter-spacing: 0.5px;\n  border-radius: 10px;\n  transition: all 0.3s ease;\n}\n.confirm-dialog[_ngcontent-%COMP%]   mat-dialog-actions[_ngcontent-%COMP%]   .dialog-button[_ngcontent-%COMP%]   mat-icon[_ngcontent-%COMP%] {\n  margin-right: 8px;\n  font-size: 20px;\n  width: 20px;\n  height: 20px;\n}\n.confirm-dialog[_ngcontent-%COMP%]   mat-dialog-actions[_ngcontent-%COMP%]   .dialog-button[mat-raised-button][_ngcontent-%COMP%] {\n  box-shadow: 0 4px 12px rgba(73, 118, 181, 0.25);\n}\n.confirm-dialog[_ngcontent-%COMP%]   mat-dialog-actions[_ngcontent-%COMP%]   .dialog-button[mat-raised-button][_ngcontent-%COMP%]:hover {\n  transform: translateY(-2px);\n  box-shadow: 0 6px 16px rgba(73, 118, 181, 0.35);\n}\n.confirm-dialog[_ngcontent-%COMP%]   mat-dialog-actions[_ngcontent-%COMP%]   .dialog-button[mat-raised-button].mat-warn[_ngcontent-%COMP%] {\n  box-shadow: 0 4px 12px rgba(239, 83, 80, 0.25);\n}\n.confirm-dialog[_ngcontent-%COMP%]   mat-dialog-actions[_ngcontent-%COMP%]   .dialog-button[mat-raised-button].mat-warn[_ngcontent-%COMP%]:hover {\n  box-shadow: 0 6px 16px rgba(239, 83, 80, 0.35);\n}\n.confirm-dialog[_ngcontent-%COMP%]   mat-dialog-actions[_ngcontent-%COMP%]   .dialog-button[mat-stroked-button][_ngcontent-%COMP%] {\n  border: 2px solid rgba(73, 118, 181, 0.15);\n}\n.confirm-dialog[_ngcontent-%COMP%]   mat-dialog-actions[_ngcontent-%COMP%]   .dialog-button[mat-stroked-button][_ngcontent-%COMP%]:hover {\n  background-color: rgba(73, 118, 181, 0.04);\n  border-color: #546e7a;\n  transform: translateY(-2px);\n}\n@keyframes _ngcontent-%COMP%_scaleIn {\n  from {\n    transform: scale(0);\n    opacity: 0;\n  }\n  to {\n    transform: scale(1);\n    opacity: 1;\n  }\n}\n@media (max-width: 600px) {\n  .confirm-dialog[_ngcontent-%COMP%] {\n    min-width: 100%;\n  }\n  .confirm-dialog[_ngcontent-%COMP%]   .dialog-icon[_ngcontent-%COMP%] {\n    width: 64px;\n    height: 64px;\n  }\n  .confirm-dialog[_ngcontent-%COMP%]   .dialog-icon[_ngcontent-%COMP%]   mat-icon[_ngcontent-%COMP%] {\n    font-size: 36px;\n    width: 36px;\n    height: 36px;\n  }\n  .confirm-dialog[_ngcontent-%COMP%]   h2[mat-dialog-title][_ngcontent-%COMP%] {\n    font-size: 20px;\n  }\n  .confirm-dialog[_ngcontent-%COMP%]   mat-dialog-content[_ngcontent-%COMP%]   .dialog-message[_ngcontent-%COMP%] {\n    font-size: 14px;\n  }\n  .confirm-dialog[_ngcontent-%COMP%]   mat-dialog-actions[_ngcontent-%COMP%] {\n    flex-direction: column;\n  }\n  .confirm-dialog[_ngcontent-%COMP%]   mat-dialog-actions[_ngcontent-%COMP%]   .dialog-button[_ngcontent-%COMP%] {\n    width: 100%;\n  }\n}\n/*# sourceMappingURL=fit-confirm-dialog.component.css.map */"] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i04.\u0275setClassMetadata(FitConfirmDialogComponent, [{
+    type: Component3,
+    args: [{ selector: "app-fit-confirm-dialog", standalone: false, template: `<!-- src/app/modules/shared/components/fit-confirm-dialog/fit-fit-confirm-dialog.component.html -->\r
+\r
+<div class="confirm-dialog">\r
+  <!-- Icon -->\r
+  <div class="dialog-icon" [ngClass]="getIconClass()">\r
+    <mat-icon>{{ getDefaultIcon() }}</mat-icon>\r
+  </div>\r
+\r
+  <!-- Title -->\r
+  <h2 mat-dialog-title>{{ getTitle() }}</h2>\r
+\r
+  <!-- Content -->\r
+  <mat-dialog-content>\r
+    <p class="dialog-message">{{ getMessage() }}</p>\r
+  </mat-dialog-content>\r
+\r
+  <!-- Actions -->\r
+  <mat-dialog-actions align="end">\r
+    <ng-container *ngFor="let button of config.buttons">\r
+      <!-- Stroked buttons (Cancel, No, Close) -->\r
+      <button\r
+        *ngIf="button.type === 'cancel' || button.type === 'no' || button.type === 'close'"\r
+        mat-stroked-button\r
+        [color]="button.color || 'primary'"\r
+        (click)="onButtonClick(button.type, button.result)"\r
+        class="dialog-button"\r
+      >\r
+        <mat-icon>{{ getButtonIcon(button.type) }}</mat-icon>\r
+        <span>{{ getButtonLabel(button) }}</span>\r
+      </button>\r
+\r
+      <!-- Raised buttons (OK, Yes, Delete, Save) -->\r
+      <button\r
+        *ngIf="button.type !== 'cancel' && button.type !== 'no' && button.type !== 'close'"\r
+        mat-raised-button\r
+        [color]="button.color || (button.type === 'delete' ? 'warn' : 'primary')"\r
+        (click)="onButtonClick(button.type, button.result)"\r
+        class="dialog-button"\r
+      >\r
+        <mat-icon>{{ getButtonIcon(button.type) }}</mat-icon>\r
+        <span>{{ getButtonLabel(button) }}</span>\r
+      </button>\r
+    </ng-container>\r
+  </mat-dialog-actions>\r
+</div>\r
+`, styles: ["/* src/app/modules/shared/components/fit-confirm-dialog/fit-confirm-dialog.component.scss */\n.confirm-dialog {\n  padding: 8px;\n  min-width: 400px;\n}\n.confirm-dialog .dialog-icon {\n  width: 80px;\n  height: 80px;\n  margin: 0 auto 24px;\n  border-radius: 50%;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  animation: scaleIn 0.3s ease-out;\n}\n.confirm-dialog .dialog-icon mat-icon {\n  font-size: 48px;\n  width: 48px;\n  height: 48px;\n  color: white;\n}\n.confirm-dialog .dialog-icon.icon-success {\n  background:\n    linear-gradient(\n      135deg,\n      #66bb6a 0%,\n      rgb(73.2307692308, 164.7692307692, 77.5384615385) 100%);\n  box-shadow: 0 4px 20px rgba(102, 187, 106, 0.3);\n}\n.confirm-dialog .dialog-icon.icon-error {\n  background:\n    linear-gradient(\n      135deg,\n      #ef5350 0%,\n      rgb(234.7277486911, 37.0732984293, 33.2722513089) 100%);\n  box-shadow: 0 4px 20px rgba(239, 83, 80, 0.3);\n}\n.confirm-dialog .dialog-icon.icon-warning {\n  background:\n    linear-gradient(\n      135deg,\n      #ffa726 0%,\n      rgb(242, 143.8617511521, 0) 100%);\n  box-shadow: 0 4px 20px rgba(255, 167, 38, 0.3);\n}\n.confirm-dialog .dialog-icon.icon-question {\n  background:\n    linear-gradient(\n      135deg,\n      #4976b5 0%,\n      #6b96d1 100%);\n  box-shadow: 0 4px 20px rgba(73, 118, 181, 0.3);\n}\n.confirm-dialog .dialog-icon.icon-info {\n  background:\n    linear-gradient(\n      135deg,\n      #42a5f5 0%,\n      rgb(17.5628140704, 141.9346733668, 242.4371859296) 100%);\n  box-shadow: 0 4px 20px rgba(66, 165, 245, 0.3);\n}\n.confirm-dialog h2[mat-dialog-title] {\n  text-align: center;\n  font-size: 24px;\n  font-weight: 600;\n  color: #2c3e50;\n  margin: 0 0 16px;\n}\n.confirm-dialog mat-dialog-content {\n  text-align: center;\n  padding: 0 24px 24px;\n}\n.confirm-dialog mat-dialog-content .dialog-message {\n  color: #546e7a;\n  font-size: 16px;\n  line-height: 1.6;\n  margin: 0;\n}\n.confirm-dialog mat-dialog-actions {\n  padding: 16px 24px 24px;\n  gap: 12px;\n  justify-content: center;\n}\n.confirm-dialog mat-dialog-actions .dialog-button {\n  min-width: 120px;\n  height: 44px;\n  font-weight: 600;\n  font-size: 14px;\n  text-transform: uppercase;\n  letter-spacing: 0.5px;\n  border-radius: 10px;\n  transition: all 0.3s ease;\n}\n.confirm-dialog mat-dialog-actions .dialog-button mat-icon {\n  margin-right: 8px;\n  font-size: 20px;\n  width: 20px;\n  height: 20px;\n}\n.confirm-dialog mat-dialog-actions .dialog-button[mat-raised-button] {\n  box-shadow: 0 4px 12px rgba(73, 118, 181, 0.25);\n}\n.confirm-dialog mat-dialog-actions .dialog-button[mat-raised-button]:hover {\n  transform: translateY(-2px);\n  box-shadow: 0 6px 16px rgba(73, 118, 181, 0.35);\n}\n.confirm-dialog mat-dialog-actions .dialog-button[mat-raised-button].mat-warn {\n  box-shadow: 0 4px 12px rgba(239, 83, 80, 0.25);\n}\n.confirm-dialog mat-dialog-actions .dialog-button[mat-raised-button].mat-warn:hover {\n  box-shadow: 0 6px 16px rgba(239, 83, 80, 0.35);\n}\n.confirm-dialog mat-dialog-actions .dialog-button[mat-stroked-button] {\n  border: 2px solid rgba(73, 118, 181, 0.15);\n}\n.confirm-dialog mat-dialog-actions .dialog-button[mat-stroked-button]:hover {\n  background-color: rgba(73, 118, 181, 0.04);\n  border-color: #546e7a;\n  transform: translateY(-2px);\n}\n@keyframes scaleIn {\n  from {\n    transform: scale(0);\n    opacity: 0;\n  }\n  to {\n    transform: scale(1);\n    opacity: 1;\n  }\n}\n@media (max-width: 600px) {\n  .confirm-dialog {\n    min-width: 100%;\n  }\n  .confirm-dialog .dialog-icon {\n    width: 64px;\n    height: 64px;\n  }\n  .confirm-dialog .dialog-icon mat-icon {\n    font-size: 36px;\n    width: 36px;\n    height: 36px;\n  }\n  .confirm-dialog h2[mat-dialog-title] {\n    font-size: 20px;\n  }\n  .confirm-dialog mat-dialog-content .dialog-message {\n    font-size: 14px;\n  }\n  .confirm-dialog mat-dialog-actions {\n    flex-direction: column;\n  }\n  .confirm-dialog mat-dialog-actions .dialog-button {\n    width: 100%;\n  }\n}\n/*# sourceMappingURL=fit-confirm-dialog.component.css.map */\n"] }]
+  }], () => [{ type: i1.MatDialogRef }, { type: void 0, decorators: [{
+    type: Inject,
+    args: [MAT_DIALOG_DATA]
+  }] }, { type: i2.TranslateService }], null);
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i04.\u0275setClassDebugInfo(FitConfirmDialogComponent, { className: "FitConfirmDialogComponent", filePath: "src/app/modules/shared/components/fit-confirm-dialog/fit-confirm-dialog.component.ts", lineNumber: 14 });
+})();
+(() => {
+  const id = "src%2Fapp%2Fmodules%2Fshared%2Fcomponents%2Ffit-confirm-dialog%2Ffit-confirm-dialog.component.ts%40FitConfirmDialogComponent";
+  function FitConfirmDialogComponent_HmrLoad(t) {
+    import(
+      /* @vite-ignore */
+      __vite__injectQuery(i04.\u0275\u0275getReplaceMetadataURL(id, t, import.meta.url), 'import')
+    ).then((m) => m.default && i04.\u0275\u0275replaceMetadata(FitConfirmDialogComponent, m.default, [i04, i1, i2], [MAT_DIALOG_DATA, Component3, Inject], import.meta, id));
+  }
+  (typeof ngDevMode === "undefined" || ngDevMode) && FitConfirmDialogComponent_HmrLoad(Date.now());
+  (typeof ngDevMode === "undefined" || ngDevMode) && (import.meta.hot && import.meta.hot.on("angular:component-update", (d) => d.id === id && FitConfirmDialogComponent_HmrLoad(d.timestamp)));
+})();
+
+// src/app/modules/shared/components/fit-paginator-bar/fit-paginator-bar.component.ts
+import * as i44 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@ngx-translate_core.js?v=9a902004";
+function FitPaginatorBarComponent_div_0_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r1 = i05.\u0275\u0275getCurrentView();
+    i05.\u0275\u0275elementStart(0, "div", 1)(1, "div", 2)(2, "div", 3)(3, "mat-icon", 4);
+    i05.\u0275\u0275text(4, "info_outline");
+    i05.\u0275\u0275elementEnd();
+    i05.\u0275\u0275elementStart(5, "span", 5);
+    i05.\u0275\u0275text(6, " Stranica ");
+    i05.\u0275\u0275elementStart(7, "strong");
+    i05.\u0275\u0275text(8);
+    i05.\u0275\u0275elementEnd();
+    i05.\u0275\u0275text(9, " od ");
+    i05.\u0275\u0275elementStart(10, "strong");
+    i05.\u0275\u0275text(11);
+    i05.\u0275\u0275elementEnd()();
+    i05.\u0275\u0275elementStart(12, "span", 6);
+    i05.\u0275\u0275text(13, "\u2022");
+    i05.\u0275\u0275elementEnd();
+    i05.\u0275\u0275elementStart(14, "span", 7);
+    i05.\u0275\u0275text(15, " Ukupno: ");
+    i05.\u0275\u0275elementStart(16, "strong");
+    i05.\u0275\u0275text(17);
+    i05.\u0275\u0275elementEnd();
+    i05.\u0275\u0275text(18, " zapisa ");
+    i05.\u0275\u0275elementEnd()();
+    i05.\u0275\u0275elementStart(19, "div", 8)(20, "div", 9)(21, "span", 10);
+    i05.\u0275\u0275text(22, "Po stranici:");
+    i05.\u0275\u0275elementEnd();
+    i05.\u0275\u0275elementStart(23, "mat-form-field", 11)(24, "mat-select", 12);
+    i05.\u0275\u0275listener("selectionChange", function FitPaginatorBarComponent_div_0_Template_mat_select_selectionChange_24_listener($event) {
+      i05.\u0275\u0275restoreView(_r1);
+      const ctx_r1 = i05.\u0275\u0275nextContext();
+      return i05.\u0275\u0275resetView(ctx_r1.vm.changePageSize($event.value));
+    });
+    i05.\u0275\u0275elementStart(25, "mat-option", 13);
+    i05.\u0275\u0275text(26, "5");
+    i05.\u0275\u0275elementEnd();
+    i05.\u0275\u0275elementStart(27, "mat-option", 13);
+    i05.\u0275\u0275text(28, "10");
+    i05.\u0275\u0275elementEnd();
+    i05.\u0275\u0275elementStart(29, "mat-option", 13);
+    i05.\u0275\u0275text(30, "20");
+    i05.\u0275\u0275elementEnd();
+    i05.\u0275\u0275elementStart(31, "mat-option", 13);
+    i05.\u0275\u0275text(32, "50");
+    i05.\u0275\u0275elementEnd()()()();
+    i05.\u0275\u0275elementStart(33, "div", 14)(34, "button", 15);
+    i05.\u0275\u0275listener("click", function FitPaginatorBarComponent_div_0_Template_button_click_34_listener() {
+      i05.\u0275\u0275restoreView(_r1);
+      const ctx_r1 = i05.\u0275\u0275nextContext();
+      return i05.\u0275\u0275resetView(ctx_r1.vm.prevPage());
+    });
+    i05.\u0275\u0275elementStart(35, "mat-icon");
+    i05.\u0275\u0275text(36, "chevron_left");
+    i05.\u0275\u0275elementEnd();
+    i05.\u0275\u0275elementStart(37, "span");
+    i05.\u0275\u0275text(38, "Prethodna");
+    i05.\u0275\u0275elementEnd()();
+    i05.\u0275\u0275elementStart(39, "div", 16);
+    i05.\u0275\u0275text(40);
+    i05.\u0275\u0275elementEnd();
+    i05.\u0275\u0275elementStart(41, "button", 17);
+    i05.\u0275\u0275listener("click", function FitPaginatorBarComponent_div_0_Template_button_click_41_listener() {
+      i05.\u0275\u0275restoreView(_r1);
+      const ctx_r1 = i05.\u0275\u0275nextContext();
+      return i05.\u0275\u0275resetView(ctx_r1.vm.nextPage());
+    });
+    i05.\u0275\u0275elementStart(42, "span");
+    i05.\u0275\u0275text(43, "Sljede\u0107a");
+    i05.\u0275\u0275elementEnd();
+    i05.\u0275\u0275elementStart(44, "mat-icon");
+    i05.\u0275\u0275text(45, "chevron_right");
+    i05.\u0275\u0275elementEnd()()()()()();
+  }
+  if (rf & 2) {
+    const ctx_r1 = i05.\u0275\u0275nextContext();
+    i05.\u0275\u0275advance(8);
+    i05.\u0275\u0275textInterpolate(ctx_r1.vm.request.paging.page);
+    i05.\u0275\u0275advance(3);
+    i05.\u0275\u0275textInterpolate(ctx_r1.vm.totalPages || 1);
+    i05.\u0275\u0275advance(6);
+    i05.\u0275\u0275textInterpolate(ctx_r1.vm.totalItems);
+    i05.\u0275\u0275advance(7);
+    i05.\u0275\u0275property("value", ctx_r1.vm.request.paging.pageSize)("disabled", ctx_r1.vm.isLoading);
+    i05.\u0275\u0275advance();
+    i05.\u0275\u0275property("value", 5);
+    i05.\u0275\u0275advance(2);
+    i05.\u0275\u0275property("value", 10);
+    i05.\u0275\u0275advance(2);
+    i05.\u0275\u0275property("value", 20);
+    i05.\u0275\u0275advance(2);
+    i05.\u0275\u0275property("value", 50);
+    i05.\u0275\u0275advance(3);
+    i05.\u0275\u0275property("disabled", ctx_r1.vm.request.paging.page <= 1 || ctx_r1.vm.isLoading);
+    i05.\u0275\u0275advance(6);
+    i05.\u0275\u0275textInterpolate1(" ", ctx_r1.vm.request.paging.page, " ");
+    i05.\u0275\u0275advance();
+    i05.\u0275\u0275property("disabled", ctx_r1.vm.totalPages && ctx_r1.vm.request.paging.page >= ctx_r1.vm.totalPages || ctx_r1.vm.isLoading);
+  }
+}
+var FitPaginatorBarComponent = class _FitPaginatorBarComponent {
+  // ViewModel je bilo koja komponenta koja nasljeđuje BaseListPagedComponent
+  vm;
+  static \u0275fac = function FitPaginatorBarComponent_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _FitPaginatorBarComponent)();
+  };
+  static \u0275cmp = /* @__PURE__ */ i05.\u0275\u0275defineComponent({ type: _FitPaginatorBarComponent, selectors: [["app-fit-paginator-bar"]], inputs: { vm: "vm" }, standalone: false, decls: 1, vars: 1, consts: [["class", "paginator-bar", 4, "ngIf"], [1, "paginator-bar"], [1, "paginator-container"], [1, "paginator-info"], [1, "info-icon"], [1, "info-text"], [1, "info-divider"], [1, "info-total"], [1, "paginator-actions"], [1, "page-size-selector"], [1, "selector-label"], ["appearance", "fill", 1, "page-size-field"], [3, "selectionChange", "value", "disabled"], [3, "value"], [1, "nav-buttons"], ["mat-stroked-button", "", 1, "nav-btn", "prev-btn", 3, "click", "disabled"], [1, "page-indicator"], ["mat-stroked-button", "", 1, "nav-btn", "next-btn", 3, "click", "disabled"]], template: function FitPaginatorBarComponent_Template(rf, ctx) {
+    if (rf & 1) {
+      i05.\u0275\u0275template(0, FitPaginatorBarComponent_div_0_Template, 46, 12, "div", 0);
+    }
+    if (rf & 2) {
+      i05.\u0275\u0275property("ngIf", ctx.vm.totalItems > 0);
+    }
+  }, dependencies: [i12.NgClass, i12.NgComponentOutlet, i12.NgForOf, i12.NgIf, i12.NgTemplateOutlet, i12.NgStyle, i12.NgSwitch, i12.NgSwitchCase, i12.NgSwitchDefault, i12.NgPlural, i12.NgPluralCase, i22.\u0275NgNoValidate, i22.NgSelectOption, i22.\u0275NgSelectMultipleOption, i22.DefaultValueAccessor, i22.NumberValueAccessor, i22.RangeValueAccessor, i22.CheckboxControlValueAccessor, i22.SelectControlValueAccessor, i22.SelectMultipleControlValueAccessor, i22.RadioControlValueAccessor, i22.NgControlStatus, i22.NgControlStatusGroup, i22.RequiredValidator, i22.MinLengthValidator, i22.MaxLengthValidator, i22.PatternValidator, i22.CheckboxRequiredValidator, i22.EmailValidator, i22.MinValidator, i22.MaxValidator, i22.FormControlDirective, i22.FormGroupDirective, i22.FormArrayDirective, i22.FormControlName, i22.FormGroupName, i22.FormArrayName, i22.NgModel, i22.NgModelGroup, i22.NgForm, i3.CdkScrollable, i4.MatAutocomplete, i4.MatOption, i4.MatOptgroup, i5.Dir, i4.MatAutocompleteTrigger, i4.MatAutocompleteOrigin, i6.MatBadge, i7.MatBottomSheetContainer, i8.MatButton, i8.MatMiniFabButton, i8.MatIconButton, i8.MatFabButton, i9.MatButtonToggleGroup, i9.MatButtonToggle, i10.MatCard, i10.MatCardActions, i10.MatCardAvatar, i10.MatCardContent, i10.MatCardFooter, i10.MatCardHeader, i10.MatCardImage, i10.MatCardLgImage, i10.MatCardMdImage, i10.MatCardSmImage, i10.MatCardSubtitle, i10.MatCardTitle, i10.MatCardTitleGroup, i10.MatCardXlImage, i11.MatCheckbox, i122.MatChip, i122.MatChipAvatar, i122.MatChipEdit, i122.MatChipEditInput, i122.MatChipGrid, i122.MatChipInput, i122.MatChipListbox, i122.MatChipOption, i122.MatChipRemove, i122.MatChipRow, i122.MatChipSet, i122.MatChipTrailingIcon, i13.MatStep, i13.MatStepLabel, i13.MatStepper, i13.MatStepperNext, i13.MatStepperPrevious, i13.MatStepHeader, i13.MatStepperIcon, i13.MatStepContent, i14.MatCalendar, i14.MatCalendarBody, i14.MatDatepicker, i14.MatDatepickerContent, i14.MatDatepickerInput, i14.MatDatepickerToggle, i14.MatDatepickerToggleIcon, i14.MatMonthView, i14.MatYearView, i14.MatMultiYearView, i14.MatCalendarHeader, i14.MatDateRangeInput, i14.MatStartDate, i14.MatEndDate, i14.MatDateRangePicker, i14.MatDatepickerActions, i14.MatDatepickerCancel, i14.MatDatepickerApply, i15.MatDialogContainer, i15.MatDialogClose, i15.MatDialogTitle, i15.MatDialogActions, i15.MatDialogContent, i16.MatDivider, i17.MatAccordion, i17.MatExpansionPanel, i17.MatExpansionPanelActionRow, i17.MatExpansionPanelHeader, i17.MatExpansionPanelTitle, i17.MatExpansionPanelDescription, i17.MatExpansionPanelContent, i18.MatFormField, i18.MatLabel, i18.MatHint, i18.MatError, i18.MatPrefix, i18.MatSuffix, i19.MatGridList, i19.MatGridTile, i19.MatGridTileText, i19.MatLine, i19.MatGridTileHeaderCssMatStyler, i19.MatGridTileFooterCssMatStyler, i19.MatGridAvatarCssMatStyler, i20.MatIcon, i21.MatInput, i222.CdkAutofill, i222.CdkTextareaAutosize, i23.MatList, i23.MatActionList, i23.MatNavList, i23.MatSelectionList, i23.MatListItem, i23.MatListOption, i23.MatListItemAvatar, i23.MatListItemIcon, i23.MatListSubheaderCssMatStyler, i23.MatListItemLine, i23.MatListItemTitle, i23.MatListItemMeta, i24.MatMenu, i24.MatMenuItem, i24.MatMenuContent, i24.MatMenuTrigger, i24.MatContextMenuTrigger, i25.MatPaginator, i26.MatProgressBar, i27.MatProgressSpinner, i28.MatRadioGroup, i28.MatRadioButton, i29.MatRipple, i30.MatSelect, i30.MatSelectTrigger, i31.MatDrawer, i31.MatDrawerContainer, i31.MatDrawerContent, i31.MatSidenav, i31.MatSidenavContainer, i31.MatSidenavContent, i32.MatSlider, i32.MatSliderThumb, i32.MatSliderRangeThumb, i33.MatSlideToggle, i34.MatSnackBarContainer, i34.MatSnackBarLabel, i34.MatSnackBarActions, i34.MatSnackBarAction, i35.MatSort, i35.MatSortHeader, i36.MatTable, i36.MatRecycleRows, i36.MatHeaderCellDef, i36.MatHeaderRowDef, i36.MatColumnDef, i36.MatCellDef, i36.MatRowDef, i36.MatFooterCellDef, i36.MatFooterRowDef, i36.MatHeaderCell, i36.MatCell, i36.MatFooterCell, i36.MatHeaderRow, i36.MatRow, i36.MatFooterRow, i36.MatNoDataRow, i36.MatTextColumn, i37.MatTabContent, i37.MatTabLabel, i37.MatTab, i37.MatTabGroup, i37.MatTabNav, i37.MatTabNavPanel, i37.MatTabLink, i38.MatToolbar, i38.MatToolbarRow, i39.MatTooltip, i39.TooltipComponent, i40.MatNestedTreeNode, i40.MatTreeNodeDef, i40.MatTreeNodePadding, i40.MatTreeNodeToggle, i40.MatTree, i40.MatTreeNode, i40.MatTreeNodeOutlet, FitConfirmDialogComponent, FitLoadingBarComponent, FitTableSkeletonComponent, i12.AsyncPipe, i12.UpperCasePipe, i12.LowerCasePipe, i12.JsonPipe, i12.SlicePipe, i12.DecimalPipe, i12.PercentPipe, i12.TitleCasePipe, i12.CurrencyPipe, i12.DatePipe, i12.I18nPluralPipe, i12.I18nSelectPipe, i12.KeyValuePipe, i44.TranslatePipe], styles: ["\n\n.paginator-bar[_ngcontent-%COMP%] {\n  padding: 0;\n  background: transparent;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-container[_ngcontent-%COMP%] {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  gap: 24px;\n  flex-wrap: wrap;\n  padding: 16px 24px;\n  background: white;\n  border-radius: 0 0 16px 16px;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-info[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n  color: #546e7a;\n  font-size: 14px;\n  flex-wrap: wrap;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-info[_ngcontent-%COMP%]   .info-icon[_ngcontent-%COMP%] {\n  font-size: 20px;\n  width: 20px;\n  height: 20px;\n  color: #4976b5;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-info[_ngcontent-%COMP%]   .info-text[_ngcontent-%COMP%], \n.paginator-bar[_ngcontent-%COMP%]   .paginator-info[_ngcontent-%COMP%]   .info-total[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 4px;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-info[_ngcontent-%COMP%]   .info-text[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%], \n.paginator-bar[_ngcontent-%COMP%]   .paginator-info[_ngcontent-%COMP%]   .info-total[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  color: #4976b5;\n  font-weight: 600;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-info[_ngcontent-%COMP%]   .info-divider[_ngcontent-%COMP%] {\n  color: rgba(73, 118, 181, 0.3);\n  font-weight: bold;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 16px;\n  flex-wrap: wrap;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .page-size-selector[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .page-size-selector[_ngcontent-%COMP%]   .selector-label[_ngcontent-%COMP%] {\n  color: #546e7a;\n  font-size: 14px;\n  font-weight: 500;\n  white-space: nowrap;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .page-size-selector[_ngcontent-%COMP%]   .page-size-field[_ngcontent-%COMP%] {\n  width: 80px;\n  height: 65px;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .page-size-selector[_ngcontent-%COMP%]   .page-size-field[_ngcontent-%COMP%]     .mat-form-field-wrapper {\n  padding-bottom: 0;\n  margin: 0;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .page-size-selector[_ngcontent-%COMP%]   .page-size-field[_ngcontent-%COMP%]     .mdc-text-field--filled:not(.mdc-text-field--disabled) {\n  background-color: white !important;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .page-size-selector[_ngcontent-%COMP%]   .page-size-field[_ngcontent-%COMP%]     .mat-form-field-flex {\n  height: 40px;\n  align-items: center;\n  padding: 0 8px;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .page-size-selector[_ngcontent-%COMP%]   .page-size-field[_ngcontent-%COMP%]     .mat-form-field-outline {\n  color: rgba(73, 118, 181, 0.15);\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .page-size-selector[_ngcontent-%COMP%]   .page-size-field[_ngcontent-%COMP%]     .mat-form-field-outline-thick {\n  color: #4976b5;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .page-size-selector[_ngcontent-%COMP%]   .page-size-field[_ngcontent-%COMP%]     .mat-form-field-infix {\n  padding: 8px 0;\n  border-top: none;\n  width: auto;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .page-size-selector[_ngcontent-%COMP%]   .page-size-field[_ngcontent-%COMP%]     .mat-select {\n  padding: 0;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .page-size-selector[_ngcontent-%COMP%]   .page-size-field[_ngcontent-%COMP%]     .mat-select-value {\n  color: #4976b5;\n  font-weight: 600;\n  font-size: 15px;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .page-size-selector[_ngcontent-%COMP%]   .page-size-field[_ngcontent-%COMP%]     .mat-select-arrow {\n  color: #4976b5;\n  margin: 0 0 0 4px;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .page-size-selector[_ngcontent-%COMP%]   .page-size-field[_ngcontent-%COMP%]     .mat-form-field-subscript-wrapper {\n  display: none;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%]   .nav-btn[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 6px;\n  height: 40px;\n  padding: 0 16px;\n  border: 2px solid rgba(73, 118, 181, 0.15);\n  border-radius: 8px;\n  color: #4976b5;\n  font-weight: 500;\n  transition: all 0.3s ease;\n  background: white;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%]   .nav-btn[_ngcontent-%COMP%]   mat-icon[_ngcontent-%COMP%] {\n  font-size: 20px;\n  width: 20px;\n  height: 20px;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%]   .nav-btn[_ngcontent-%COMP%]:not(:disabled):hover {\n  background: #e8f0f9;\n  border-color: #4976b5;\n  transform: translateY(-2px);\n  box-shadow: 0 4px 12px rgba(73, 118, 181, 0.2);\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%]   .nav-btn[_ngcontent-%COMP%]:not(:disabled):active {\n  transform: translateY(0);\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%]   .nav-btn[_ngcontent-%COMP%]:disabled {\n  opacity: 0.4;\n  cursor: not-allowed;\n  background: #f5f5f5;\n  border-color: #e0e0e0;\n  color: #546e7a;\n}\n.paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%]   .page-indicator[_ngcontent-%COMP%] {\n  min-width: 48px;\n  height: 40px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  background:\n    linear-gradient(\n      135deg,\n      #4976b5 0%,\n      #6b96d1 100%);\n  color: white;\n  font-weight: 700;\n  font-size: 16px;\n  border-radius: 8px;\n  box-shadow: 0 2px 8px rgba(73, 118, 181, 0.3);\n  padding: 0 12px;\n}\n  .mat-select-panel .mat-option {\n  font-size: 14px;\n  height: 44px;\n}\n  .mat-select-panel .mat-option.mat-selected {\n  background: #e8f0f9;\n  color: #3a5e91;\n  font-weight: 600;\n}\n  .mat-select-panel .mat-option:hover {\n  background: rgba(73, 118, 181, 0.08);\n}\n  .mat-select-panel .mat-option .mat-option-text {\n  display: flex;\n  align-items: center;\n}\n@media (max-width: 768px) {\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-container[_ngcontent-%COMP%] {\n    flex-direction: column;\n    align-items: stretch;\n    padding: 16px;\n    gap: 16px;\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-info[_ngcontent-%COMP%] {\n    justify-content: center;\n    text-align: center;\n    font-size: 13px;\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-info[_ngcontent-%COMP%]   .info-divider[_ngcontent-%COMP%] {\n    display: none;\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-info[_ngcontent-%COMP%]   .info-text[_ngcontent-%COMP%], \n   .paginator-bar[_ngcontent-%COMP%]   .paginator-info[_ngcontent-%COMP%]   .info-total[_ngcontent-%COMP%] {\n    flex-direction: column;\n    gap: 2px;\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%] {\n    flex-direction: column;\n    gap: 12px;\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .page-size-selector[_ngcontent-%COMP%] {\n    width: 100%;\n    justify-content: center;\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%] {\n    width: 100%;\n    justify-content: space-between;\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%]   .nav-btn[_ngcontent-%COMP%] {\n    flex: 1;\n    max-width: calc(50% - 30px);\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%]   .nav-btn[_ngcontent-%COMP%]   span[_ngcontent-%COMP%] {\n    display: none;\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%]   .nav-btn.prev-btn[_ngcontent-%COMP%] {\n    justify-content: center;\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%]   .nav-btn.next-btn[_ngcontent-%COMP%] {\n    justify-content: center;\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%]   .page-indicator[_ngcontent-%COMP%] {\n    min-width: 56px;\n  }\n}\n@media (max-width: 480px) {\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-info[_ngcontent-%COMP%] {\n    font-size: 12px;\n    flex-direction: column;\n    gap: 8px;\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-info[_ngcontent-%COMP%]   .info-icon[_ngcontent-%COMP%] {\n    font-size: 18px;\n    width: 18px;\n    height: 18px;\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%]   .nav-btn[_ngcontent-%COMP%] {\n    padding: 0 12px;\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%]   .nav-btn[_ngcontent-%COMP%]   mat-icon[_ngcontent-%COMP%] {\n    font-size: 18px;\n    width: 18px;\n    height: 18px;\n  }\n  .paginator-bar[_ngcontent-%COMP%]   .paginator-actions[_ngcontent-%COMP%]   .nav-buttons[_ngcontent-%COMP%]   .page-indicator[_ngcontent-%COMP%] {\n    min-width: 44px;\n    font-size: 14px;\n  }\n}\n/*# sourceMappingURL=fit-paginator-bar.component.css.map */"] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i05.\u0275setClassMetadata(FitPaginatorBarComponent, [{
+    type: Component4,
+    args: [{ selector: "app-fit-paginator-bar", standalone: false, template: '<div class="paginator-bar" *ngIf="vm.totalItems > 0">\r\n  <div class="paginator-container">\r\n    <!-- Info Section -->\r\n    <div class="paginator-info">\r\n      <mat-icon class="info-icon">info_outline</mat-icon>\r\n      <span class="info-text">\r\n        Stranica <strong>{{ vm.request.paging.page }}</strong> od\r\n        <strong>{{ vm.totalPages || 1 }}</strong>\r\n      </span>\r\n      <span class="info-divider">\u2022</span>\r\n      <span class="info-total">\r\n        Ukupno: <strong>{{ vm.totalItems }}</strong> zapisa\r\n      </span>\r\n    </div>\r\n\r\n    <!-- Actions Section -->\r\n    <div class="paginator-actions">\r\n      <!-- Page Size Selector -->\r\n      <div class="page-size-selector">\r\n        <span class="selector-label">Po stranici:</span>\r\n        <mat-form-field appearance="fill" class="page-size-field">\r\n          <mat-select\r\n            [value]="vm.request.paging.pageSize"\r\n            (selectionChange)="vm.changePageSize($event.value)"\r\n            [disabled]="vm.isLoading"\r\n          >\r\n            <mat-option [value]="5">5</mat-option>\r\n            <mat-option [value]="10">10</mat-option>\r\n            <mat-option [value]="20">20</mat-option>\r\n            <mat-option [value]="50">50</mat-option>\r\n          </mat-select>\r\n        </mat-form-field>\r\n      </div>\r\n\r\n      <!-- Navigation Buttons -->\r\n      <div class="nav-buttons">\r\n        <button\r\n          mat-stroked-button\r\n          class="nav-btn prev-btn"\r\n          (click)="vm.prevPage()"\r\n          [disabled]="vm.request.paging.page <= 1 || vm.isLoading"\r\n        >\r\n          <mat-icon>chevron_left</mat-icon>\r\n          <span>Prethodna</span>\r\n        </button>\r\n\r\n        <div class="page-indicator">\r\n          {{ vm.request.paging.page }}\r\n        </div>\r\n\r\n        <button\r\n          mat-stroked-button\r\n          class="nav-btn next-btn"\r\n          (click)="vm.nextPage()"\r\n          [disabled]="(vm.totalPages && vm.request.paging.page >= vm.totalPages) || vm.isLoading"\r\n        >\r\n          <span>Sljede\u0107a</span>\r\n          <mat-icon>chevron_right</mat-icon>\r\n        </button>\r\n      </div>\r\n    </div>\r\n  </div>\r\n</div>\r\n', styles: ["/* src/app/modules/shared/components/fit-paginator-bar/fit-paginator-bar.component.scss */\n.paginator-bar {\n  padding: 0;\n  background: transparent;\n}\n.paginator-bar .paginator-container {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  gap: 24px;\n  flex-wrap: wrap;\n  padding: 16px 24px;\n  background: white;\n  border-radius: 0 0 16px 16px;\n}\n.paginator-bar .paginator-info {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n  color: #546e7a;\n  font-size: 14px;\n  flex-wrap: wrap;\n}\n.paginator-bar .paginator-info .info-icon {\n  font-size: 20px;\n  width: 20px;\n  height: 20px;\n  color: #4976b5;\n}\n.paginator-bar .paginator-info .info-text,\n.paginator-bar .paginator-info .info-total {\n  display: flex;\n  align-items: center;\n  gap: 4px;\n}\n.paginator-bar .paginator-info .info-text strong,\n.paginator-bar .paginator-info .info-total strong {\n  color: #4976b5;\n  font-weight: 600;\n}\n.paginator-bar .paginator-info .info-divider {\n  color: rgba(73, 118, 181, 0.3);\n  font-weight: bold;\n}\n.paginator-bar .paginator-actions {\n  display: flex;\n  align-items: center;\n  gap: 16px;\n  flex-wrap: wrap;\n}\n.paginator-bar .paginator-actions .page-size-selector {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n}\n.paginator-bar .paginator-actions .page-size-selector .selector-label {\n  color: #546e7a;\n  font-size: 14px;\n  font-weight: 500;\n  white-space: nowrap;\n}\n.paginator-bar .paginator-actions .page-size-selector .page-size-field {\n  width: 80px;\n  height: 65px;\n}\n.paginator-bar .paginator-actions .page-size-selector .page-size-field ::ng-deep .mat-form-field-wrapper {\n  padding-bottom: 0;\n  margin: 0;\n}\n.paginator-bar .paginator-actions .page-size-selector .page-size-field ::ng-deep .mdc-text-field--filled:not(.mdc-text-field--disabled) {\n  background-color: white !important;\n}\n.paginator-bar .paginator-actions .page-size-selector .page-size-field ::ng-deep .mat-form-field-flex {\n  height: 40px;\n  align-items: center;\n  padding: 0 8px;\n}\n.paginator-bar .paginator-actions .page-size-selector .page-size-field ::ng-deep .mat-form-field-outline {\n  color: rgba(73, 118, 181, 0.15);\n}\n.paginator-bar .paginator-actions .page-size-selector .page-size-field ::ng-deep .mat-form-field-outline-thick {\n  color: #4976b5;\n}\n.paginator-bar .paginator-actions .page-size-selector .page-size-field ::ng-deep .mat-form-field-infix {\n  padding: 8px 0;\n  border-top: none;\n  width: auto;\n}\n.paginator-bar .paginator-actions .page-size-selector .page-size-field ::ng-deep .mat-select {\n  padding: 0;\n}\n.paginator-bar .paginator-actions .page-size-selector .page-size-field ::ng-deep .mat-select-value {\n  color: #4976b5;\n  font-weight: 600;\n  font-size: 15px;\n}\n.paginator-bar .paginator-actions .page-size-selector .page-size-field ::ng-deep .mat-select-arrow {\n  color: #4976b5;\n  margin: 0 0 0 4px;\n}\n.paginator-bar .paginator-actions .page-size-selector .page-size-field ::ng-deep .mat-form-field-subscript-wrapper {\n  display: none;\n}\n.paginator-bar .paginator-actions .nav-buttons {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n}\n.paginator-bar .paginator-actions .nav-buttons .nav-btn {\n  display: flex;\n  align-items: center;\n  gap: 6px;\n  height: 40px;\n  padding: 0 16px;\n  border: 2px solid rgba(73, 118, 181, 0.15);\n  border-radius: 8px;\n  color: #4976b5;\n  font-weight: 500;\n  transition: all 0.3s ease;\n  background: white;\n}\n.paginator-bar .paginator-actions .nav-buttons .nav-btn mat-icon {\n  font-size: 20px;\n  width: 20px;\n  height: 20px;\n}\n.paginator-bar .paginator-actions .nav-buttons .nav-btn:not(:disabled):hover {\n  background: #e8f0f9;\n  border-color: #4976b5;\n  transform: translateY(-2px);\n  box-shadow: 0 4px 12px rgba(73, 118, 181, 0.2);\n}\n.paginator-bar .paginator-actions .nav-buttons .nav-btn:not(:disabled):active {\n  transform: translateY(0);\n}\n.paginator-bar .paginator-actions .nav-buttons .nav-btn:disabled {\n  opacity: 0.4;\n  cursor: not-allowed;\n  background: #f5f5f5;\n  border-color: #e0e0e0;\n  color: #546e7a;\n}\n.paginator-bar .paginator-actions .nav-buttons .page-indicator {\n  min-width: 48px;\n  height: 40px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  background:\n    linear-gradient(\n      135deg,\n      #4976b5 0%,\n      #6b96d1 100%);\n  color: white;\n  font-weight: 700;\n  font-size: 16px;\n  border-radius: 8px;\n  box-shadow: 0 2px 8px rgba(73, 118, 181, 0.3);\n  padding: 0 12px;\n}\n::ng-deep .mat-select-panel .mat-option {\n  font-size: 14px;\n  height: 44px;\n}\n::ng-deep .mat-select-panel .mat-option.mat-selected {\n  background: #e8f0f9;\n  color: #3a5e91;\n  font-weight: 600;\n}\n::ng-deep .mat-select-panel .mat-option:hover {\n  background: rgba(73, 118, 181, 0.08);\n}\n::ng-deep .mat-select-panel .mat-option .mat-option-text {\n  display: flex;\n  align-items: center;\n}\n@media (max-width: 768px) {\n  .paginator-bar .paginator-container {\n    flex-direction: column;\n    align-items: stretch;\n    padding: 16px;\n    gap: 16px;\n  }\n  .paginator-bar .paginator-info {\n    justify-content: center;\n    text-align: center;\n    font-size: 13px;\n  }\n  .paginator-bar .paginator-info .info-divider {\n    display: none;\n  }\n  .paginator-bar .paginator-info .info-text,\n  .paginator-bar .paginator-info .info-total {\n    flex-direction: column;\n    gap: 2px;\n  }\n  .paginator-bar .paginator-actions {\n    flex-direction: column;\n    gap: 12px;\n  }\n  .paginator-bar .paginator-actions .page-size-selector {\n    width: 100%;\n    justify-content: center;\n  }\n  .paginator-bar .paginator-actions .nav-buttons {\n    width: 100%;\n    justify-content: space-between;\n  }\n  .paginator-bar .paginator-actions .nav-buttons .nav-btn {\n    flex: 1;\n    max-width: calc(50% - 30px);\n  }\n  .paginator-bar .paginator-actions .nav-buttons .nav-btn span {\n    display: none;\n  }\n  .paginator-bar .paginator-actions .nav-buttons .nav-btn.prev-btn {\n    justify-content: center;\n  }\n  .paginator-bar .paginator-actions .nav-buttons .nav-btn.next-btn {\n    justify-content: center;\n  }\n  .paginator-bar .paginator-actions .nav-buttons .page-indicator {\n    min-width: 56px;\n  }\n}\n@media (max-width: 480px) {\n  .paginator-bar .paginator-info {\n    font-size: 12px;\n    flex-direction: column;\n    gap: 8px;\n  }\n  .paginator-bar .paginator-info .info-icon {\n    font-size: 18px;\n    width: 18px;\n    height: 18px;\n  }\n  .paginator-bar .paginator-actions .nav-buttons .nav-btn {\n    padding: 0 12px;\n  }\n  .paginator-bar .paginator-actions .nav-buttons .nav-btn mat-icon {\n    font-size: 18px;\n    width: 18px;\n    height: 18px;\n  }\n  .paginator-bar .paginator-actions .nav-buttons .page-indicator {\n    min-width: 44px;\n    font-size: 14px;\n  }\n}\n/*# sourceMappingURL=fit-paginator-bar.component.css.map */\n"] }]
+  }], null, { vm: [{
+    type: Input2,
+    args: [{ required: true }]
+  }] });
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i05.\u0275setClassDebugInfo(FitPaginatorBarComponent, { className: "FitPaginatorBarComponent", filePath: "src/app/modules/shared/components/fit-paginator-bar/fit-paginator-bar.component.ts", lineNumber: 10 });
+})();
+(() => {
+  const id = "src%2Fapp%2Fmodules%2Fshared%2Fcomponents%2Ffit-paginator-bar%2Ffit-paginator-bar.component.ts%40FitPaginatorBarComponent";
+  function FitPaginatorBarComponent_HmrLoad(t) {
+    import(
+      /* @vite-ignore */
+      __vite__injectQuery(i05.\u0275\u0275getReplaceMetadataURL(id, t, import.meta.url), 'import')
+    ).then((m) => m.default && i05.\u0275\u0275replaceMetadata(FitPaginatorBarComponent, m.default, [i05, i12, i22, i3, i4, i5, i6, i7, i8, i9, i10, i11, i122, i13, i14, i15, i16, i17, i18, i19, i20, i21, i222, i23, i24, i25, i26, i27, i28, i29, i30, i31, i32, i33, i34, i35, i36, i37, i38, i39, i40, fit_confirm_dialog_component_exports, fit_loading_bar_component_exports, fit_table_skeleton_component_exports, i44], [Component4, Input2], import.meta, id));
+  }
+  (typeof ngDevMode === "undefined" || ngDevMode) && FitPaginatorBarComponent_HmrLoad(Date.now());
+  (typeof ngDevMode === "undefined" || ngDevMode) && (import.meta.hot && import.meta.hot.on("angular:component-update", (d) => d.id === id && FitPaginatorBarComponent_HmrLoad(d.timestamp)));
+})();
+
+// src/app/modules/shared/shared-module.ts
+import { NgModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import { CommonModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_common.js?v=9a902004";
+
+// src/app/modules/shared/material-modules.ts
+import { MatAutocompleteModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_autocomplete.js?v=9a902004";
+import { MatBadgeModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_badge.js?v=9a902004";
+import { MatBottomSheetModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_bottom-sheet.js?v=9a902004";
+import { MatButtonModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_button.js?v=9a902004";
+import { MatButtonToggleModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_button-toggle.js?v=9a902004";
+import { MatCardModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_card.js?v=9a902004";
+import { MatCheckboxModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_checkbox.js?v=9a902004";
+import { MatChipsModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_chips.js?v=9a902004";
+import { MatStepperModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_stepper.js?v=9a902004";
+import { MatDatepickerModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_datepicker.js?v=9a902004";
+import { MatNativeDateModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_core.js?v=9a902004";
+import { MatDialogModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_dialog.js?v=9a902004";
+import { MatDividerModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_divider.js?v=9a902004";
+import { MatExpansionModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_expansion.js?v=9a902004";
+import { MatFormFieldModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_form-field.js?v=9a902004";
+import { MatGridListModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_grid-list.js?v=9a902004";
+import { MatIconModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_icon.js?v=9a902004";
+import { MatInputModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_input.js?v=9a902004";
+import { MatListModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_list.js?v=9a902004";
+import { MatMenuModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_menu.js?v=9a902004";
+import { MatPaginatorModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_paginator.js?v=9a902004";
+import { MatProgressBarModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_progress-bar.js?v=9a902004";
+import { MatProgressSpinnerModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_progress-spinner.js?v=9a902004";
+import { MatRadioModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_radio.js?v=9a902004";
+import { MatRippleModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_core.js?v=9a902004";
+import { MatSelectModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_select.js?v=9a902004";
+import { MatSidenavModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_sidenav.js?v=9a902004";
+import { MatSliderModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_slider.js?v=9a902004";
+import { MatSlideToggleModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_slide-toggle.js?v=9a902004";
+import { MatSnackBarModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_snack-bar.js?v=9a902004";
+import { MatSortModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_sort.js?v=9a902004";
+import { MatTableModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_table.js?v=9a902004";
+import { MatTabsModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tabs.js?v=9a902004";
+import { MatToolbarModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_toolbar.js?v=9a902004";
+import { MatTooltipModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tooltip.js?v=9a902004";
+import { MatTreeModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tree.js?v=9a902004";
+var materialModules = [
+  MatAutocompleteModule,
+  MatBadgeModule,
+  MatBottomSheetModule,
+  MatButtonModule,
+  MatButtonToggleModule,
+  MatCardModule,
+  MatCheckboxModule,
+  MatChipsModule,
+  MatStepperModule,
+  MatDatepickerModule,
+  MatNativeDateModule,
+  MatDialogModule,
+  MatDividerModule,
+  MatExpansionModule,
+  MatFormFieldModule,
+  MatGridListModule,
+  MatIconModule,
+  MatInputModule,
+  MatListModule,
+  MatMenuModule,
+  MatPaginatorModule,
+  MatProgressBarModule,
+  MatProgressSpinnerModule,
+  MatRadioModule,
+  MatRippleModule,
+  MatSelectModule,
+  MatSidenavModule,
+  MatSliderModule,
+  MatSlideToggleModule,
+  MatSnackBarModule,
+  MatSortModule,
+  MatTableModule,
+  MatTabsModule,
+  MatToolbarModule,
+  MatTooltipModule,
+  MatTreeModule,
+  MatProgressSpinnerModule
+];
+
+// src/app/modules/shared/shared-module.ts
+import { FormsModule, ReactiveFormsModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_forms.js?v=9a902004";
+import { TranslatePipe as TranslatePipe2 } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@ngx-translate_core.js?v=9a902004";
+
+// src/app/modules/shared/services/dialog-helper.service.ts
+import { Injectable as Injectable2 } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import * as i06 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import * as i110 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_dialog.js?v=9a902004";
+import * as i210 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@ngx-translate_core.js?v=9a902004";
+var DialogHelperService = class _DialogHelperService {
+  dialog;
+  translate;
+  constructor(dialog, translate) {
+    this.dialog = dialog;
+    this.translate = translate;
+  }
+  /**
+   * Opens a custom dialog with full configuration
+   */
+  open(config) {
+    const dialogRef = this.dialog.open(FitConfirmDialogComponent, {
+      width: config.width || "450px",
+      disableClose: config.disableClose || false,
+      data: config,
+      panelClass: "custom-dialog-container"
+    });
+    return dialogRef.afterClosed();
+  }
+  /**
+   * Shows a simple info dialog with OK button
+   */
+  showInfo(titleKey, messageKey, params, icon) {
+    return this.open({
+      type: DialogType.INFO,
+      titleKey,
+      messageKey,
+      titleParams: params,
+      messageParams: params,
+      icon,
+      buttons: [
+        { type: DialogButton.OK, color: "primary" }
+      ]
+    });
+  }
+  /**
+   * Shows a success dialog with OK button
+   */
+  showSuccess(titleKey, messageKey, params, icon) {
+    return this.open({
+      type: DialogType.SUCCESS,
+      titleKey,
+      messageKey,
+      titleParams: params,
+      messageParams: params,
+      icon,
+      buttons: [
+        { type: DialogButton.OK, color: "primary" }
+      ]
+    });
+  }
+  /**
+   * Shows an error dialog with OK button
+   */
+  showError(titleKey, messageKey, params, icon) {
+    return this.open({
+      type: DialogType.ERROR,
+      titleKey,
+      messageKey,
+      titleParams: params,
+      messageParams: params,
+      icon,
+      buttons: [
+        { type: DialogButton.OK, color: "warn" }
+      ]
+    });
+  }
+  /**
+   * Shows a warning dialog with OK button
+   */
+  showWarning(titleKey, messageKey, params, icon) {
+    return this.open({
+      type: DialogType.WARNING,
+      titleKey,
+      messageKey,
+      titleParams: params,
+      messageParams: params,
+      icon,
+      buttons: [
+        { type: DialogButton.OK, color: "primary" }
+      ]
+    });
+  }
+  /**
+   * Shows a confirmation dialog with Yes/No buttons
+   */
+  confirm(titleKey, messageKey, params, icon) {
+    return this.open({
+      type: DialogType.QUESTION,
+      titleKey,
+      messageKey,
+      titleParams: params,
+      messageParams: params,
+      icon,
+      buttons: [
+        { type: DialogButton.NO },
+        { type: DialogButton.YES, color: "primary" }
+      ]
+    });
+  }
+  /**
+   * Shows a confirmation dialog with OK/Cancel buttons
+   */
+  confirmOkCancel(titleKey, messageKey, params, icon) {
+    return this.open({
+      type: DialogType.QUESTION,
+      titleKey,
+      messageKey,
+      titleParams: params,
+      messageParams: params,
+      icon,
+      buttons: [
+        { type: DialogButton.CANCEL },
+        { type: DialogButton.OK, color: "primary" }
+      ]
+    });
+  }
+  /**
+   * Shows a delete confirmation dialog
+   */
+  confirmDelete(itemName, messageKey) {
+    return this.open({
+      type: DialogType.WARNING,
+      titleKey: "DIALOGS.TITLES.CONFIRM_DELETE",
+      messageKey: messageKey || "DIALOGS.MESSAGES.DELETE_CONFIRM",
+      messageParams: { name: itemName },
+      icon: "delete_forever",
+      buttons: [
+        { type: DialogButton.CANCEL },
+        { type: DialogButton.DELETE, color: "warn" }
+      ]
+    });
+  }
+  /**
+   * Shows unsaved changes confirmation
+   */
+  confirmUnsavedChanges() {
+    return this.open({
+      type: DialogType.WARNING,
+      titleKey: "DIALOGS.TITLES.UNSAVED_CHANGES",
+      messageKey: "DIALOGS.MESSAGES.UNSAVED_CHANGES",
+      icon: "warning",
+      buttons: [
+        { type: DialogButton.NO },
+        { type: DialogButton.YES, color: "primary" }
+      ]
+    });
+  }
+  /**
+   * Shows a custom dialog with custom buttons
+   */
+  showCustom(config) {
+    return this.open(config);
+  }
+  // Convenience methods for common scenarios
+  /**
+   * Product Category specific dialogs
+   */
+  productCategory = {
+    confirmDelete: (categoryName) => {
+      return this.confirmDelete(categoryName, "PRODUCT_CATEGORIES.DIALOGS.DELETE_MESSAGE");
+    },
+    showCreateSuccess: () => {
+      return this.showSuccess("DIALOGS.TITLES.SUCCESS", "PRODUCT_CATEGORIES.DIALOGS.SUCCESS_CREATE");
+    },
+    showUpdateSuccess: () => {
+      return this.showSuccess("DIALOGS.TITLES.SUCCESS", "PRODUCT_CATEGORIES.DIALOGS.SUCCESS_UPDATE");
+    },
+    showDeleteSuccess: () => {
+      return this.showSuccess("DIALOGS.TITLES.SUCCESS", "PRODUCT_CATEGORIES.DIALOGS.SUCCESS_DELETE");
+    },
+    showCreateError: () => {
+      return this.showError("DIALOGS.TITLES.ERROR", "PRODUCT_CATEGORIES.DIALOGS.ERROR_CREATE");
+    },
+    showUpdateError: () => {
+      return this.showError("DIALOGS.TITLES.ERROR", "PRODUCT_CATEGORIES.DIALOGS.ERROR_UPDATE");
+    },
+    showDeleteError: () => {
+      return this.showError("DIALOGS.TITLES.ERROR", "PRODUCT_CATEGORIES.DIALOGS.ERROR_DELETE");
+    }
+  };
+  /**
+   * Product specific dialogs
+   */
+  product = {
+    confirmDelete: (productName) => {
+      return this.confirmDelete(productName, "PRODUCTS.DIALOGS.DELETE_MESSAGE");
+    },
+    confirmCancel: () => {
+      return this.confirm("PRODUCTS.DIALOGS.UNSAVED_CHANGES", "PRODUCTS.DIALOGS.CONFIRM_CANCEL");
+    },
+    showCreateSuccess: () => {
+      return this.showSuccess("DIALOGS.TITLES.SUCCESS", "PRODUCTS.DIALOGS.SUCCESS_CREATE");
+    },
+    showUpdateSuccess: () => {
+      return this.showSuccess("DIALOGS.TITLES.SUCCESS", "PRODUCTS.DIALOGS.SUCCESS_UPDATE");
+    },
+    showDeleteSuccess: () => {
+      return this.showSuccess("DIALOGS.TITLES.SUCCESS", "PRODUCTS.DIALOGS.SUCCESS_DELETE");
+    },
+    showCreateError: () => {
+      return this.showError("DIALOGS.TITLES.ERROR", "PRODUCTS.DIALOGS.ERROR_CREATE");
+    },
+    showUpdateError: () => {
+      return this.showError("DIALOGS.TITLES.ERROR", "PRODUCTS.DIALOGS.ERROR_UPDATE");
+    },
+    showDeleteError: () => {
+      return this.showError("DIALOGS.TITLES.ERROR", "PRODUCTS.DIALOGS.ERROR_DELETE");
+    }
+  };
+  static \u0275fac = function DialogHelperService_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _DialogHelperService)(i06.\u0275\u0275inject(i110.MatDialog), i06.\u0275\u0275inject(i210.TranslateService));
+  };
+  static \u0275prov = /* @__PURE__ */ i06.\u0275\u0275defineInjectable({ token: _DialogHelperService, factory: _DialogHelperService.\u0275fac, providedIn: "root" });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i06.\u0275setClassMetadata(DialogHelperService, [{
+    type: Injectable2,
+    args: [{
+      providedIn: "root"
+    }]
+  }], () => [{ type: i110.MatDialog }, { type: i210.TranslateService }], null);
+})();
+
+// src/app/modules/shared/shared-module.ts
+import * as i07 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import * as i111 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_autocomplete.js?v=9a902004";
+import * as i211 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_badge.js?v=9a902004";
+import * as i310 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_bottom-sheet.js?v=9a902004";
+import * as i42 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_button.js?v=9a902004";
+import * as i52 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_button-toggle.js?v=9a902004";
+import * as i62 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_card.js?v=9a902004";
+import * as i72 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_checkbox.js?v=9a902004";
+import * as i82 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_chips.js?v=9a902004";
+import * as i92 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_stepper.js?v=9a902004";
+import * as i102 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_datepicker.js?v=9a902004";
+import * as i112 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_core.js?v=9a902004";
+import * as i123 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_dialog.js?v=9a902004";
+import * as i132 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_divider.js?v=9a902004";
+import * as i142 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_expansion.js?v=9a902004";
+import * as i152 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_form-field.js?v=9a902004";
+import * as i162 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_grid-list.js?v=9a902004";
+import * as i172 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_icon.js?v=9a902004";
+import * as i182 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_input.js?v=9a902004";
+import * as i192 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_list.js?v=9a902004";
+import * as i202 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_menu.js?v=9a902004";
+import * as i212 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_paginator.js?v=9a902004";
+import * as i223 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_progress-bar.js?v=9a902004";
+import * as i232 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_progress-spinner.js?v=9a902004";
+import * as i242 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_radio.js?v=9a902004";
+import * as i252 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_select.js?v=9a902004";
+import * as i262 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_sidenav.js?v=9a902004";
+import * as i272 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_slider.js?v=9a902004";
+import * as i282 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_slide-toggle.js?v=9a902004";
+import * as i292 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_snack-bar.js?v=9a902004";
+import * as i302 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_sort.js?v=9a902004";
+import * as i312 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_table.js?v=9a902004";
+import * as i322 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tabs.js?v=9a902004";
+import * as i332 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_toolbar.js?v=9a902004";
+import * as i342 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tooltip.js?v=9a902004";
+import * as i352 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tree.js?v=9a902004";
+import * as i362 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_common.js?v=9a902004";
+import * as i372 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_forms.js?v=9a902004";
+import * as i382 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_cdk_scrolling.js?v=9a902004";
+import * as i392 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_cdk_bidi.js?v=9a902004";
+import * as i402 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_cdk_text-field.js?v=9a902004";
+var SharedModule = class _SharedModule {
+  static \u0275fac = function SharedModule_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _SharedModule)();
+  };
+  static \u0275mod = /* @__PURE__ */ i07.\u0275\u0275defineNgModule({ type: _SharedModule });
+  static \u0275inj = /* @__PURE__ */ i07.\u0275\u0275defineInjector({ providers: [
+    DialogHelperService
+  ], imports: [
+    CommonModule,
+    ReactiveFormsModule,
+    FormsModule,
+    materialModules,
+    CommonModule,
+    ReactiveFormsModule,
+    FormsModule,
+    i111.MatAutocompleteModule,
+    i211.MatBadgeModule,
+    i310.MatBottomSheetModule,
+    i42.MatButtonModule,
+    i52.MatButtonToggleModule,
+    i62.MatCardModule,
+    i72.MatCheckboxModule,
+    i82.MatChipsModule,
+    i92.MatStepperModule,
+    i102.MatDatepickerModule,
+    i112.MatNativeDateModule,
+    i123.MatDialogModule,
+    i132.MatDividerModule,
+    i142.MatExpansionModule,
+    i152.MatFormFieldModule,
+    i162.MatGridListModule,
+    i172.MatIconModule,
+    i182.MatInputModule,
+    i192.MatListModule,
+    i202.MatMenuModule,
+    i212.MatPaginatorModule,
+    i223.MatProgressBarModule,
+    i232.MatProgressSpinnerModule,
+    i242.MatRadioModule,
+    i112.MatRippleModule,
+    i252.MatSelectModule,
+    i262.MatSidenavModule,
+    i272.MatSliderModule,
+    i282.MatSlideToggleModule,
+    i292.MatSnackBarModule,
+    i302.MatSortModule,
+    i312.MatTableModule,
+    i322.MatTabsModule,
+    i332.MatToolbarModule,
+    i342.MatTooltipModule,
+    i352.MatTreeModule,
+    i232.MatProgressSpinnerModule
+  ] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i07.\u0275setClassMetadata(SharedModule, [{
+    type: NgModule,
+    args: [{
+      declarations: [
+        FitPaginatorBarComponent,
+        FitConfirmDialogComponent,
+        FitLoadingBarComponent,
+        FitTableSkeletonComponent
+      ],
+      imports: [
+        CommonModule,
+        ReactiveFormsModule,
+        FormsModule,
+        TranslatePipe2,
+        ...materialModules
+      ],
+      providers: [
+        DialogHelperService
+      ],
+      exports: [
+        FitPaginatorBarComponent,
+        CommonModule,
+        ReactiveFormsModule,
+        TranslatePipe2,
+        FormsModule,
+        FitLoadingBarComponent,
+        FitTableSkeletonComponent,
+        ...materialModules
+      ]
+    }]
+  }], null, null);
+})();
+i07.\u0275\u0275setComponentScope(FitConfirmDialogComponent, [
+  i362.NgClass,
+  i362.NgComponentOutlet,
+  i362.NgForOf,
+  i362.NgIf,
+  i362.NgTemplateOutlet,
+  i362.NgStyle,
+  i362.NgSwitch,
+  i362.NgSwitchCase,
+  i362.NgSwitchDefault,
+  i362.NgPlural,
+  i362.NgPluralCase,
+  i372.\u0275NgNoValidate,
+  i372.NgSelectOption,
+  i372.\u0275NgSelectMultipleOption,
+  i372.DefaultValueAccessor,
+  i372.NumberValueAccessor,
+  i372.RangeValueAccessor,
+  i372.CheckboxControlValueAccessor,
+  i372.SelectControlValueAccessor,
+  i372.SelectMultipleControlValueAccessor,
+  i372.RadioControlValueAccessor,
+  i372.NgControlStatus,
+  i372.NgControlStatusGroup,
+  i372.RequiredValidator,
+  i372.MinLengthValidator,
+  i372.MaxLengthValidator,
+  i372.PatternValidator,
+  i372.CheckboxRequiredValidator,
+  i372.EmailValidator,
+  i372.MinValidator,
+  i372.MaxValidator,
+  i372.FormControlDirective,
+  i372.FormGroupDirective,
+  i372.FormArrayDirective,
+  i372.FormControlName,
+  i372.FormGroupName,
+  i372.FormArrayName,
+  i372.NgModel,
+  i372.NgModelGroup,
+  i372.NgForm,
+  i382.CdkScrollable,
+  i111.MatAutocomplete,
+  i111.MatOption,
+  i111.MatOptgroup,
+  i392.Dir,
+  i111.MatAutocompleteTrigger,
+  i111.MatAutocompleteOrigin,
+  i211.MatBadge,
+  i310.MatBottomSheetContainer,
+  i42.MatButton,
+  i42.MatMiniFabButton,
+  i42.MatIconButton,
+  i42.MatFabButton,
+  i52.MatButtonToggleGroup,
+  i52.MatButtonToggle,
+  i62.MatCard,
+  i62.MatCardActions,
+  i62.MatCardAvatar,
+  i62.MatCardContent,
+  i62.MatCardFooter,
+  i62.MatCardHeader,
+  i62.MatCardImage,
+  i62.MatCardLgImage,
+  i62.MatCardMdImage,
+  i62.MatCardSmImage,
+  i62.MatCardSubtitle,
+  i62.MatCardTitle,
+  i62.MatCardTitleGroup,
+  i62.MatCardXlImage,
+  i72.MatCheckbox,
+  i82.MatChip,
+  i82.MatChipAvatar,
+  i82.MatChipEdit,
+  i82.MatChipEditInput,
+  i82.MatChipGrid,
+  i82.MatChipInput,
+  i82.MatChipListbox,
+  i82.MatChipOption,
+  i82.MatChipRemove,
+  i82.MatChipRow,
+  i82.MatChipSet,
+  i82.MatChipTrailingIcon,
+  i92.MatStep,
+  i92.MatStepLabel,
+  i92.MatStepper,
+  i92.MatStepperNext,
+  i92.MatStepperPrevious,
+  i92.MatStepHeader,
+  i92.MatStepperIcon,
+  i92.MatStepContent,
+  i102.MatCalendar,
+  i102.MatCalendarBody,
+  i102.MatDatepicker,
+  i102.MatDatepickerContent,
+  i102.MatDatepickerInput,
+  i102.MatDatepickerToggle,
+  i102.MatDatepickerToggleIcon,
+  i102.MatMonthView,
+  i102.MatYearView,
+  i102.MatMultiYearView,
+  i102.MatCalendarHeader,
+  i102.MatDateRangeInput,
+  i102.MatStartDate,
+  i102.MatEndDate,
+  i102.MatDateRangePicker,
+  i102.MatDatepickerActions,
+  i102.MatDatepickerCancel,
+  i102.MatDatepickerApply,
+  i123.MatDialogContainer,
+  i123.MatDialogClose,
+  i123.MatDialogTitle,
+  i123.MatDialogActions,
+  i123.MatDialogContent,
+  i132.MatDivider,
+  i142.MatAccordion,
+  i142.MatExpansionPanel,
+  i142.MatExpansionPanelActionRow,
+  i142.MatExpansionPanelHeader,
+  i142.MatExpansionPanelTitle,
+  i142.MatExpansionPanelDescription,
+  i142.MatExpansionPanelContent,
+  i152.MatFormField,
+  i152.MatLabel,
+  i152.MatHint,
+  i152.MatError,
+  i152.MatPrefix,
+  i152.MatSuffix,
+  i162.MatGridList,
+  i162.MatGridTile,
+  i162.MatGridTileText,
+  i162.MatLine,
+  i162.MatGridTileHeaderCssMatStyler,
+  i162.MatGridTileFooterCssMatStyler,
+  i162.MatGridAvatarCssMatStyler,
+  i172.MatIcon,
+  i182.MatInput,
+  i402.CdkAutofill,
+  i402.CdkTextareaAutosize,
+  i192.MatList,
+  i192.MatActionList,
+  i192.MatNavList,
+  i192.MatSelectionList,
+  i192.MatListItem,
+  i192.MatListOption,
+  i192.MatListItemAvatar,
+  i192.MatListItemIcon,
+  i192.MatListSubheaderCssMatStyler,
+  i192.MatListItemLine,
+  i192.MatListItemTitle,
+  i192.MatListItemMeta,
+  i202.MatMenu,
+  i202.MatMenuItem,
+  i202.MatMenuContent,
+  i202.MatMenuTrigger,
+  i202.MatContextMenuTrigger,
+  i212.MatPaginator,
+  i223.MatProgressBar,
+  i232.MatProgressSpinner,
+  i242.MatRadioGroup,
+  i242.MatRadioButton,
+  i112.MatRipple,
+  i252.MatSelect,
+  i252.MatSelectTrigger,
+  i262.MatDrawer,
+  i262.MatDrawerContainer,
+  i262.MatDrawerContent,
+  i262.MatSidenav,
+  i262.MatSidenavContainer,
+  i262.MatSidenavContent,
+  i272.MatSlider,
+  i272.MatSliderThumb,
+  i272.MatSliderRangeThumb,
+  i282.MatSlideToggle,
+  i292.MatSnackBarContainer,
+  i292.MatSnackBarLabel,
+  i292.MatSnackBarActions,
+  i292.MatSnackBarAction,
+  i302.MatSort,
+  i302.MatSortHeader,
+  i312.MatTable,
+  i312.MatRecycleRows,
+  i312.MatHeaderCellDef,
+  i312.MatHeaderRowDef,
+  i312.MatColumnDef,
+  i312.MatCellDef,
+  i312.MatRowDef,
+  i312.MatFooterCellDef,
+  i312.MatFooterRowDef,
+  i312.MatHeaderCell,
+  i312.MatCell,
+  i312.MatFooterCell,
+  i312.MatHeaderRow,
+  i312.MatRow,
+  i312.MatFooterRow,
+  i312.MatNoDataRow,
+  i312.MatTextColumn,
+  i322.MatTabContent,
+  i322.MatTabLabel,
+  i322.MatTab,
+  i322.MatTabGroup,
+  i322.MatTabNav,
+  i322.MatTabNavPanel,
+  i322.MatTabLink,
+  i332.MatToolbar,
+  i332.MatToolbarRow,
+  i342.MatTooltip,
+  i342.TooltipComponent,
+  i352.MatNestedTreeNode,
+  i352.MatTreeNodeDef,
+  i352.MatTreeNodePadding,
+  i352.MatTreeNodeToggle,
+  i352.MatTree,
+  i352.MatTreeNode,
+  i352.MatTreeNodeOutlet,
+  FitPaginatorBarComponent,
+  FitLoadingBarComponent,
+  FitTableSkeletonComponent
+], [i362.AsyncPipe, i362.UpperCasePipe, i362.LowerCasePipe, i362.JsonPipe, i362.SlicePipe, i362.DecimalPipe, i362.PercentPipe, i362.TitleCasePipe, i362.CurrencyPipe, i362.DatePipe, i362.I18nPluralPipe, i362.I18nSelectPipe, i362.KeyValuePipe, TranslatePipe2]);
+i07.\u0275\u0275setComponentScope(FitLoadingBarComponent, [
+  i362.NgClass,
+  i362.NgComponentOutlet,
+  i362.NgForOf,
+  i362.NgIf,
+  i362.NgTemplateOutlet,
+  i362.NgStyle,
+  i362.NgSwitch,
+  i362.NgSwitchCase,
+  i362.NgSwitchDefault,
+  i362.NgPlural,
+  i362.NgPluralCase,
+  i372.\u0275NgNoValidate,
+  i372.NgSelectOption,
+  i372.\u0275NgSelectMultipleOption,
+  i372.DefaultValueAccessor,
+  i372.NumberValueAccessor,
+  i372.RangeValueAccessor,
+  i372.CheckboxControlValueAccessor,
+  i372.SelectControlValueAccessor,
+  i372.SelectMultipleControlValueAccessor,
+  i372.RadioControlValueAccessor,
+  i372.NgControlStatus,
+  i372.NgControlStatusGroup,
+  i372.RequiredValidator,
+  i372.MinLengthValidator,
+  i372.MaxLengthValidator,
+  i372.PatternValidator,
+  i372.CheckboxRequiredValidator,
+  i372.EmailValidator,
+  i372.MinValidator,
+  i372.MaxValidator,
+  i372.FormControlDirective,
+  i372.FormGroupDirective,
+  i372.FormArrayDirective,
+  i372.FormControlName,
+  i372.FormGroupName,
+  i372.FormArrayName,
+  i372.NgModel,
+  i372.NgModelGroup,
+  i372.NgForm,
+  i382.CdkScrollable,
+  i111.MatAutocomplete,
+  i111.MatOption,
+  i111.MatOptgroup,
+  i392.Dir,
+  i111.MatAutocompleteTrigger,
+  i111.MatAutocompleteOrigin,
+  i211.MatBadge,
+  i310.MatBottomSheetContainer,
+  i42.MatButton,
+  i42.MatMiniFabButton,
+  i42.MatIconButton,
+  i42.MatFabButton,
+  i52.MatButtonToggleGroup,
+  i52.MatButtonToggle,
+  i62.MatCard,
+  i62.MatCardActions,
+  i62.MatCardAvatar,
+  i62.MatCardContent,
+  i62.MatCardFooter,
+  i62.MatCardHeader,
+  i62.MatCardImage,
+  i62.MatCardLgImage,
+  i62.MatCardMdImage,
+  i62.MatCardSmImage,
+  i62.MatCardSubtitle,
+  i62.MatCardTitle,
+  i62.MatCardTitleGroup,
+  i62.MatCardXlImage,
+  i72.MatCheckbox,
+  i82.MatChip,
+  i82.MatChipAvatar,
+  i82.MatChipEdit,
+  i82.MatChipEditInput,
+  i82.MatChipGrid,
+  i82.MatChipInput,
+  i82.MatChipListbox,
+  i82.MatChipOption,
+  i82.MatChipRemove,
+  i82.MatChipRow,
+  i82.MatChipSet,
+  i82.MatChipTrailingIcon,
+  i92.MatStep,
+  i92.MatStepLabel,
+  i92.MatStepper,
+  i92.MatStepperNext,
+  i92.MatStepperPrevious,
+  i92.MatStepHeader,
+  i92.MatStepperIcon,
+  i92.MatStepContent,
+  i102.MatCalendar,
+  i102.MatCalendarBody,
+  i102.MatDatepicker,
+  i102.MatDatepickerContent,
+  i102.MatDatepickerInput,
+  i102.MatDatepickerToggle,
+  i102.MatDatepickerToggleIcon,
+  i102.MatMonthView,
+  i102.MatYearView,
+  i102.MatMultiYearView,
+  i102.MatCalendarHeader,
+  i102.MatDateRangeInput,
+  i102.MatStartDate,
+  i102.MatEndDate,
+  i102.MatDateRangePicker,
+  i102.MatDatepickerActions,
+  i102.MatDatepickerCancel,
+  i102.MatDatepickerApply,
+  i123.MatDialogContainer,
+  i123.MatDialogClose,
+  i123.MatDialogTitle,
+  i123.MatDialogActions,
+  i123.MatDialogContent,
+  i132.MatDivider,
+  i142.MatAccordion,
+  i142.MatExpansionPanel,
+  i142.MatExpansionPanelActionRow,
+  i142.MatExpansionPanelHeader,
+  i142.MatExpansionPanelTitle,
+  i142.MatExpansionPanelDescription,
+  i142.MatExpansionPanelContent,
+  i152.MatFormField,
+  i152.MatLabel,
+  i152.MatHint,
+  i152.MatError,
+  i152.MatPrefix,
+  i152.MatSuffix,
+  i162.MatGridList,
+  i162.MatGridTile,
+  i162.MatGridTileText,
+  i162.MatLine,
+  i162.MatGridTileHeaderCssMatStyler,
+  i162.MatGridTileFooterCssMatStyler,
+  i162.MatGridAvatarCssMatStyler,
+  i172.MatIcon,
+  i182.MatInput,
+  i402.CdkAutofill,
+  i402.CdkTextareaAutosize,
+  i192.MatList,
+  i192.MatActionList,
+  i192.MatNavList,
+  i192.MatSelectionList,
+  i192.MatListItem,
+  i192.MatListOption,
+  i192.MatListItemAvatar,
+  i192.MatListItemIcon,
+  i192.MatListSubheaderCssMatStyler,
+  i192.MatListItemLine,
+  i192.MatListItemTitle,
+  i192.MatListItemMeta,
+  i202.MatMenu,
+  i202.MatMenuItem,
+  i202.MatMenuContent,
+  i202.MatMenuTrigger,
+  i202.MatContextMenuTrigger,
+  i212.MatPaginator,
+  i223.MatProgressBar,
+  i232.MatProgressSpinner,
+  i242.MatRadioGroup,
+  i242.MatRadioButton,
+  i112.MatRipple,
+  i252.MatSelect,
+  i252.MatSelectTrigger,
+  i262.MatDrawer,
+  i262.MatDrawerContainer,
+  i262.MatDrawerContent,
+  i262.MatSidenav,
+  i262.MatSidenavContainer,
+  i262.MatSidenavContent,
+  i272.MatSlider,
+  i272.MatSliderThumb,
+  i272.MatSliderRangeThumb,
+  i282.MatSlideToggle,
+  i292.MatSnackBarContainer,
+  i292.MatSnackBarLabel,
+  i292.MatSnackBarActions,
+  i292.MatSnackBarAction,
+  i302.MatSort,
+  i302.MatSortHeader,
+  i312.MatTable,
+  i312.MatRecycleRows,
+  i312.MatHeaderCellDef,
+  i312.MatHeaderRowDef,
+  i312.MatColumnDef,
+  i312.MatCellDef,
+  i312.MatRowDef,
+  i312.MatFooterCellDef,
+  i312.MatFooterRowDef,
+  i312.MatHeaderCell,
+  i312.MatCell,
+  i312.MatFooterCell,
+  i312.MatHeaderRow,
+  i312.MatRow,
+  i312.MatFooterRow,
+  i312.MatNoDataRow,
+  i312.MatTextColumn,
+  i322.MatTabContent,
+  i322.MatTabLabel,
+  i322.MatTab,
+  i322.MatTabGroup,
+  i322.MatTabNav,
+  i322.MatTabNavPanel,
+  i322.MatTabLink,
+  i332.MatToolbar,
+  i332.MatToolbarRow,
+  i342.MatTooltip,
+  i342.TooltipComponent,
+  i352.MatNestedTreeNode,
+  i352.MatTreeNodeDef,
+  i352.MatTreeNodePadding,
+  i352.MatTreeNodeToggle,
+  i352.MatTree,
+  i352.MatTreeNode,
+  i352.MatTreeNodeOutlet,
+  FitPaginatorBarComponent,
+  FitConfirmDialogComponent,
+  FitTableSkeletonComponent
+], [i362.AsyncPipe, i362.UpperCasePipe, i362.LowerCasePipe, i362.JsonPipe, i362.SlicePipe, i362.DecimalPipe, i362.PercentPipe, i362.TitleCasePipe, i362.CurrencyPipe, i362.DatePipe, i362.I18nPluralPipe, i362.I18nSelectPipe, i362.KeyValuePipe, TranslatePipe2]);
+i07.\u0275\u0275setComponentScope(FitTableSkeletonComponent, [
+  i362.NgClass,
+  i362.NgComponentOutlet,
+  i362.NgForOf,
+  i362.NgIf,
+  i362.NgTemplateOutlet,
+  i362.NgStyle,
+  i362.NgSwitch,
+  i362.NgSwitchCase,
+  i362.NgSwitchDefault,
+  i362.NgPlural,
+  i362.NgPluralCase,
+  i372.\u0275NgNoValidate,
+  i372.NgSelectOption,
+  i372.\u0275NgSelectMultipleOption,
+  i372.DefaultValueAccessor,
+  i372.NumberValueAccessor,
+  i372.RangeValueAccessor,
+  i372.CheckboxControlValueAccessor,
+  i372.SelectControlValueAccessor,
+  i372.SelectMultipleControlValueAccessor,
+  i372.RadioControlValueAccessor,
+  i372.NgControlStatus,
+  i372.NgControlStatusGroup,
+  i372.RequiredValidator,
+  i372.MinLengthValidator,
+  i372.MaxLengthValidator,
+  i372.PatternValidator,
+  i372.CheckboxRequiredValidator,
+  i372.EmailValidator,
+  i372.MinValidator,
+  i372.MaxValidator,
+  i372.FormControlDirective,
+  i372.FormGroupDirective,
+  i372.FormArrayDirective,
+  i372.FormControlName,
+  i372.FormGroupName,
+  i372.FormArrayName,
+  i372.NgModel,
+  i372.NgModelGroup,
+  i372.NgForm,
+  i382.CdkScrollable,
+  i111.MatAutocomplete,
+  i111.MatOption,
+  i111.MatOptgroup,
+  i392.Dir,
+  i111.MatAutocompleteTrigger,
+  i111.MatAutocompleteOrigin,
+  i211.MatBadge,
+  i310.MatBottomSheetContainer,
+  i42.MatButton,
+  i42.MatMiniFabButton,
+  i42.MatIconButton,
+  i42.MatFabButton,
+  i52.MatButtonToggleGroup,
+  i52.MatButtonToggle,
+  i62.MatCard,
+  i62.MatCardActions,
+  i62.MatCardAvatar,
+  i62.MatCardContent,
+  i62.MatCardFooter,
+  i62.MatCardHeader,
+  i62.MatCardImage,
+  i62.MatCardLgImage,
+  i62.MatCardMdImage,
+  i62.MatCardSmImage,
+  i62.MatCardSubtitle,
+  i62.MatCardTitle,
+  i62.MatCardTitleGroup,
+  i62.MatCardXlImage,
+  i72.MatCheckbox,
+  i82.MatChip,
+  i82.MatChipAvatar,
+  i82.MatChipEdit,
+  i82.MatChipEditInput,
+  i82.MatChipGrid,
+  i82.MatChipInput,
+  i82.MatChipListbox,
+  i82.MatChipOption,
+  i82.MatChipRemove,
+  i82.MatChipRow,
+  i82.MatChipSet,
+  i82.MatChipTrailingIcon,
+  i92.MatStep,
+  i92.MatStepLabel,
+  i92.MatStepper,
+  i92.MatStepperNext,
+  i92.MatStepperPrevious,
+  i92.MatStepHeader,
+  i92.MatStepperIcon,
+  i92.MatStepContent,
+  i102.MatCalendar,
+  i102.MatCalendarBody,
+  i102.MatDatepicker,
+  i102.MatDatepickerContent,
+  i102.MatDatepickerInput,
+  i102.MatDatepickerToggle,
+  i102.MatDatepickerToggleIcon,
+  i102.MatMonthView,
+  i102.MatYearView,
+  i102.MatMultiYearView,
+  i102.MatCalendarHeader,
+  i102.MatDateRangeInput,
+  i102.MatStartDate,
+  i102.MatEndDate,
+  i102.MatDateRangePicker,
+  i102.MatDatepickerActions,
+  i102.MatDatepickerCancel,
+  i102.MatDatepickerApply,
+  i123.MatDialogContainer,
+  i123.MatDialogClose,
+  i123.MatDialogTitle,
+  i123.MatDialogActions,
+  i123.MatDialogContent,
+  i132.MatDivider,
+  i142.MatAccordion,
+  i142.MatExpansionPanel,
+  i142.MatExpansionPanelActionRow,
+  i142.MatExpansionPanelHeader,
+  i142.MatExpansionPanelTitle,
+  i142.MatExpansionPanelDescription,
+  i142.MatExpansionPanelContent,
+  i152.MatFormField,
+  i152.MatLabel,
+  i152.MatHint,
+  i152.MatError,
+  i152.MatPrefix,
+  i152.MatSuffix,
+  i162.MatGridList,
+  i162.MatGridTile,
+  i162.MatGridTileText,
+  i162.MatLine,
+  i162.MatGridTileHeaderCssMatStyler,
+  i162.MatGridTileFooterCssMatStyler,
+  i162.MatGridAvatarCssMatStyler,
+  i172.MatIcon,
+  i182.MatInput,
+  i402.CdkAutofill,
+  i402.CdkTextareaAutosize,
+  i192.MatList,
+  i192.MatActionList,
+  i192.MatNavList,
+  i192.MatSelectionList,
+  i192.MatListItem,
+  i192.MatListOption,
+  i192.MatListItemAvatar,
+  i192.MatListItemIcon,
+  i192.MatListSubheaderCssMatStyler,
+  i192.MatListItemLine,
+  i192.MatListItemTitle,
+  i192.MatListItemMeta,
+  i202.MatMenu,
+  i202.MatMenuItem,
+  i202.MatMenuContent,
+  i202.MatMenuTrigger,
+  i202.MatContextMenuTrigger,
+  i212.MatPaginator,
+  i223.MatProgressBar,
+  i232.MatProgressSpinner,
+  i242.MatRadioGroup,
+  i242.MatRadioButton,
+  i112.MatRipple,
+  i252.MatSelect,
+  i252.MatSelectTrigger,
+  i262.MatDrawer,
+  i262.MatDrawerContainer,
+  i262.MatDrawerContent,
+  i262.MatSidenav,
+  i262.MatSidenavContainer,
+  i262.MatSidenavContent,
+  i272.MatSlider,
+  i272.MatSliderThumb,
+  i272.MatSliderRangeThumb,
+  i282.MatSlideToggle,
+  i292.MatSnackBarContainer,
+  i292.MatSnackBarLabel,
+  i292.MatSnackBarActions,
+  i292.MatSnackBarAction,
+  i302.MatSort,
+  i302.MatSortHeader,
+  i312.MatTable,
+  i312.MatRecycleRows,
+  i312.MatHeaderCellDef,
+  i312.MatHeaderRowDef,
+  i312.MatColumnDef,
+  i312.MatCellDef,
+  i312.MatRowDef,
+  i312.MatFooterCellDef,
+  i312.MatFooterRowDef,
+  i312.MatHeaderCell,
+  i312.MatCell,
+  i312.MatFooterCell,
+  i312.MatHeaderRow,
+  i312.MatRow,
+  i312.MatFooterRow,
+  i312.MatNoDataRow,
+  i312.MatTextColumn,
+  i322.MatTabContent,
+  i322.MatTabLabel,
+  i322.MatTab,
+  i322.MatTabGroup,
+  i322.MatTabNav,
+  i322.MatTabNavPanel,
+  i322.MatTabLink,
+  i332.MatToolbar,
+  i332.MatToolbarRow,
+  i342.MatTooltip,
+  i342.TooltipComponent,
+  i352.MatNestedTreeNode,
+  i352.MatTreeNodeDef,
+  i352.MatTreeNodePadding,
+  i352.MatTreeNodeToggle,
+  i352.MatTree,
+  i352.MatTreeNode,
+  i352.MatTreeNodeOutlet,
+  FitPaginatorBarComponent,
+  FitConfirmDialogComponent,
+  FitLoadingBarComponent
+], [i362.AsyncPipe, i362.UpperCasePipe, i362.LowerCasePipe, i362.JsonPipe, i362.SlicePipe, i362.DecimalPipe, i362.PercentPipe, i362.TitleCasePipe, i362.CurrencyPipe, i362.DatePipe, i362.I18nPluralPipe, i362.I18nSelectPipe, i362.KeyValuePipe, TranslatePipe2]);
+
+export {
+  __spreadValues,
+  __export,
+  LoadingBarService,
+  FitLoadingBarComponent,
+  fit_loading_bar_component_exports,
+  FitTableSkeletonComponent,
+  fit_table_skeleton_component_exports,
+  FitPaginatorBarComponent,
+  fit_paginator_bar_component_exports,
+  materialModules,
+  SharedModule
+};
+
+
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbInNyYy9hcHAvbW9kdWxlcy9zaGFyZWQvY29tcG9uZW50cy9maXQtbG9hZGluZy1iYXIvZml0LWxvYWRpbmctYmFyLmNvbXBvbmVudC50cyIsInNyYy9hcHAvbW9kdWxlcy9zaGFyZWQvY29tcG9uZW50cy9maXQtbG9hZGluZy1iYXIvZml0LWxvYWRpbmctYmFyLmNvbXBvbmVudC5odG1sIiwic3JjL2FwcC9jb3JlL3NlcnZpY2VzL2xvYWRpbmctYmFyLnNlcnZpY2UudHMiLCJzcmMvYXBwL21vZHVsZXMvc2hhcmVkL2NvbXBvbmVudHMvZml0LXRhYmxlLXNrZWxldG9uL2ZpdC10YWJsZS1za2VsZXRvbi5jb21wb25lbnQudHMiLCJzcmMvYXBwL21vZHVsZXMvc2hhcmVkL2NvbXBvbmVudHMvZml0LXRhYmxlLXNrZWxldG9uL2ZpdC10YWJsZS1za2VsZXRvbi5jb21wb25lbnQuaHRtbCIsInNyYy9hcHAvbW9kdWxlcy9zaGFyZWQvY29tcG9uZW50cy9maXQtcGFnaW5hdG9yLWJhci9maXQtcGFnaW5hdG9yLWJhci5jb21wb25lbnQudHMiLCJzcmMvYXBwL21vZHVsZXMvc2hhcmVkL2NvbXBvbmVudHMvZml0LXBhZ2luYXRvci1iYXIvZml0LXBhZ2luYXRvci1iYXIuY29tcG9uZW50Lmh0bWwiLCJzcmMvYXBwL21vZHVsZXMvc2hhcmVkL2NvbXBvbmVudHMvZml0LWNvbmZpcm0tZGlhbG9nL2ZpdC1jb25maXJtLWRpYWxvZy5jb21wb25lbnQudHMiLCJzcmMvYXBwL21vZHVsZXMvc2hhcmVkL2NvbXBvbmVudHMvZml0LWNvbmZpcm0tZGlhbG9nL2ZpdC1jb25maXJtLWRpYWxvZy5jb21wb25lbnQuaHRtbCIsInNyYy9hcHAvbW9kdWxlcy9zaGFyZWQvbW9kZWxzL2RpYWxvZy1jb25maWcubW9kZWwudHMiLCJzcmMvYXBwL21vZHVsZXMvc2hhcmVkL3NoYXJlZC1tb2R1bGUudHMiLCJzcmMvYXBwL21vZHVsZXMvc2hhcmVkL21hdGVyaWFsLW1vZHVsZXMudHMiLCJzcmMvYXBwL21vZHVsZXMvc2hhcmVkL3NlcnZpY2VzL2RpYWxvZy1oZWxwZXIuc2VydmljZS50cyJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgeyBDb21wb25lbnQsIGluamVjdCB9IGZyb20gJ0Bhbmd1bGFyL2NvcmUnO1xyXG5pbXBvcnQge0xvYWRpbmdCYXJTZXJ2aWNlfSBmcm9tICcuLi8uLi8uLi8uLi9jb3JlL3NlcnZpY2VzL2xvYWRpbmctYmFyLnNlcnZpY2UnO1xyXG5cclxuQENvbXBvbmVudCh7XHJcbiAgc2VsZWN0b3I6ICdhcHAtZml0LWxvYWRpbmctYmFyJyxcclxuICBzdGFuZGFsb25lOiBmYWxzZSxcclxuICB0ZW1wbGF0ZVVybDogJy4vZml0LWxvYWRpbmctYmFyLmNvbXBvbmVudC5odG1sJyxcclxuICBzdHlsZVVybDogJy4vZml0LWxvYWRpbmctYmFyLmNvbXBvbmVudC5zY3NzJyxcclxufSlcclxuZXhwb3J0IGNsYXNzIEZpdExvYWRpbmdCYXJDb21wb25lbnQge1xyXG4gIC8qKlxyXG4gICAqIEluamVjdCBMb2FkaW5nQmFyU2VydmljZSB0byBhY2Nlc3MgbG9hZGluZyBzdGF0ZVxyXG4gICAqIENvbXBvbmVudCBzdWJzY3JpYmVzIHRvIGxvYWRpbmckIG9ic2VydmFibGUgdG8gc2hvdy9oaWRlIGJhclxyXG4gICAqL1xyXG4gIHByb3RlY3RlZCBsb2FkaW5nQmFyID0gaW5qZWN0KExvYWRpbmdCYXJTZXJ2aWNlKTtcclxufVxyXG4iLCI8ZGl2IGNsYXNzPVwibG9hZGluZy1iYXItY29udGFpbmVyXCIgKm5nSWY9XCJsb2FkaW5nQmFyLmxvYWRpbmckIHwgYXN5bmNcIj5cclxuICA8ZGl2IGNsYXNzPVwibG9hZGluZy1iYXJcIj48L2Rpdj5cclxuPC9kaXY+XHJcbiIsImltcG9ydCB7IEluamVjdGFibGUgfSBmcm9tICdAYW5ndWxhci9jb3JlJztcclxuaW1wb3J0IHsgQmVoYXZpb3JTdWJqZWN0IH0gZnJvbSAncnhqcyc7XHJcblxyXG4vKipcclxuICogU2VydmljZSB0byBtYW5hZ2UgZ2xvYmFsIGxvYWRpbmcgYmFyIHN0YXRlXHJcbiAqXHJcbiAqIFRoaXMgc2VydmljZSB0cmFja3MgdGhlIG51bWJlciBvZiBhY3RpdmUgSFRUUCByZXF1ZXN0cyBhbmQgc2hvd3MvaGlkZXNcclxuICogdGhlIGxvYWRpbmcgYmFyIGFjY29yZGluZ2x5LiBJdCB1c2VzIGEgY291bnRlciB0byBoYW5kbGUgbXVsdGlwbGVcclxuICogc2ltdWx0YW5lb3VzIHJlcXVlc3RzLlxyXG4gKlxyXG4gKiBVc2FnZTpcclxuICogLSBBdXRvbWF0aWNhbGx5IHVzZWQgYnkgbG9hZGluZ0JhckludGVyY2VwdG9yU2VydmljZVxyXG4gKiAtIENhbiBiZSBtYW51YWxseSBjb250cm9sbGVkIGlmIG5lZWRlZDpcclxuICogICBsb2FkaW5nQmFyLnNob3coKSAgLy8gU2hvdyBsb2FkaW5nIGJhclxyXG4gKiAgIGxvYWRpbmdCYXIuaGlkZSgpICAvLyBIaWRlIGxvYWRpbmcgYmFyXHJcbiAqL1xyXG5ASW5qZWN0YWJsZSh7XHJcbiAgcHJvdmlkZWRJbjogJ3Jvb3QnXHJcbn0pXHJcbmV4cG9ydCBjbGFzcyBMb2FkaW5nQmFyU2VydmljZSB7XHJcbiAgLyoqXHJcbiAgICogQ291bnRlciBmb3IgYWN0aXZlIEhUVFAgcmVxdWVzdHNcclxuICAgKiBXaGVuIGNvdW50ZXIgPiAwLCBsb2FkaW5nIGJhciBpcyB2aXNpYmxlXHJcbiAgICovXHJcbiAgcHJpdmF0ZSBhY3RpdmVSZXF1ZXN0cyA9IDA7XHJcblxyXG4gIC8qKlxyXG4gICAqIEJlaGF2aW9yU3ViamVjdCB0byB0cmFjayBsb2FkaW5nIHN0YXRlXHJcbiAgICogQ29tcG9uZW50cyBjYW4gc3Vic2NyaWJlIHRvIHRoaXMgdG8gcmVhY3QgdG8gbG9hZGluZyBzdGF0ZSBjaGFuZ2VzXHJcbiAgICovXHJcbiAgcHJpdmF0ZSBsb2FkaW5nU3ViamVjdCA9IG5ldyBCZWhhdmlvclN1YmplY3Q8Ym9vbGVhbj4oZmFsc2UpO1xyXG5cclxuICAvKipcclxuICAgKiBQdWJsaWMgb2JzZXJ2YWJsZSB0aGF0IGNvbXBvbmVudHMgY2FuIHN1YnNjcmliZSB0b1xyXG4gICAqIEVtaXRzIHRydWUgd2hlbiBsb2FkaW5nIHN0YXJ0cywgZmFsc2Ugd2hlbiBsb2FkaW5nIHN0b3BzXHJcbiAgICovXHJcbiAgcHVibGljIGxvYWRpbmckID0gdGhpcy5sb2FkaW5nU3ViamVjdC5hc09ic2VydmFibGUoKTtcclxuXHJcbiAgLyoqXHJcbiAgICogSW5jcmVtZW50IGFjdGl2ZSByZXF1ZXN0cyBjb3VudGVyIGFuZCBzaG93IGxvYWRpbmcgYmFyXHJcbiAgICpcclxuICAgKiBDYWxsZWQgd2hlbiBhbiBIVFRQIHJlcXVlc3Qgc3RhcnRzXHJcbiAgICogSWYgdGhpcyBpcyB0aGUgZmlyc3QgYWN0aXZlIHJlcXVlc3QsIHNob3dzIHRoZSBsb2FkaW5nIGJhclxyXG4gICAqL1xyXG4gIHNob3coKTogdm9pZCB7XHJcbiAgICB0aGlzLmFjdGl2ZVJlcXVlc3RzKys7XHJcblxyXG4gICAgaWYgKHRoaXMuYWN0aXZlUmVxdWVzdHMgPT09IDEpIHtcclxuICAgICAgLy8gT25seSBzaG93IGxvYWRpbmcgYmFyIHdoZW4gdHJhbnNpdGlvbmluZyBmcm9tIDAgdG8gMSBhY3RpdmUgcmVxdWVzdHNcclxuICAgICAgLy8gVGhpcyBwcmV2ZW50cyBmbGlja2VyaW5nIHdoZW4gbXVsdGlwbGUgcmVxdWVzdHMgYXJlIGFjdGl2ZVxyXG4gICAgICB0aGlzLmxvYWRpbmdTdWJqZWN0Lm5leHQodHJ1ZSk7XHJcbiAgICB9XHJcbiAgfVxyXG5cclxuICAvKipcclxuICAgKiBEZWNyZW1lbnQgYWN0aXZlIHJlcXVlc3RzIGNvdW50ZXIgYW5kIGhpZGUgbG9hZGluZyBiYXIgd2hlbiBhbGwgY29tcGxldGVcclxuICAgKlxyXG4gICAqIENhbGxlZCB3aGVuIGFuIEhUVFAgcmVxdWVzdCBjb21wbGV0ZXMgKHN1Y2Nlc3Mgb3IgZXJyb3IpXHJcbiAgICogT25seSBoaWRlcyBsb2FkaW5nIGJhciB3aGVuIGFsbCBhY3RpdmUgcmVxdWVzdHMgaGF2ZSBjb21wbGV0ZWRcclxuICAgKi9cclxuICBoaWRlKCk6IHZvaWQge1xyXG4gICAgdGhpcy5hY3RpdmVSZXF1ZXN0cy0tO1xyXG5cclxuICAgIGlmICh0aGlzLmFjdGl2ZVJlcXVlc3RzIDw9IDApIHtcclxuICAgICAgLy8gQWxsIHJlcXVlc3RzIGNvbXBsZXRlLCBoaWRlIGxvYWRpbmcgYmFyXHJcbiAgICAgIHRoaXMuYWN0aXZlUmVxdWVzdHMgPSAwOyAvLyBFbnN1cmUgY291bnRlciBkb2Vzbid0IGdvIG5lZ2F0aXZlXHJcbiAgICAgIHRoaXMubG9hZGluZ1N1YmplY3QubmV4dChmYWxzZSk7XHJcbiAgICB9XHJcbiAgfVxyXG5cclxuICAvKipcclxuICAgKiBGb3JjZSBoaWRlIGxvYWRpbmcgYmFyIGFuZCByZXNldCBjb3VudGVyXHJcbiAgICpcclxuICAgKiBVc2VmdWwgZm9yIGVycm9yIHJlY292ZXJ5IG9yIG1hbnVhbCBjb250cm9sXHJcbiAgICogVXNlIHdpdGggY2F1dGlvbiBhcyBpdCBtYXkgaGlkZSBsb2FkaW5nIGJhciB3aGlsZSByZXF1ZXN0cyBhcmUgc3RpbGwgYWN0aXZlXHJcbiAgICovXHJcbiAgZm9yY2VIaWRlKCk6IHZvaWQge1xyXG4gICAgdGhpcy5hY3RpdmVSZXF1ZXN0cyA9IDA7XHJcbiAgICB0aGlzLmxvYWRpbmdTdWJqZWN0Lm5leHQoZmFsc2UpO1xyXG4gIH1cclxuXHJcbiAgLyoqXHJcbiAgICogQ2hlY2sgaWYgY3VycmVudGx5IGxvYWRpbmdcclxuICAgKlxyXG4gICAqIEByZXR1cm5zIHRydWUgaWYgbG9hZGluZyBiYXIgaXMgdmlzaWJsZVxyXG4gICAqL1xyXG4gIGlzTG9hZGluZygpOiBib29sZWFuIHtcclxuICAgIHJldHVybiB0aGlzLmxvYWRpbmdTdWJqZWN0LnZhbHVlO1xyXG4gIH1cclxuXHJcbiAgLyoqXHJcbiAgICogR2V0IGN1cnJlbnQgbnVtYmVyIG9mIGFjdGl2ZSByZXF1ZXN0c1xyXG4gICAqXHJcbiAgICogVXNlZnVsIGZvciBkZWJ1Z2dpbmdcclxuICAgKiBAcmV0dXJucyBudW1iZXIgb2YgYWN0aXZlIEhUVFAgcmVxdWVzdHNcclxuICAgKi9cclxuICBnZXRBY3RpdmVSZXF1ZXN0c0NvdW50KCk6IG51bWJlciB7XHJcbiAgICByZXR1cm4gdGhpcy5hY3RpdmVSZXF1ZXN0cztcclxuICB9XHJcbn1cclxuIiwiaW1wb3J0IHtDb21wb25lbnQsIElucHV0fSBmcm9tICdAYW5ndWxhci9jb3JlJztcclxuXHJcbkBDb21wb25lbnQoe1xyXG4gIHNlbGVjdG9yOiAnYXBwLWZpdC10YWJsZS1za2VsZXRvbicsXHJcbiAgc3RhbmRhbG9uZTogZmFsc2UsXHJcbiAgdGVtcGxhdGVVcmw6ICcuL2ZpdC10YWJsZS1za2VsZXRvbi5jb21wb25lbnQuaHRtbCcsXHJcbiAgc3R5bGVVcmw6ICcuL2ZpdC10YWJsZS1za2VsZXRvbi5jb21wb25lbnQuc2NzcycsXHJcbn0pXHJcbmV4cG9ydCBjbGFzcyBGaXRUYWJsZVNrZWxldG9uQ29tcG9uZW50IHtcclxuICBASW5wdXQoKSByb3dzOiBudW1iZXIgPSA1O1xyXG4gIEBJbnB1dCgpIGNvbHVtbnM6IG51bWJlciA9IDM7XHJcbiAgQElucHV0KCkgc2hvd0FjdGlvbnM6IGJvb2xlYW4gPSB0cnVlO1xyXG5cclxuICBnZXQgcm93c0FycmF5KCk6IG51bWJlcltdIHtcclxuICAgIHJldHVybiBBcnJheSh0aGlzLnJvd3MpLmZpbGwoMCkubWFwKChfLCBpKSA9PiBpKTtcclxuICB9XHJcblxyXG4gIGdldCBjb2x1bW5zQXJyYXkoKTogbnVtYmVyW10ge1xyXG4gICAgcmV0dXJuIEFycmF5KHRoaXMuY29sdW1ucykuZmlsbCgwKS5tYXAoKF8sIGkpID0+IGkpO1xyXG4gIH1cclxufVxyXG4iLCI8ZGl2IGNsYXNzPVwic2tlbGV0b24tdGFibGVcIj5cclxuICA8IS0tIEhlYWRlciAtLT5cclxuICA8ZGl2IGNsYXNzPVwic2tlbGV0b24taGVhZGVyXCI+XHJcbiAgICA8ZGl2XHJcbiAgICAgIGNsYXNzPVwic2tlbGV0b24tY2VsbCBza2VsZXRvbi1zaGluZVwiXHJcbiAgICAgICpuZ0Zvcj1cImxldCBjb2wgb2YgY29sdW1uc0FycmF5XCI+XHJcbiAgICA8L2Rpdj5cclxuICA8L2Rpdj5cclxuXHJcbiAgPCEtLSBSb3dzIC0tPlxyXG4gIDxkaXYgY2xhc3M9XCJza2VsZXRvbi1yb3dcIiAqbmdGb3I9XCJsZXQgcm93IG9mIHJvd3NBcnJheVwiPlxyXG4gICAgPGRpdiBjbGFzcz1cInNrZWxldG9uLWNlbGxcIiAqbmdGb3I9XCJsZXQgY29sIG9mIGNvbHVtbnNBcnJheVwiPlxyXG4gICAgICA8ZGl2IGNsYXNzPVwic2tlbGV0b24tdGV4dCBza2VsZXRvbi1zaGluZVwiPjwvZGl2PlxyXG4gICAgPC9kaXY+XHJcblxyXG4gICAgPCEtLSBBY3Rpb25zIGNvbHVtbiAob3B0aW9uYWwpIC0tPlxyXG4gICAgPGRpdiBjbGFzcz1cInNrZWxldG9uLWNlbGxcIiAqbmdJZj1cInNob3dBY3Rpb25zXCI+XHJcbiAgICAgIDxkaXYgY2xhc3M9XCJza2VsZXRvbi1hY3Rpb25zXCI+XHJcbiAgICAgICAgPGRpdiBjbGFzcz1cInNrZWxldG9uLWJ1dHRvbiBza2VsZXRvbi1zaGluZVwiPjwvZGl2PlxyXG4gICAgICAgIDxkaXYgY2xhc3M9XCJza2VsZXRvbi1idXR0b24gc2tlbGV0b24tc2hpbmVcIj48L2Rpdj5cclxuICAgICAgPC9kaXY+XHJcbiAgICA8L2Rpdj5cclxuICA8L2Rpdj5cclxuPC9kaXY+XHJcbiIsImltcG9ydCB7Q29tcG9uZW50LCBJbnB1dH0gZnJvbSAnQGFuZ3VsYXIvY29yZSc7XHJcbmltcG9ydCB7QmFzZUxpc3RQYWdlZENvbXBvbmVudH0gZnJvbSAnLi4vLi4vLi4vLi4vY29yZS9jb21wb25lbnRzL2Jhc2UtY2xhc3Nlcy9iYXNlLWxpc3QtcGFnZWQtY29tcG9uZW50JztcclxuXHJcbkBDb21wb25lbnQoe1xyXG4gIHNlbGVjdG9yOiAnYXBwLWZpdC1wYWdpbmF0b3ItYmFyJyxcclxuICBzdGFuZGFsb25lOiBmYWxzZSxcclxuICB0ZW1wbGF0ZVVybDogJy4vZml0LXBhZ2luYXRvci1iYXIuY29tcG9uZW50Lmh0bWwnLFxyXG4gIHN0eWxlVXJsOiAnLi9maXQtcGFnaW5hdG9yLWJhci5jb21wb25lbnQuc2NzcycsXHJcbn0pXHJcbmV4cG9ydCBjbGFzcyBGaXRQYWdpbmF0b3JCYXJDb21wb25lbnQge1xyXG4gIC8vIFZpZXdNb2RlbCBqZSBiaWxvIGtvamEga29tcG9uZW50YSBrb2phIG5hc2xqZcSRdWplIEJhc2VMaXN0UGFnZWRDb21wb25lbnRcclxuICBASW5wdXQoeyByZXF1aXJlZDogdHJ1ZSB9KSB2bSE6IEJhc2VMaXN0UGFnZWRDb21wb25lbnQ8YW55LCBhbnk+O1xyXG59XHJcbiIsIjxkaXYgY2xhc3M9XCJwYWdpbmF0b3ItYmFyXCIgKm5nSWY9XCJ2bS50b3RhbEl0ZW1zID4gMFwiPlxyXG4gIDxkaXYgY2xhc3M9XCJwYWdpbmF0b3ItY29udGFpbmVyXCI+XHJcbiAgICA8IS0tIEluZm8gU2VjdGlvbiAtLT5cclxuICAgIDxkaXYgY2xhc3M9XCJwYWdpbmF0b3ItaW5mb1wiPlxyXG4gICAgICA8bWF0LWljb24gY2xhc3M9XCJpbmZvLWljb25cIj5pbmZvX291dGxpbmU8L21hdC1pY29uPlxyXG4gICAgICA8c3BhbiBjbGFzcz1cImluZm8tdGV4dFwiPlxyXG4gICAgICAgIFN0cmFuaWNhIDxzdHJvbmc+e3sgdm0ucmVxdWVzdC5wYWdpbmcucGFnZSB9fTwvc3Ryb25nPiBvZFxyXG4gICAgICAgIDxzdHJvbmc+e3sgdm0udG90YWxQYWdlcyB8fCAxIH19PC9zdHJvbmc+XHJcbiAgICAgIDwvc3Bhbj5cclxuICAgICAgPHNwYW4gY2xhc3M9XCJpbmZvLWRpdmlkZXJcIj7igKI8L3NwYW4+XHJcbiAgICAgIDxzcGFuIGNsYXNzPVwiaW5mby10b3RhbFwiPlxyXG4gICAgICAgIFVrdXBubzogPHN0cm9uZz57eyB2bS50b3RhbEl0ZW1zIH19PC9zdHJvbmc+IHphcGlzYVxyXG4gICAgICA8L3NwYW4+XHJcbiAgICA8L2Rpdj5cclxuXHJcbiAgICA8IS0tIEFjdGlvbnMgU2VjdGlvbiAtLT5cclxuICAgIDxkaXYgY2xhc3M9XCJwYWdpbmF0b3ItYWN0aW9uc1wiPlxyXG4gICAgICA8IS0tIFBhZ2UgU2l6ZSBTZWxlY3RvciAtLT5cclxuICAgICAgPGRpdiBjbGFzcz1cInBhZ2Utc2l6ZS1zZWxlY3RvclwiPlxyXG4gICAgICAgIDxzcGFuIGNsYXNzPVwic2VsZWN0b3ItbGFiZWxcIj5QbyBzdHJhbmljaTo8L3NwYW4+XHJcbiAgICAgICAgPG1hdC1mb3JtLWZpZWxkIGFwcGVhcmFuY2U9XCJmaWxsXCIgY2xhc3M9XCJwYWdlLXNpemUtZmllbGRcIj5cclxuICAgICAgICAgIDxtYXQtc2VsZWN0XHJcbiAgICAgICAgICAgIFt2YWx1ZV09XCJ2bS5yZXF1ZXN0LnBhZ2luZy5wYWdlU2l6ZVwiXHJcbiAgICAgICAgICAgIChzZWxlY3Rpb25DaGFuZ2UpPVwidm0uY2hhbmdlUGFnZVNpemUoJGV2ZW50LnZhbHVlKVwiXHJcbiAgICAgICAgICAgIFtkaXNhYmxlZF09XCJ2bS5pc0xvYWRpbmdcIlxyXG4gICAgICAgICAgPlxyXG4gICAgICAgICAgICA8bWF0LW9wdGlvbiBbdmFsdWVdPVwiNVwiPjU8L21hdC1vcHRpb24+XHJcbiAgICAgICAgICAgIDxtYXQtb3B0aW9uIFt2YWx1ZV09XCIxMFwiPjEwPC9tYXQtb3B0aW9uPlxyXG4gICAgICAgICAgICA8bWF0LW9wdGlvbiBbdmFsdWVdPVwiMjBcIj4yMDwvbWF0LW9wdGlvbj5cclxuICAgICAgICAgICAgPG1hdC1vcHRpb24gW3ZhbHVlXT1cIjUwXCI+NTA8L21hdC1vcHRpb24+XHJcbiAgICAgICAgICA8L21hdC1zZWxlY3Q+XHJcbiAgICAgICAgPC9tYXQtZm9ybS1maWVsZD5cclxuICAgICAgPC9kaXY+XHJcblxyXG4gICAgICA8IS0tIE5hdmlnYXRpb24gQnV0dG9ucyAtLT5cclxuICAgICAgPGRpdiBjbGFzcz1cIm5hdi1idXR0b25zXCI+XHJcbiAgICAgICAgPGJ1dHRvblxyXG4gICAgICAgICAgbWF0LXN0cm9rZWQtYnV0dG9uXHJcbiAgICAgICAgICBjbGFzcz1cIm5hdi1idG4gcHJldi1idG5cIlxyXG4gICAgICAgICAgKGNsaWNrKT1cInZtLnByZXZQYWdlKClcIlxyXG4gICAgICAgICAgW2Rpc2FibGVkXT1cInZtLnJlcXVlc3QucGFnaW5nLnBhZ2UgPD0gMSB8fCB2bS5pc0xvYWRpbmdcIlxyXG4gICAgICAgID5cclxuICAgICAgICAgIDxtYXQtaWNvbj5jaGV2cm9uX2xlZnQ8L21hdC1pY29uPlxyXG4gICAgICAgICAgPHNwYW4+UHJldGhvZG5hPC9zcGFuPlxyXG4gICAgICAgIDwvYnV0dG9uPlxyXG5cclxuICAgICAgICA8ZGl2IGNsYXNzPVwicGFnZS1pbmRpY2F0b3JcIj5cclxuICAgICAgICAgIHt7IHZtLnJlcXVlc3QucGFnaW5nLnBhZ2UgfX1cclxuICAgICAgICA8L2Rpdj5cclxuXHJcbiAgICAgICAgPGJ1dHRvblxyXG4gICAgICAgICAgbWF0LXN0cm9rZWQtYnV0dG9uXHJcbiAgICAgICAgICBjbGFzcz1cIm5hdi1idG4gbmV4dC1idG5cIlxyXG4gICAgICAgICAgKGNsaWNrKT1cInZtLm5leHRQYWdlKClcIlxyXG4gICAgICAgICAgW2Rpc2FibGVkXT1cIih2bS50b3RhbFBhZ2VzICYmIHZtLnJlcXVlc3QucGFnaW5nLnBhZ2UgPj0gdm0udG90YWxQYWdlcykgfHwgdm0uaXNMb2FkaW5nXCJcclxuICAgICAgICA+XHJcbiAgICAgICAgICA8c3Bhbj5TbGplZGXEh2E8L3NwYW4+XHJcbiAgICAgICAgICA8bWF0LWljb24+Y2hldnJvbl9yaWdodDwvbWF0LWljb24+XHJcbiAgICAgICAgPC9idXR0b24+XHJcbiAgICAgIDwvZGl2PlxyXG4gICAgPC9kaXY+XHJcbiAgPC9kaXY+XHJcbjwvZGl2PlxyXG4iLCIvLyBzcmMvYXBwL21vZHVsZXMvc2hhcmVkL2NvbXBvbmVudHMvZml0LWNvbmZpcm0tZGlhbG9nL2ZpdC1maXQtY29uZmlybS1kaWFsb2cuY29tcG9uZW50LnRzXHJcblxyXG5pbXBvcnQgeyBDb21wb25lbnQsIEluamVjdCB9IGZyb20gJ0Bhbmd1bGFyL2NvcmUnO1xyXG5pbXBvcnQgeyBNQVRfRElBTE9HX0RBVEEsIE1hdERpYWxvZ1JlZiB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL2RpYWxvZyc7XHJcbmltcG9ydCB7IFRyYW5zbGF0ZVNlcnZpY2UgfSBmcm9tICdAbmd4LXRyYW5zbGF0ZS9jb3JlJztcclxuaW1wb3J0IHsgRGlhbG9nQ29uZmlnLCBEaWFsb2dCdXR0b24sIERpYWxvZ1R5cGUsIERpYWxvZ1Jlc3VsdCB9IGZyb20gJy4uLy4uL21vZGVscy9kaWFsb2ctY29uZmlnLm1vZGVsJztcclxuXHJcbkBDb21wb25lbnQoe1xyXG4gIHNlbGVjdG9yOiAnYXBwLWZpdC1jb25maXJtLWRpYWxvZycsXHJcbiAgc3RhbmRhbG9uZTogZmFsc2UsXHJcbiAgdGVtcGxhdGVVcmw6ICcuL2ZpdC1jb25maXJtLWRpYWxvZy5jb21wb25lbnQuaHRtbCcsXHJcbiAgc3R5bGVVcmxzOiBbJy4vZml0LWNvbmZpcm0tZGlhbG9nLmNvbXBvbmVudC5zY3NzJ11cclxufSlcclxuZXhwb3J0IGNsYXNzIEZpdENvbmZpcm1EaWFsb2dDb21wb25lbnQge1xyXG4gIERpYWxvZ1R5cGUgPSBEaWFsb2dUeXBlO1xyXG5cclxuICBjb25zdHJ1Y3RvcihcclxuICAgIHB1YmxpYyBkaWFsb2dSZWY6IE1hdERpYWxvZ1JlZjxGaXRDb25maXJtRGlhbG9nQ29tcG9uZW50PixcclxuICAgIEBJbmplY3QoTUFUX0RJQUxPR19EQVRBKSBwdWJsaWMgY29uZmlnOiBEaWFsb2dDb25maWcsXHJcbiAgICBwcml2YXRlIHRyYW5zbGF0ZTogVHJhbnNsYXRlU2VydmljZVxyXG4gICkge31cclxuXHJcbiAgb25CdXR0b25DbGljayhidXR0b246IERpYWxvZ0J1dHRvbiwgcmVzdWx0PzogYW55KTogdm9pZCB7XHJcbiAgICBjb25zdCBkaWFsb2dSZXN1bHQ6IERpYWxvZ1Jlc3VsdCA9IHtcclxuICAgICAgYnV0dG9uLFxyXG4gICAgICBkYXRhOiByZXN1bHQgfHwgdGhpcy5jb25maWcuZGF0YVxyXG4gICAgfTtcclxuICAgIHRoaXMuZGlhbG9nUmVmLmNsb3NlKGRpYWxvZ1Jlc3VsdCk7XHJcbiAgfVxyXG5cclxuICBnZXRJY29uQ2xhc3MoKTogc3RyaW5nIHtcclxuICAgIHN3aXRjaCAodGhpcy5jb25maWcudHlwZSkge1xyXG4gICAgICBjYXNlIERpYWxvZ1R5cGUuU1VDQ0VTUzpcclxuICAgICAgICByZXR1cm4gJ2ljb24tc3VjY2Vzcyc7XHJcbiAgICAgIGNhc2UgRGlhbG9nVHlwZS5FUlJPUjpcclxuICAgICAgICByZXR1cm4gJ2ljb24tZXJyb3InO1xyXG4gICAgICBjYXNlIERpYWxvZ1R5cGUuV0FSTklORzpcclxuICAgICAgICByZXR1cm4gJ2ljb24td2FybmluZyc7XHJcbiAgICAgIGNhc2UgRGlhbG9nVHlwZS5RVUVTVElPTjpcclxuICAgICAgICByZXR1cm4gJ2ljb24tcXVlc3Rpb24nO1xyXG4gICAgICBjYXNlIERpYWxvZ1R5cGUuSU5GTzpcclxuICAgICAgZGVmYXVsdDpcclxuICAgICAgICByZXR1cm4gJ2ljb24taW5mbyc7XHJcbiAgICB9XHJcbiAgfVxyXG5cclxuICBnZXREZWZhdWx0SWNvbigpOiBzdHJpbmcge1xyXG4gICAgaWYgKHRoaXMuY29uZmlnLmljb24pIHtcclxuICAgICAgcmV0dXJuIHRoaXMuY29uZmlnLmljb247XHJcbiAgICB9XHJcblxyXG4gICAgc3dpdGNoICh0aGlzLmNvbmZpZy50eXBlKSB7XHJcbiAgICAgIGNhc2UgRGlhbG9nVHlwZS5TVUNDRVNTOlxyXG4gICAgICAgIHJldHVybiAnY2hlY2tfY2lyY2xlJztcclxuICAgICAgY2FzZSBEaWFsb2dUeXBlLkVSUk9SOlxyXG4gICAgICAgIHJldHVybiAnZXJyb3InO1xyXG4gICAgICBjYXNlIERpYWxvZ1R5cGUuV0FSTklORzpcclxuICAgICAgICByZXR1cm4gJ3dhcm5pbmcnO1xyXG4gICAgICBjYXNlIERpYWxvZ1R5cGUuUVVFU1RJT046XHJcbiAgICAgICAgcmV0dXJuICdoZWxwJztcclxuICAgICAgY2FzZSBEaWFsb2dUeXBlLklORk86XHJcbiAgICAgIGRlZmF1bHQ6XHJcbiAgICAgICAgcmV0dXJuICdpbmZvJztcclxuICAgIH1cclxuICB9XHJcblxyXG4gIGdldEJ1dHRvbkljb24oYnV0dG9uVHlwZTogRGlhbG9nQnV0dG9uKTogc3RyaW5nIHtcclxuICAgIHN3aXRjaCAoYnV0dG9uVHlwZSkge1xyXG4gICAgICBjYXNlIERpYWxvZ0J1dHRvbi5PSzpcclxuICAgICAgICByZXR1cm4gJ2NoZWNrJztcclxuICAgICAgY2FzZSBEaWFsb2dCdXR0b24uWUVTOlxyXG4gICAgICAgIHJldHVybiAnY2hlY2snO1xyXG4gICAgICBjYXNlIERpYWxvZ0J1dHRvbi5OTzpcclxuICAgICAgICByZXR1cm4gJ2Nsb3NlJztcclxuICAgICAgY2FzZSBEaWFsb2dCdXR0b24uQ0FOQ0VMOlxyXG4gICAgICAgIHJldHVybiAnY2xvc2UnO1xyXG4gICAgICBjYXNlIERpYWxvZ0J1dHRvbi5ERUxFVEU6XHJcbiAgICAgICAgcmV0dXJuICdkZWxldGUnO1xyXG4gICAgICBjYXNlIERpYWxvZ0J1dHRvbi5TQVZFOlxyXG4gICAgICAgIHJldHVybiAnc2F2ZSc7XHJcbiAgICAgIGNhc2UgRGlhbG9nQnV0dG9uLkNMT1NFOlxyXG4gICAgICAgIHJldHVybiAnY2xvc2UnO1xyXG4gICAgICBkZWZhdWx0OlxyXG4gICAgICAgIHJldHVybiAnY2hlY2snO1xyXG4gICAgfVxyXG4gIH1cclxuXHJcbiAgZ2V0QnV0dG9uTGFiZWwoYnV0dG9uOiBhbnkpOiBzdHJpbmcge1xyXG4gICAgLy8gQWtvIGltYSBjdXN0b20gbGFiZWwsIGtvcmlzdGkgZ2FcclxuICAgIGlmIChidXR0b24ubGFiZWwpIHtcclxuICAgICAgcmV0dXJuIGJ1dHRvbi5sYWJlbDtcclxuICAgIH1cclxuXHJcbiAgICAvLyBBa28gaW1hIHRyYW5zbGF0aW9uIGtleSwga29yaXN0aSBnYVxyXG4gICAgaWYgKGJ1dHRvbi50cmFuc2xhdGlvbktleSkge1xyXG4gICAgICByZXR1cm4gdGhpcy50cmFuc2xhdGUuaW5zdGFudChidXR0b24udHJhbnNsYXRpb25LZXkpO1xyXG4gICAgfVxyXG5cclxuICAgIC8vIEluYcSNZSBrb3Jpc3RpIGRlZmF1bHQgdHJhbnNsYXRpb25cclxuICAgIHJldHVybiB0aGlzLnRyYW5zbGF0ZS5pbnN0YW50KGBESUFMT0dTLkJVVFRPTlMuJHtidXR0b24udHlwZS50b1VwcGVyQ2FzZSgpfWApO1xyXG4gIH1cclxuXHJcbiAgZ2V0VGl0bGUoKTogc3RyaW5nIHtcclxuICAgIHJldHVybiB0aGlzLmNvbmZpZy50aXRsZUtleVxyXG4gICAgICA/IHRoaXMudHJhbnNsYXRlLmluc3RhbnQodGhpcy5jb25maWcudGl0bGVLZXksIHRoaXMuY29uZmlnLnRpdGxlUGFyYW1zKVxyXG4gICAgICA6IHRoaXMuY29uZmlnLnRpdGxlID8/ICcnO1xyXG4gIH1cclxuXHJcbiAgZ2V0TWVzc2FnZSgpOiBzdHJpbmcge1xyXG4gICAgcmV0dXJuIHRoaXMuY29uZmlnLm1lc3NhZ2VLZXlcclxuICAgICAgPyB0aGlzLnRyYW5zbGF0ZS5pbnN0YW50KHRoaXMuY29uZmlnLm1lc3NhZ2VLZXksIHRoaXMuY29uZmlnLm1lc3NhZ2VQYXJhbXMpXHJcbiAgICAgIDogdGhpcy5jb25maWcubWVzc2FnZSA/PyAnJztcclxuICB9XHJcbn1cclxuIiwiPCEtLSBzcmMvYXBwL21vZHVsZXMvc2hhcmVkL2NvbXBvbmVudHMvZml0LWNvbmZpcm0tZGlhbG9nL2ZpdC1maXQtY29uZmlybS1kaWFsb2cuY29tcG9uZW50Lmh0bWwgLS0+XHJcblxyXG48ZGl2IGNsYXNzPVwiY29uZmlybS1kaWFsb2dcIj5cclxuICA8IS0tIEljb24gLS0+XHJcbiAgPGRpdiBjbGFzcz1cImRpYWxvZy1pY29uXCIgW25nQ2xhc3NdPVwiZ2V0SWNvbkNsYXNzKClcIj5cclxuICAgIDxtYXQtaWNvbj57eyBnZXREZWZhdWx0SWNvbigpIH19PC9tYXQtaWNvbj5cclxuICA8L2Rpdj5cclxuXHJcbiAgPCEtLSBUaXRsZSAtLT5cclxuICA8aDIgbWF0LWRpYWxvZy10aXRsZT57eyBnZXRUaXRsZSgpIH19PC9oMj5cclxuXHJcbiAgPCEtLSBDb250ZW50IC0tPlxyXG4gIDxtYXQtZGlhbG9nLWNvbnRlbnQ+XHJcbiAgICA8cCBjbGFzcz1cImRpYWxvZy1tZXNzYWdlXCI+e3sgZ2V0TWVzc2FnZSgpIH19PC9wPlxyXG4gIDwvbWF0LWRpYWxvZy1jb250ZW50PlxyXG5cclxuICA8IS0tIEFjdGlvbnMgLS0+XHJcbiAgPG1hdC1kaWFsb2ctYWN0aW9ucyBhbGlnbj1cImVuZFwiPlxyXG4gICAgPG5nLWNvbnRhaW5lciAqbmdGb3I9XCJsZXQgYnV0dG9uIG9mIGNvbmZpZy5idXR0b25zXCI+XHJcbiAgICAgIDwhLS0gU3Ryb2tlZCBidXR0b25zIChDYW5jZWwsIE5vLCBDbG9zZSkgLS0+XHJcbiAgICAgIDxidXR0b25cclxuICAgICAgICAqbmdJZj1cImJ1dHRvbi50eXBlID09PSAnY2FuY2VsJyB8fCBidXR0b24udHlwZSA9PT0gJ25vJyB8fCBidXR0b24udHlwZSA9PT0gJ2Nsb3NlJ1wiXHJcbiAgICAgICAgbWF0LXN0cm9rZWQtYnV0dG9uXHJcbiAgICAgICAgW2NvbG9yXT1cImJ1dHRvbi5jb2xvciB8fCAncHJpbWFyeSdcIlxyXG4gICAgICAgIChjbGljayk9XCJvbkJ1dHRvbkNsaWNrKGJ1dHRvbi50eXBlLCBidXR0b24ucmVzdWx0KVwiXHJcbiAgICAgICAgY2xhc3M9XCJkaWFsb2ctYnV0dG9uXCJcclxuICAgICAgPlxyXG4gICAgICAgIDxtYXQtaWNvbj57eyBnZXRCdXR0b25JY29uKGJ1dHRvbi50eXBlKSB9fTwvbWF0LWljb24+XHJcbiAgICAgICAgPHNwYW4+e3sgZ2V0QnV0dG9uTGFiZWwoYnV0dG9uKSB9fTwvc3Bhbj5cclxuICAgICAgPC9idXR0b24+XHJcblxyXG4gICAgICA8IS0tIFJhaXNlZCBidXR0b25zIChPSywgWWVzLCBEZWxldGUsIFNhdmUpIC0tPlxyXG4gICAgICA8YnV0dG9uXHJcbiAgICAgICAgKm5nSWY9XCJidXR0b24udHlwZSAhPT0gJ2NhbmNlbCcgJiYgYnV0dG9uLnR5cGUgIT09ICdubycgJiYgYnV0dG9uLnR5cGUgIT09ICdjbG9zZSdcIlxyXG4gICAgICAgIG1hdC1yYWlzZWQtYnV0dG9uXHJcbiAgICAgICAgW2NvbG9yXT1cImJ1dHRvbi5jb2xvciB8fCAoYnV0dG9uLnR5cGUgPT09ICdkZWxldGUnID8gJ3dhcm4nIDogJ3ByaW1hcnknKVwiXHJcbiAgICAgICAgKGNsaWNrKT1cIm9uQnV0dG9uQ2xpY2soYnV0dG9uLnR5cGUsIGJ1dHRvbi5yZXN1bHQpXCJcclxuICAgICAgICBjbGFzcz1cImRpYWxvZy1idXR0b25cIlxyXG4gICAgICA+XHJcbiAgICAgICAgPG1hdC1pY29uPnt7IGdldEJ1dHRvbkljb24oYnV0dG9uLnR5cGUpIH19PC9tYXQtaWNvbj5cclxuICAgICAgICA8c3Bhbj57eyBnZXRCdXR0b25MYWJlbChidXR0b24pIH19PC9zcGFuPlxyXG4gICAgICA8L2J1dHRvbj5cclxuICAgIDwvbmctY29udGFpbmVyPlxyXG4gIDwvbWF0LWRpYWxvZy1hY3Rpb25zPlxyXG48L2Rpdj5cclxuIiwiZXhwb3J0IGVudW0gRGlhbG9nVHlwZSB7XHJcbiAgSU5GTyA9ICdpbmZvJyxcclxuICBTVUNDRVNTID0gJ3N1Y2Nlc3MnLFxyXG4gIFdBUk5JTkcgPSAnd2FybmluZycsXHJcbiAgRVJST1IgPSAnZXJyb3InLFxyXG4gIFFVRVNUSU9OID0gJ3F1ZXN0aW9uJyxcclxuICBDVVNUT00gPSAnY3VzdG9tJ1xyXG59XHJcblxyXG5leHBvcnQgZW51bSBEaWFsb2dCdXR0b24ge1xyXG4gIE9LID0gJ29rJyxcclxuICBDQU5DRUwgPSAnY2FuY2VsJyxcclxuICBZRVMgPSAneWVzJyxcclxuICBOTyA9ICdubycsXHJcbiAgQ0xPU0UgPSAnY2xvc2UnLFxyXG4gIERFTEVURSA9ICdkZWxldGUnLFxyXG4gIFNBVkUgPSAnc2F2ZSdcclxufVxyXG5cclxuZXhwb3J0IGludGVyZmFjZSBEaWFsb2dCdXR0b25Db25maWcge1xyXG4gIHR5cGU6IERpYWxvZ0J1dHRvbjtcclxuICBsYWJlbD86IHN0cmluZztcclxuICB0cmFuc2xhdGlvbktleT86IHN0cmluZztcclxuICBjb2xvcj86ICdwcmltYXJ5JyB8ICdhY2NlbnQnIHwgJ3dhcm4nO1xyXG4gIHJlc3VsdD86IGFueTtcclxufVxyXG5cclxuZXhwb3J0IGludGVyZmFjZSBEaWFsb2dDb25maWcge1xyXG4gIHR5cGU6IERpYWxvZ1R5cGU7XHJcbiAgdGl0bGU/OiBzdHJpbmc7XHJcbiAgdGl0bGVLZXk/OiBzdHJpbmc7XHJcbiAgdGl0bGVQYXJhbXM/OiBhbnk7XHJcbiAgbWVzc2FnZT86IHN0cmluZztcclxuICBtZXNzYWdlS2V5Pzogc3RyaW5nO1xyXG4gIG1lc3NhZ2VQYXJhbXM/OiBhbnk7XHJcbiAgaWNvbj86IHN0cmluZztcclxuICBidXR0b25zPzogRGlhbG9nQnV0dG9uQ29uZmlnW107XHJcbiAgd2lkdGg/OiBzdHJpbmc7XHJcbiAgZGlzYWJsZUNsb3NlPzogYm9vbGVhbjtcclxuICBkYXRhPzogYW55O1xyXG59XHJcblxyXG5leHBvcnQgaW50ZXJmYWNlIERpYWxvZ1Jlc3VsdCB7XHJcbiAgYnV0dG9uOiBEaWFsb2dCdXR0b247XHJcbiAgZGF0YT86IGFueTtcclxufVxyXG4iLCJpbXBvcnQgeyBOZ01vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL2NvcmUnO1xyXG5pbXBvcnQgeyBDb21tb25Nb2R1bGUgfSBmcm9tICdAYW5ndWxhci9jb21tb24nO1xyXG5pbXBvcnQge0ZpdFBhZ2luYXRvckJhckNvbXBvbmVudH0gZnJvbSAnLi9jb21wb25lbnRzL2ZpdC1wYWdpbmF0b3ItYmFyL2ZpdC1wYWdpbmF0b3ItYmFyLmNvbXBvbmVudCc7XHJcbmltcG9ydCB7bWF0ZXJpYWxNb2R1bGVzfSBmcm9tICcuL21hdGVyaWFsLW1vZHVsZXMnO1xyXG5pbXBvcnQge0Zvcm1zTW9kdWxlLCBSZWFjdGl2ZUZvcm1zTW9kdWxlfSBmcm9tICdAYW5ndWxhci9mb3Jtcyc7XHJcbmltcG9ydCB7VHJhbnNsYXRlUGlwZX0gZnJvbSAnQG5neC10cmFuc2xhdGUvY29yZSc7XHJcbmltcG9ydCB7IEZpdENvbmZpcm1EaWFsb2dDb21wb25lbnQgfSBmcm9tICcuL2NvbXBvbmVudHMvZml0LWNvbmZpcm0tZGlhbG9nL2ZpdC1jb25maXJtLWRpYWxvZy5jb21wb25lbnQnO1xyXG5pbXBvcnQge0RpYWxvZ0hlbHBlclNlcnZpY2V9IGZyb20gJy4vc2VydmljZXMvZGlhbG9nLWhlbHBlci5zZXJ2aWNlJztcclxuaW1wb3J0IHsgRml0TG9hZGluZ0JhckNvbXBvbmVudCB9IGZyb20gJy4vY29tcG9uZW50cy9maXQtbG9hZGluZy1iYXIvZml0LWxvYWRpbmctYmFyLmNvbXBvbmVudCc7XHJcbmltcG9ydCB7IEZpdFRhYmxlU2tlbGV0b25Db21wb25lbnQgfSBmcm9tICcuL2NvbXBvbmVudHMvZml0LXRhYmxlLXNrZWxldG9uL2ZpdC10YWJsZS1za2VsZXRvbi5jb21wb25lbnQnO1xyXG5cclxuXHJcbkBOZ01vZHVsZSh7XHJcbiAgZGVjbGFyYXRpb25zOiBbXHJcbiAgICBGaXRQYWdpbmF0b3JCYXJDb21wb25lbnQsXHJcbiAgICBGaXRDb25maXJtRGlhbG9nQ29tcG9uZW50LFxyXG4gICAgRml0TG9hZGluZ0JhckNvbXBvbmVudCxcclxuICAgIEZpdFRhYmxlU2tlbGV0b25Db21wb25lbnRcclxuICBdLFxyXG4gIGltcG9ydHM6IFtcclxuICAgIENvbW1vbk1vZHVsZSxcclxuICAgIFJlYWN0aXZlRm9ybXNNb2R1bGUsXHJcbiAgICBGb3Jtc01vZHVsZSxcclxuICAgIFRyYW5zbGF0ZVBpcGUsXHJcbiAgICAuLi5tYXRlcmlhbE1vZHVsZXNcclxuICBdLFxyXG4gIHByb3ZpZGVyczogW1xyXG4gICAgRGlhbG9nSGVscGVyU2VydmljZVxyXG4gIF0sXHJcbiAgZXhwb3J0czogW1xyXG4gICAgRml0UGFnaW5hdG9yQmFyQ29tcG9uZW50LFxyXG4gICAgQ29tbW9uTW9kdWxlLFxyXG4gICAgUmVhY3RpdmVGb3Jtc01vZHVsZSxcclxuICAgIFRyYW5zbGF0ZVBpcGUsXHJcbiAgICBGb3Jtc01vZHVsZSxcclxuICAgIEZpdExvYWRpbmdCYXJDb21wb25lbnQsXHJcbiAgICBGaXRUYWJsZVNrZWxldG9uQ29tcG9uZW50LFxyXG4gICAgLi4ubWF0ZXJpYWxNb2R1bGVzXHJcbiAgXVxyXG59KVxyXG5leHBvcnQgY2xhc3MgU2hhcmVkTW9kdWxlIHsgfVxyXG4iLCJpbXBvcnQgeyBNYXRBdXRvY29tcGxldGVNb2R1bGUgfSBmcm9tICdAYW5ndWxhci9tYXRlcmlhbC9hdXRvY29tcGxldGUnO1xyXG5pbXBvcnQgeyBNYXRCYWRnZU1vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL2JhZGdlJztcclxuaW1wb3J0IHsgTWF0Qm90dG9tU2hlZXRNb2R1bGUgfSBmcm9tICdAYW5ndWxhci9tYXRlcmlhbC9ib3R0b20tc2hlZXQnO1xyXG5pbXBvcnQgeyBNYXRCdXR0b25Nb2R1bGUgfSBmcm9tICdAYW5ndWxhci9tYXRlcmlhbC9idXR0b24nO1xyXG5pbXBvcnQgeyBNYXRCdXR0b25Ub2dnbGVNb2R1bGUgfSBmcm9tICdAYW5ndWxhci9tYXRlcmlhbC9idXR0b24tdG9nZ2xlJztcclxuaW1wb3J0IHsgTWF0Q2FyZE1vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL2NhcmQnO1xyXG5pbXBvcnQgeyBNYXRDaGVja2JveE1vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL2NoZWNrYm94JztcclxuaW1wb3J0IHsgTWF0Q2hpcHNNb2R1bGUgfSBmcm9tICdAYW5ndWxhci9tYXRlcmlhbC9jaGlwcyc7XHJcbmltcG9ydCB7IE1hdFN0ZXBwZXJNb2R1bGUgfSBmcm9tICdAYW5ndWxhci9tYXRlcmlhbC9zdGVwcGVyJztcclxuaW1wb3J0IHsgTWF0RGF0ZXBpY2tlck1vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL2RhdGVwaWNrZXInO1xyXG5pbXBvcnQgeyBNYXROYXRpdmVEYXRlTW9kdWxlIH0gZnJvbSAnQGFuZ3VsYXIvbWF0ZXJpYWwvY29yZSc7XHJcbmltcG9ydCB7IE1hdERpYWxvZ01vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL2RpYWxvZyc7XHJcbmltcG9ydCB7IE1hdERpdmlkZXJNb2R1bGUgfSBmcm9tICdAYW5ndWxhci9tYXRlcmlhbC9kaXZpZGVyJztcclxuaW1wb3J0IHsgTWF0RXhwYW5zaW9uTW9kdWxlIH0gZnJvbSAnQGFuZ3VsYXIvbWF0ZXJpYWwvZXhwYW5zaW9uJztcclxuaW1wb3J0IHsgTWF0Rm9ybUZpZWxkTW9kdWxlIH0gZnJvbSAnQGFuZ3VsYXIvbWF0ZXJpYWwvZm9ybS1maWVsZCc7XHJcbmltcG9ydCB7IE1hdEdyaWRMaXN0TW9kdWxlIH0gZnJvbSAnQGFuZ3VsYXIvbWF0ZXJpYWwvZ3JpZC1saXN0JztcclxuaW1wb3J0IHsgTWF0SWNvbk1vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL2ljb24nO1xyXG5pbXBvcnQgeyBNYXRJbnB1dE1vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL2lucHV0JztcclxuaW1wb3J0IHsgTWF0TGlzdE1vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL2xpc3QnO1xyXG5pbXBvcnQgeyBNYXRNZW51TW9kdWxlIH0gZnJvbSAnQGFuZ3VsYXIvbWF0ZXJpYWwvbWVudSc7XHJcbmltcG9ydCB7IE1hdFBhZ2luYXRvck1vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL3BhZ2luYXRvcic7XHJcbmltcG9ydCB7IE1hdFByb2dyZXNzQmFyTW9kdWxlIH0gZnJvbSAnQGFuZ3VsYXIvbWF0ZXJpYWwvcHJvZ3Jlc3MtYmFyJztcclxuaW1wb3J0IHsgTWF0UHJvZ3Jlc3NTcGlubmVyTW9kdWxlIH0gZnJvbSAnQGFuZ3VsYXIvbWF0ZXJpYWwvcHJvZ3Jlc3Mtc3Bpbm5lcic7XHJcbmltcG9ydCB7IE1hdFJhZGlvTW9kdWxlIH0gZnJvbSAnQGFuZ3VsYXIvbWF0ZXJpYWwvcmFkaW8nO1xyXG5pbXBvcnQgeyBNYXRSaXBwbGVNb2R1bGUgfSBmcm9tICdAYW5ndWxhci9tYXRlcmlhbC9jb3JlJztcclxuaW1wb3J0IHsgTWF0U2VsZWN0TW9kdWxlIH0gZnJvbSAnQGFuZ3VsYXIvbWF0ZXJpYWwvc2VsZWN0JztcclxuaW1wb3J0IHsgTWF0U2lkZW5hdk1vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL3NpZGVuYXYnO1xyXG5pbXBvcnQgeyBNYXRTbGlkZXJNb2R1bGUgfSBmcm9tICdAYW5ndWxhci9tYXRlcmlhbC9zbGlkZXInO1xyXG5pbXBvcnQgeyBNYXRTbGlkZVRvZ2dsZU1vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL3NsaWRlLXRvZ2dsZSc7XHJcbmltcG9ydCB7IE1hdFNuYWNrQmFyTW9kdWxlIH0gZnJvbSAnQGFuZ3VsYXIvbWF0ZXJpYWwvc25hY2stYmFyJztcclxuaW1wb3J0IHsgTWF0U29ydE1vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL3NvcnQnO1xyXG5pbXBvcnQgeyBNYXRUYWJsZU1vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL3RhYmxlJztcclxuaW1wb3J0IHsgTWF0VGFic01vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL3RhYnMnO1xyXG5pbXBvcnQgeyBNYXRUb29sYmFyTW9kdWxlIH0gZnJvbSAnQGFuZ3VsYXIvbWF0ZXJpYWwvdG9vbGJhcic7XHJcbmltcG9ydCB7IE1hdFRvb2x0aXBNb2R1bGUgfSBmcm9tICdAYW5ndWxhci9tYXRlcmlhbC90b29sdGlwJztcclxuaW1wb3J0IHsgTWF0VHJlZU1vZHVsZSB9IGZyb20gJ0Bhbmd1bGFyL21hdGVyaWFsL3RyZWUnO1xyXG5cclxuZXhwb3J0IGNvbnN0IG1hdGVyaWFsTW9kdWxlcyA9IFtcclxuICBNYXRBdXRvY29tcGxldGVNb2R1bGUsXHJcbiAgTWF0QmFkZ2VNb2R1bGUsXHJcbiAgTWF0Qm90dG9tU2hlZXRNb2R1bGUsXHJcbiAgTWF0QnV0dG9uTW9kdWxlLFxyXG4gIE1hdEJ1dHRvblRvZ2dsZU1vZHVsZSxcclxuICBNYXRDYXJkTW9kdWxlLFxyXG4gIE1hdENoZWNrYm94TW9kdWxlLFxyXG4gIE1hdENoaXBzTW9kdWxlLFxyXG4gIE1hdFN0ZXBwZXJNb2R1bGUsXHJcbiAgTWF0RGF0ZXBpY2tlck1vZHVsZSxcclxuICBNYXROYXRpdmVEYXRlTW9kdWxlLFxyXG4gIE1hdERpYWxvZ01vZHVsZSxcclxuICBNYXREaXZpZGVyTW9kdWxlLFxyXG4gIE1hdEV4cGFuc2lvbk1vZHVsZSxcclxuICBNYXRGb3JtRmllbGRNb2R1bGUsXHJcbiAgTWF0R3JpZExpc3RNb2R1bGUsXHJcbiAgTWF0SWNvbk1vZHVsZSxcclxuICBNYXRJbnB1dE1vZHVsZSxcclxuICBNYXRMaXN0TW9kdWxlLFxyXG4gIE1hdE1lbnVNb2R1bGUsXHJcbiAgTWF0UGFnaW5hdG9yTW9kdWxlLFxyXG4gIE1hdFByb2dyZXNzQmFyTW9kdWxlLFxyXG4gIE1hdFByb2dyZXNzU3Bpbm5lck1vZHVsZSxcclxuICBNYXRSYWRpb01vZHVsZSxcclxuICBNYXRSaXBwbGVNb2R1bGUsXHJcbiAgTWF0U2VsZWN0TW9kdWxlLFxyXG4gIE1hdFNpZGVuYXZNb2R1bGUsXHJcbiAgTWF0U2xpZGVyTW9kdWxlLFxyXG4gIE1hdFNsaWRlVG9nZ2xlTW9kdWxlLFxyXG4gIE1hdFNuYWNrQmFyTW9kdWxlLFxyXG4gIE1hdFNvcnRNb2R1bGUsXHJcbiAgTWF0VGFibGVNb2R1bGUsXHJcbiAgTWF0VGFic01vZHVsZSxcclxuICBNYXRUb29sYmFyTW9kdWxlLFxyXG4gIE1hdFRvb2x0aXBNb2R1bGUsXHJcbiAgTWF0VHJlZU1vZHVsZSxcclxuICBNYXRQcm9ncmVzc1NwaW5uZXJNb2R1bGVcclxuXTtcclxuIiwiLy8gc3JjL2FwcC9tb2R1bGVzL3NoYXJlZC9zZXJ2aWNlcy9kaWFsb2ctaGVscGVyLnNlcnZpY2UudHNcclxuXHJcbmltcG9ydCB7IEluamVjdGFibGUgfSBmcm9tICdAYW5ndWxhci9jb3JlJztcclxuaW1wb3J0IHsgTWF0RGlhbG9nIH0gZnJvbSAnQGFuZ3VsYXIvbWF0ZXJpYWwvZGlhbG9nJztcclxuaW1wb3J0IHsgT2JzZXJ2YWJsZSB9IGZyb20gJ3J4anMnO1xyXG5pbXBvcnQgeyBUcmFuc2xhdGVTZXJ2aWNlIH0gZnJvbSAnQG5neC10cmFuc2xhdGUvY29yZSc7XHJcbmltcG9ydCB7IERpYWxvZ0NvbmZpZywgRGlhbG9nVHlwZSwgRGlhbG9nQnV0dG9uLCBEaWFsb2dSZXN1bHQgfSBmcm9tICcuLi9tb2RlbHMvZGlhbG9nLWNvbmZpZy5tb2RlbCc7XHJcbmltcG9ydCB7Rml0Q29uZmlybURpYWxvZ0NvbXBvbmVudH0gZnJvbSAnLi4vY29tcG9uZW50cy9maXQtY29uZmlybS1kaWFsb2cvZml0LWNvbmZpcm0tZGlhbG9nLmNvbXBvbmVudCc7XHJcblxyXG5ASW5qZWN0YWJsZSh7XHJcbiAgcHJvdmlkZWRJbjogJ3Jvb3QnXHJcbn0pXHJcbmV4cG9ydCBjbGFzcyBEaWFsb2dIZWxwZXJTZXJ2aWNlIHtcclxuICBjb25zdHJ1Y3RvcihcclxuICAgIHByaXZhdGUgZGlhbG9nOiBNYXREaWFsb2csXHJcbiAgICBwcml2YXRlIHRyYW5zbGF0ZTogVHJhbnNsYXRlU2VydmljZVxyXG4gICkge31cclxuXHJcbiAgLyoqXHJcbiAgICogT3BlbnMgYSBjdXN0b20gZGlhbG9nIHdpdGggZnVsbCBjb25maWd1cmF0aW9uXHJcbiAgICovXHJcbiAgb3Blbihjb25maWc6IERpYWxvZ0NvbmZpZyk6IE9ic2VydmFibGU8RGlhbG9nUmVzdWx0IHwgdW5kZWZpbmVkPiB7XHJcbiAgICBjb25zdCBkaWFsb2dSZWYgPSB0aGlzLmRpYWxvZy5vcGVuKEZpdENvbmZpcm1EaWFsb2dDb21wb25lbnQsIHtcclxuICAgICAgd2lkdGg6IGNvbmZpZy53aWR0aCB8fCAnNDUwcHgnLFxyXG4gICAgICBkaXNhYmxlQ2xvc2U6IGNvbmZpZy5kaXNhYmxlQ2xvc2UgfHwgZmFsc2UsXHJcbiAgICAgIGRhdGE6IGNvbmZpZyxcclxuICAgICAgcGFuZWxDbGFzczogJ2N1c3RvbS1kaWFsb2ctY29udGFpbmVyJ1xyXG4gICAgfSk7XHJcblxyXG4gICAgcmV0dXJuIGRpYWxvZ1JlZi5hZnRlckNsb3NlZCgpO1xyXG4gIH1cclxuXHJcbiAgLyoqXHJcbiAgICogU2hvd3MgYSBzaW1wbGUgaW5mbyBkaWFsb2cgd2l0aCBPSyBidXR0b25cclxuICAgKi9cclxuICBzaG93SW5mbyh0aXRsZUtleTogc3RyaW5nLCBtZXNzYWdlS2V5OiBzdHJpbmcsIHBhcmFtcz86IGFueSwgaWNvbj86IHN0cmluZyk6IE9ic2VydmFibGU8RGlhbG9nUmVzdWx0IHwgdW5kZWZpbmVkPiB7XHJcbiAgICByZXR1cm4gdGhpcy5vcGVuKHtcclxuICAgICAgdHlwZTogRGlhbG9nVHlwZS5JTkZPLFxyXG4gICAgICB0aXRsZUtleSxcclxuICAgICAgbWVzc2FnZUtleSxcclxuICAgICAgdGl0bGVQYXJhbXM6IHBhcmFtcyxcclxuICAgICAgbWVzc2FnZVBhcmFtczogcGFyYW1zLFxyXG4gICAgICBpY29uLFxyXG4gICAgICBidXR0b25zOiBbXHJcbiAgICAgICAgeyB0eXBlOiBEaWFsb2dCdXR0b24uT0ssIGNvbG9yOiAncHJpbWFyeScgfVxyXG4gICAgICBdXHJcbiAgICB9KTtcclxuICB9XHJcblxyXG4gIC8qKlxyXG4gICAqIFNob3dzIGEgc3VjY2VzcyBkaWFsb2cgd2l0aCBPSyBidXR0b25cclxuICAgKi9cclxuICBzaG93U3VjY2Vzcyh0aXRsZUtleTogc3RyaW5nLCBtZXNzYWdlS2V5OiBzdHJpbmcsIHBhcmFtcz86IGFueSwgaWNvbj86IHN0cmluZyk6IE9ic2VydmFibGU8RGlhbG9nUmVzdWx0IHwgdW5kZWZpbmVkPiB7XHJcbiAgICByZXR1cm4gdGhpcy5vcGVuKHtcclxuICAgICAgdHlwZTogRGlhbG9nVHlwZS5TVUNDRVNTLFxyXG4gICAgICB0aXRsZUtleSxcclxuICAgICAgbWVzc2FnZUtleSxcclxuICAgICAgdGl0bGVQYXJhbXM6IHBhcmFtcyxcclxuICAgICAgbWVzc2FnZVBhcmFtczogcGFyYW1zLFxyXG4gICAgICBpY29uLFxyXG4gICAgICBidXR0b25zOiBbXHJcbiAgICAgICAgeyB0eXBlOiBEaWFsb2dCdXR0b24uT0ssIGNvbG9yOiAncHJpbWFyeScgfVxyXG4gICAgICBdXHJcbiAgICB9KTtcclxuICB9XHJcblxyXG4gIC8qKlxyXG4gICAqIFNob3dzIGFuIGVycm9yIGRpYWxvZyB3aXRoIE9LIGJ1dHRvblxyXG4gICAqL1xyXG4gIHNob3dFcnJvcih0aXRsZUtleTogc3RyaW5nLCBtZXNzYWdlS2V5OiBzdHJpbmcsIHBhcmFtcz86IGFueSwgaWNvbj86IHN0cmluZyk6IE9ic2VydmFibGU8RGlhbG9nUmVzdWx0IHwgdW5kZWZpbmVkPiB7XHJcbiAgICByZXR1cm4gdGhpcy5vcGVuKHtcclxuICAgICAgdHlwZTogRGlhbG9nVHlwZS5FUlJPUixcclxuICAgICAgdGl0bGVLZXksXHJcbiAgICAgIG1lc3NhZ2VLZXksXHJcbiAgICAgIHRpdGxlUGFyYW1zOiBwYXJhbXMsXHJcbiAgICAgIG1lc3NhZ2VQYXJhbXM6IHBhcmFtcyxcclxuICAgICAgaWNvbixcclxuICAgICAgYnV0dG9uczogW1xyXG4gICAgICAgIHsgdHlwZTogRGlhbG9nQnV0dG9uLk9LLCBjb2xvcjogJ3dhcm4nIH1cclxuICAgICAgXVxyXG4gICAgfSk7XHJcbiAgfVxyXG5cclxuICAvKipcclxuICAgKiBTaG93cyBhIHdhcm5pbmcgZGlhbG9nIHdpdGggT0sgYnV0dG9uXHJcbiAgICovXHJcbiAgc2hvd1dhcm5pbmcodGl0bGVLZXk6IHN0cmluZywgbWVzc2FnZUtleTogc3RyaW5nLCBwYXJhbXM/OiBhbnksIGljb24/OiBzdHJpbmcpOiBPYnNlcnZhYmxlPERpYWxvZ1Jlc3VsdCB8IHVuZGVmaW5lZD4ge1xyXG4gICAgcmV0dXJuIHRoaXMub3Blbih7XHJcbiAgICAgIHR5cGU6IERpYWxvZ1R5cGUuV0FSTklORyxcclxuICAgICAgdGl0bGVLZXksXHJcbiAgICAgIG1lc3NhZ2VLZXksXHJcbiAgICAgIHRpdGxlUGFyYW1zOiBwYXJhbXMsXHJcbiAgICAgIG1lc3NhZ2VQYXJhbXM6IHBhcmFtcyxcclxuICAgICAgaWNvbixcclxuICAgICAgYnV0dG9uczogW1xyXG4gICAgICAgIHsgdHlwZTogRGlhbG9nQnV0dG9uLk9LLCBjb2xvcjogJ3ByaW1hcnknIH1cclxuICAgICAgXVxyXG4gICAgfSk7XHJcbiAgfVxyXG5cclxuICAvKipcclxuICAgKiBTaG93cyBhIGNvbmZpcm1hdGlvbiBkaWFsb2cgd2l0aCBZZXMvTm8gYnV0dG9uc1xyXG4gICAqL1xyXG4gIGNvbmZpcm0odGl0bGVLZXk6IHN0cmluZywgbWVzc2FnZUtleTogc3RyaW5nLCBwYXJhbXM/OiBhbnksIGljb24/OiBzdHJpbmcpOiBPYnNlcnZhYmxlPERpYWxvZ1Jlc3VsdCB8IHVuZGVmaW5lZD4ge1xyXG4gICAgcmV0dXJuIHRoaXMub3Blbih7XHJcbiAgICAgIHR5cGU6IERpYWxvZ1R5cGUuUVVFU1RJT04sXHJcbiAgICAgIHRpdGxlS2V5LFxyXG4gICAgICBtZXNzYWdlS2V5LFxyXG4gICAgICB0aXRsZVBhcmFtczogcGFyYW1zLFxyXG4gICAgICBtZXNzYWdlUGFyYW1zOiBwYXJhbXMsXHJcbiAgICAgIGljb24sXHJcbiAgICAgIGJ1dHRvbnM6IFtcclxuICAgICAgICB7IHR5cGU6IERpYWxvZ0J1dHRvbi5OTyB9LFxyXG4gICAgICAgIHsgdHlwZTogRGlhbG9nQnV0dG9uLllFUywgY29sb3I6ICdwcmltYXJ5JyB9XHJcbiAgICAgIF1cclxuICAgIH0pO1xyXG4gIH1cclxuXHJcbiAgLyoqXHJcbiAgICogU2hvd3MgYSBjb25maXJtYXRpb24gZGlhbG9nIHdpdGggT0svQ2FuY2VsIGJ1dHRvbnNcclxuICAgKi9cclxuICBjb25maXJtT2tDYW5jZWwodGl0bGVLZXk6IHN0cmluZywgbWVzc2FnZUtleTogc3RyaW5nLCBwYXJhbXM/OiBhbnksIGljb24/OiBzdHJpbmcpOiBPYnNlcnZhYmxlPERpYWxvZ1Jlc3VsdCB8IHVuZGVmaW5lZD4ge1xyXG4gICAgcmV0dXJuIHRoaXMub3Blbih7XHJcbiAgICAgIHR5cGU6IERpYWxvZ1R5cGUuUVVFU1RJT04sXHJcbiAgICAgIHRpdGxlS2V5LFxyXG4gICAgICBtZXNzYWdlS2V5LFxyXG4gICAgICB0aXRsZVBhcmFtczogcGFyYW1zLFxyXG4gICAgICBtZXNzYWdlUGFyYW1zOiBwYXJhbXMsXHJcbiAgICAgIGljb24sXHJcbiAgICAgIGJ1dHRvbnM6IFtcclxuICAgICAgICB7IHR5cGU6IERpYWxvZ0J1dHRvbi5DQU5DRUwgfSxcclxuICAgICAgICB7IHR5cGU6IERpYWxvZ0J1dHRvbi5PSywgY29sb3I6ICdwcmltYXJ5JyB9XHJcbiAgICAgIF1cclxuICAgIH0pO1xyXG4gIH1cclxuXHJcbiAgLyoqXHJcbiAgICogU2hvd3MgYSBkZWxldGUgY29uZmlybWF0aW9uIGRpYWxvZ1xyXG4gICAqL1xyXG4gIGNvbmZpcm1EZWxldGUoaXRlbU5hbWU6IHN0cmluZywgbWVzc2FnZUtleT86IHN0cmluZyk6IE9ic2VydmFibGU8RGlhbG9nUmVzdWx0IHwgdW5kZWZpbmVkPiB7XHJcbiAgICByZXR1cm4gdGhpcy5vcGVuKHtcclxuICAgICAgdHlwZTogRGlhbG9nVHlwZS5XQVJOSU5HLFxyXG4gICAgICB0aXRsZUtleTogJ0RJQUxPR1MuVElUTEVTLkNPTkZJUk1fREVMRVRFJyxcclxuICAgICAgbWVzc2FnZUtleTogbWVzc2FnZUtleSB8fCAnRElBTE9HUy5NRVNTQUdFUy5ERUxFVEVfQ09ORklSTScsXHJcbiAgICAgIG1lc3NhZ2VQYXJhbXM6IHsgbmFtZTogaXRlbU5hbWUgfSxcclxuICAgICAgaWNvbjogJ2RlbGV0ZV9mb3JldmVyJyxcclxuICAgICAgYnV0dG9uczogW1xyXG4gICAgICAgIHsgdHlwZTogRGlhbG9nQnV0dG9uLkNBTkNFTCB9LFxyXG4gICAgICAgIHsgdHlwZTogRGlhbG9nQnV0dG9uLkRFTEVURSwgY29sb3I6ICd3YXJuJyB9XHJcbiAgICAgIF1cclxuICAgIH0pO1xyXG4gIH1cclxuXHJcbiAgLyoqXHJcbiAgICogU2hvd3MgdW5zYXZlZCBjaGFuZ2VzIGNvbmZpcm1hdGlvblxyXG4gICAqL1xyXG4gIGNvbmZpcm1VbnNhdmVkQ2hhbmdlcygpOiBPYnNlcnZhYmxlPERpYWxvZ1Jlc3VsdCB8IHVuZGVmaW5lZD4ge1xyXG4gICAgcmV0dXJuIHRoaXMub3Blbih7XHJcbiAgICAgIHR5cGU6IERpYWxvZ1R5cGUuV0FSTklORyxcclxuICAgICAgdGl0bGVLZXk6ICdESUFMT0dTLlRJVExFUy5VTlNBVkVEX0NIQU5HRVMnLFxyXG4gICAgICBtZXNzYWdlS2V5OiAnRElBTE9HUy5NRVNTQUdFUy5VTlNBVkVEX0NIQU5HRVMnLFxyXG4gICAgICBpY29uOiAnd2FybmluZycsXHJcbiAgICAgIGJ1dHRvbnM6IFtcclxuICAgICAgICB7IHR5cGU6IERpYWxvZ0J1dHRvbi5OTyB9LFxyXG4gICAgICAgIHsgdHlwZTogRGlhbG9nQnV0dG9uLllFUywgY29sb3I6ICdwcmltYXJ5JyB9XHJcbiAgICAgIF1cclxuICAgIH0pO1xyXG4gIH1cclxuXHJcbiAgLyoqXHJcbiAgICogU2hvd3MgYSBjdXN0b20gZGlhbG9nIHdpdGggY3VzdG9tIGJ1dHRvbnNcclxuICAgKi9cclxuICBzaG93Q3VzdG9tKGNvbmZpZzogRGlhbG9nQ29uZmlnKTogT2JzZXJ2YWJsZTxEaWFsb2dSZXN1bHQgfCB1bmRlZmluZWQ+IHtcclxuICAgIHJldHVybiB0aGlzLm9wZW4oY29uZmlnKTtcclxuICB9XHJcblxyXG4gIC8vIENvbnZlbmllbmNlIG1ldGhvZHMgZm9yIGNvbW1vbiBzY2VuYXJpb3NcclxuXHJcbiAgLyoqXHJcbiAgICogUHJvZHVjdCBDYXRlZ29yeSBzcGVjaWZpYyBkaWFsb2dzXHJcbiAgICovXHJcbiAgcHJvZHVjdENhdGVnb3J5ID0ge1xyXG4gICAgY29uZmlybURlbGV0ZTogKGNhdGVnb3J5TmFtZTogc3RyaW5nKSA9PiB7XHJcbiAgICAgIHJldHVybiB0aGlzLmNvbmZpcm1EZWxldGUoXHJcbiAgICAgICAgY2F0ZWdvcnlOYW1lLFxyXG4gICAgICAgICdQUk9EVUNUX0NBVEVHT1JJRVMuRElBTE9HUy5ERUxFVEVfTUVTU0FHRSdcclxuICAgICAgKTtcclxuICAgIH0sXHJcblxyXG4gICAgc2hvd0NyZWF0ZVN1Y2Nlc3M6ICgpID0+IHtcclxuICAgICAgcmV0dXJuIHRoaXMuc2hvd1N1Y2Nlc3MoXHJcbiAgICAgICAgJ0RJQUxPR1MuVElUTEVTLlNVQ0NFU1MnLFxyXG4gICAgICAgICdQUk9EVUNUX0NBVEVHT1JJRVMuRElBTE9HUy5TVUNDRVNTX0NSRUFURSdcclxuICAgICAgKTtcclxuICAgIH0sXHJcblxyXG4gICAgc2hvd1VwZGF0ZVN1Y2Nlc3M6ICgpID0+IHtcclxuICAgICAgcmV0dXJuIHRoaXMuc2hvd1N1Y2Nlc3MoXHJcbiAgICAgICAgJ0RJQUxPR1MuVElUTEVTLlNVQ0NFU1MnLFxyXG4gICAgICAgICdQUk9EVUNUX0NBVEVHT1JJRVMuRElBTE9HUy5TVUNDRVNTX1VQREFURSdcclxuICAgICAgKTtcclxuICAgIH0sXHJcblxyXG4gICAgc2hvd0RlbGV0ZVN1Y2Nlc3M6ICgpID0+IHtcclxuICAgICAgcmV0dXJuIHRoaXMuc2hvd1N1Y2Nlc3MoXHJcbiAgICAgICAgJ0RJQUxPR1MuVElUTEVTLlNVQ0NFU1MnLFxyXG4gICAgICAgICdQUk9EVUNUX0NBVEVHT1JJRVMuRElBTE9HUy5TVUNDRVNTX0RFTEVURSdcclxuICAgICAgKTtcclxuICAgIH0sXHJcblxyXG4gICAgc2hvd0NyZWF0ZUVycm9yOiAoKSA9PiB7XHJcbiAgICAgIHJldHVybiB0aGlzLnNob3dFcnJvcihcclxuICAgICAgICAnRElBTE9HUy5USVRMRVMuRVJST1InLFxyXG4gICAgICAgICdQUk9EVUNUX0NBVEVHT1JJRVMuRElBTE9HUy5FUlJPUl9DUkVBVEUnXHJcbiAgICAgICk7XHJcbiAgICB9LFxyXG5cclxuICAgIHNob3dVcGRhdGVFcnJvcjogKCkgPT4ge1xyXG4gICAgICByZXR1cm4gdGhpcy5zaG93RXJyb3IoXHJcbiAgICAgICAgJ0RJQUxPR1MuVElUTEVTLkVSUk9SJyxcclxuICAgICAgICAnUFJPRFVDVF9DQVRFR09SSUVTLkRJQUxPR1MuRVJST1JfVVBEQVRFJ1xyXG4gICAgICApO1xyXG4gICAgfSxcclxuXHJcbiAgICBzaG93RGVsZXRlRXJyb3I6ICgpID0+IHtcclxuICAgICAgcmV0dXJuIHRoaXMuc2hvd0Vycm9yKFxyXG4gICAgICAgICdESUFMT0dTLlRJVExFUy5FUlJPUicsXHJcbiAgICAgICAgJ1BST0RVQ1RfQ0FURUdPUklFUy5ESUFMT0dTLkVSUk9SX0RFTEVURSdcclxuICAgICAgKTtcclxuICAgIH1cclxuICB9O1xyXG5cclxuICAvKipcclxuICAgKiBQcm9kdWN0IHNwZWNpZmljIGRpYWxvZ3NcclxuICAgKi9cclxuICBwcm9kdWN0ID0ge1xyXG4gICAgY29uZmlybURlbGV0ZTogKHByb2R1Y3ROYW1lOiBzdHJpbmcpID0+IHtcclxuICAgICAgcmV0dXJuIHRoaXMuY29uZmlybURlbGV0ZShcclxuICAgICAgICBwcm9kdWN0TmFtZSxcclxuICAgICAgICAnUFJPRFVDVFMuRElBTE9HUy5ERUxFVEVfTUVTU0FHRSdcclxuICAgICAgKTtcclxuICAgIH0sXHJcblxyXG4gICAgY29uZmlybUNhbmNlbDogKCkgPT4ge1xyXG4gICAgICByZXR1cm4gdGhpcy5jb25maXJtKFxyXG4gICAgICAgICdQUk9EVUNUUy5ESUFMT0dTLlVOU0FWRURfQ0hBTkdFUycsXHJcbiAgICAgICAgJ1BST0RVQ1RTLkRJQUxPR1MuQ09ORklSTV9DQU5DRUwnXHJcbiAgICAgICk7XHJcbiAgICB9LFxyXG5cclxuICAgIHNob3dDcmVhdGVTdWNjZXNzOiAoKSA9PiB7XHJcbiAgICAgIHJldHVybiB0aGlzLnNob3dTdWNjZXNzKFxyXG4gICAgICAgICdESUFMT0dTLlRJVExFUy5TVUNDRVNTJyxcclxuICAgICAgICAnUFJPRFVDVFMuRElBTE9HUy5TVUNDRVNTX0NSRUFURSdcclxuICAgICAgKTtcclxuICAgIH0sXHJcblxyXG4gICAgc2hvd1VwZGF0ZVN1Y2Nlc3M6ICgpID0+IHtcclxuICAgICAgcmV0dXJuIHRoaXMuc2hvd1N1Y2Nlc3MoXHJcbiAgICAgICAgJ0RJQUxPR1MuVElUTEVTLlNVQ0NFU1MnLFxyXG4gICAgICAgICdQUk9EVUNUUy5ESUFMT0dTLlNVQ0NFU1NfVVBEQVRFJ1xyXG4gICAgICApO1xyXG4gICAgfSxcclxuXHJcbiAgICBzaG93RGVsZXRlU3VjY2VzczogKCkgPT4ge1xyXG4gICAgICByZXR1cm4gdGhpcy5zaG93U3VjY2VzcyhcclxuICAgICAgICAnRElBTE9HUy5USVRMRVMuU1VDQ0VTUycsXHJcbiAgICAgICAgJ1BST0RVQ1RTLkRJQUxPR1MuU1VDQ0VTU19ERUxFVEUnXHJcbiAgICAgICk7XHJcbiAgICB9LFxyXG5cclxuICAgIHNob3dDcmVhdGVFcnJvcjogKCkgPT4ge1xyXG4gICAgICByZXR1cm4gdGhpcy5zaG93RXJyb3IoXHJcbiAgICAgICAgJ0RJQUxPR1MuVElUTEVTLkVSUk9SJyxcclxuICAgICAgICAnUFJPRFVDVFMuRElBTE9HUy5FUlJPUl9DUkVBVEUnXHJcbiAgICAgICk7XHJcbiAgICB9LFxyXG5cclxuICAgIHNob3dVcGRhdGVFcnJvcjogKCkgPT4ge1xyXG4gICAgICByZXR1cm4gdGhpcy5zaG93RXJyb3IoXHJcbiAgICAgICAgJ0RJQUxPR1MuVElUTEVTLkVSUk9SJyxcclxuICAgICAgICAnUFJPRFVDVFMuRElBTE9HUy5FUlJPUl9VUERBVEUnXHJcbiAgICAgICk7XHJcbiAgICB9LFxyXG5cclxuICAgIHNob3dEZWxldGVFcnJvcjogKCkgPT4ge1xyXG4gICAgICByZXR1cm4gdGhpcy5zaG93RXJyb3IoXHJcbiAgICAgICAgJ0RJQUxPR1MuVElUTEVTLkVSUk9SJyxcclxuICAgICAgICAnUFJPRFVDVFMuRElBTE9HUy5FUlJPUl9ERUxFVEUnXHJcbiAgICAgICk7XHJcbiAgICB9XHJcbiAgfTtcclxufVxyXG4iXSwibWFwcGluZ3MiOiI7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7QUFBQTs7OztTQUFTLFdBQVcsY0FBYzs7O0FFQWxDLFNBQVMsa0JBQWtCO0FBQzNCLFNBQVMsdUJBQXVCOztBQWtCMUIsSUFBTyxvQkFBUCxNQUFPLG1CQUFpQjs7Ozs7RUFLcEIsaUJBQWlCOzs7OztFQU1qQixpQkFBaUIsSUFBSSxnQkFBeUIsS0FBSzs7Ozs7RUFNcEQsV0FBVyxLQUFLLGVBQWUsYUFBWTs7Ozs7OztFQVFsRCxPQUFJO0FBQ0YsU0FBSztBQUVMLFFBQUksS0FBSyxtQkFBbUIsR0FBRztBQUc3QixXQUFLLGVBQWUsS0FBSyxJQUFJO0lBQy9CO0VBQ0Y7Ozs7Ozs7RUFRQSxPQUFJO0FBQ0YsU0FBSztBQUVMLFFBQUksS0FBSyxrQkFBa0IsR0FBRztBQUU1QixXQUFLLGlCQUFpQjtBQUN0QixXQUFLLGVBQWUsS0FBSyxLQUFLO0lBQ2hDO0VBQ0Y7Ozs7Ozs7RUFRQSxZQUFTO0FBQ1AsU0FBSyxpQkFBaUI7QUFDdEIsU0FBSyxlQUFlLEtBQUssS0FBSztFQUNoQzs7Ozs7O0VBT0EsWUFBUztBQUNQLFdBQU8sS0FBSyxlQUFlO0VBQzdCOzs7Ozs7O0VBUUEseUJBQXNCO0FBQ3BCLFdBQU8sS0FBSztFQUNkOztxQ0EvRVcsb0JBQWlCO0VBQUE7K0VBQWpCLG9CQUFpQixTQUFqQixtQkFBaUIsV0FBQSxZQUZoQixPQUFNLENBQUE7OzsrRUFFUCxtQkFBaUIsQ0FBQTtVQUg3QjtXQUFXO01BQ1YsWUFBWTtLQUNiOzs7Ozs7OztBRGxCRCxJQUFBLDZCQUFBLEdBQUEsT0FBQSxDQUFBO0FBQ0UsSUFBQSx3QkFBQSxHQUFBLE9BQUEsQ0FBQTtBQUNGLElBQUEsMkJBQUE7OztBRE9NLElBQU8seUJBQVAsTUFBTyx3QkFBc0I7Ozs7O0VBS3ZCLGFBQWEsT0FBTyxpQkFBaUI7O3FDQUxwQyx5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RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBRHpCO0VBRUE7RUFDQTtBQUF5QixHQUFBLENBQUEsZ0JBQUEsb0JBQUEsb0JBQUEsZUFBQSxnQkFBQSxrQkFBQSxrQkFBQSxvQkFBQSxtQkFBQSxlQUFBLHFCQUFBLHFCQUFBLG1CQU16QkMsY0FBYSxDQUFBO2tDQVBiLHdCQUFzQjtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBRnRCO0VBQ0E7RUFFQTtBQUF5QixHQUFBLENBQUEsZ0JBQUEsb0JBQUEsb0JBQUEsZUFBQSxnQkFBQSxrQkFBQSxrQkFBQSxvQkFBQSxtQkFBQSxlQUFBLHFCQUFBLHFCQUFBLG1CQU16QkEsY0FBYSxDQUFBO2tDQU5iLDJCQUF5QjtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBQUE7RUFBQTtFQUFBO0VBSHpCO0VBQ0E7RUFDQTtBQUFzQixHQUFBLENBQUEsZ0JBQUEsb0JBQUEsb0JBQUEsZUFBQSxnQkFBQSxrQkFBQSxrQkFBQSxvQkFBQSxtQkFBQSxlQUFBLHFCQUFBLHFCQUFBLG1CQU90QkEsY0FBYSxDQUFBOyIsIm5hbWVzIjpbImkwIiwiQ29tcG9uZW50IiwiaTAiLCJDb21wb25lbnQiLCJJbnB1dCIsIkNvbXBvbmVudCIsIkRpYWxvZ1R5cGUiLCJEaWFsb2dCdXR0b24iLCJDb21wb25lbnQiLCJpMCIsIkNvbXBvbmVudCIsIklucHV0IiwiaTAiLCJpMSIsImkyIiwiaTEyIiwiaTIyIiwiVHJhbnNsYXRlUGlwZSIsIkluamVjdGFibGUiLCJJbmplY3RhYmxlIiwiVHJhbnNsYXRlUGlwZSIsIlRyYW5zbGF0ZVBpcGUiXX0=
