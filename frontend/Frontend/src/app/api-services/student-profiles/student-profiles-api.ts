@@ -1,5 +1,6 @@
-import { Injectable } from '@angular/core';
+import { inject, Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
+import { Observable } from 'rxjs';
 import { environment } from '../../../environments/environment';
 
 export interface CreateStudentProfileCommand {
@@ -13,9 +14,12 @@ export interface CreateStudentProfileCommand {
 
 export interface StudentProfileDto {
     id: number;
+    userId: number;
     firstName: string;
     lastName: string;
-    // add other properties if needed for response
+    birthDate?: string;
+    faculty?: string;
+    cityId?: number;
 }
 
 @Injectable({
@@ -23,10 +27,21 @@ export interface StudentProfileDto {
 })
 export class StudentProfilesApi {
     private baseUrl = `${environment.apiUrl}/StudentProfiles`;
+    private http = inject(HttpClient);
 
-    constructor(private http: HttpClient) { }
+    list(): Observable<StudentProfileDto[]> {
+        return this.http.get<StudentProfileDto[]>(this.baseUrl);
+    }
 
-    create(command: CreateStudentProfileCommand) {
+    getById(id: number): Observable<StudentProfileDto> {
+        return this.http.get<StudentProfileDto>(`${this.baseUrl}/${id}`);
+    }
+
+    create(command: CreateStudentProfileCommand): Observable<StudentProfileDto> {
         return this.http.post<StudentProfileDto>(this.baseUrl, command);
+    }
+
+    delete(id: number): Observable<void> {
+        return this.http.delete<void>(`${this.baseUrl}/${id}`);
     }
 }

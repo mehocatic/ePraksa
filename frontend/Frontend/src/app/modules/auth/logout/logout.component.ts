@@ -24,11 +24,12 @@ export class LogoutComponent implements OnInit {
   countdownSeconds = 2;
 
   ngOnInit(): void {
-    // Call logout (handles API call + clears state)
-    this.auth.logout().subscribe({
-      next: () => this.startCountdown(),
-      error: () => this.startCountdown() // Even if API fails, clear local state
-    });
+    setTimeout(() => {
+      this.auth.logout().subscribe({
+        next: () => this.startCountdown(),
+        error: () => this.startCountdown()
+      });
+    }, 1000);
   }
 
   private startCountdown(): void {
@@ -37,7 +38,7 @@ export class LogoutComponent implements OnInit {
 
       if (this.countdownSeconds <= 0) {
         clearInterval(intervalId);
-        this.router.navigate(['/login']);
+        this.router.navigate(['/']); // Redirection to home page instead of /login for a better landing experience
       }
     }, 1000);
   }
