@@ -13,7 +13,7 @@
           <div class="user-role">
             @if (auth.isAdmin()) {
             <mat-chip class="role-chip admin">
-              <mat-icon>admin_panel_settings</mat-icon>
+              <!-- <mat-icon>admin_panel_settings</mat-icon> -->
               {{ 'ADMIN_PANEL.ROLES.ADMIN' | translate }}
             </mat-chip>
             }
@@ -43,33 +43,25 @@
       </div>
     </div>
 
-    <!-- NAVIGATION MENU -->
+    <!-- ePRAKSA MANAGEMENT SECTION -->
     <mat-nav-list>
-      <!-- CATALOG SECTION -->
       <div class="nav-section-title">
-        {{ 'ADMIN_PANEL.MENU.CATALOG' | translate }}
+        {{ 'ADMIN_PANEL.MENU.EPRAKSA_SECTION' | translate }}
       </div>
 
-      <a mat-list-item routerLink="/admin/product-categories" routerLinkActive="active">
-        <mat-icon matListItemIcon>category</mat-icon>
-        <span matListItemTitle>{{ 'ADMIN_PANEL.MENU.CATEGORIES' | translate }}</span>
+      <a mat-list-item routerLink="/admin/internships" routerLinkActive="active">
+        <mat-icon matListItemIcon>work</mat-icon>
+        <span matListItemTitle>{{ 'ADMIN_PANEL.MENU.INTERNSHIPS' | translate }}</span>
       </a>
 
-      <a mat-list-item routerLink="/admin/products" routerLinkActive="active">
-        <mat-icon matListItemIcon>inventory_2</mat-icon>
-        <span matListItemTitle>{{ 'ADMIN_PANEL.MENU.PRODUCTS' | translate }}</span>
+      <a mat-list-item routerLink="/admin/student-profiles" routerLinkActive="active">
+        <mat-icon matListItemIcon>school</mat-icon>
+        <span matListItemTitle>{{ 'ADMIN_PANEL.MENU.STUDENTS' | translate }}</span>
       </a>
 
-      <mat-divider></mat-divider>
-
-      <!-- ORDERS SECTION -->
-      <div class="nav-section-title">
-        {{ 'ADMIN_PANEL.MENU.ORDERS_SECTION' | translate }}
-      </div>
-
-      <a mat-list-item routerLink="/admin/orders" routerLinkActive="active">
-        <mat-icon matListItemIcon>shopping_cart</mat-icon>
-        <span matListItemTitle>{{ 'ADMIN_PANEL.MENU.ORDERS' | translate }}</span>
+      <a mat-list-item routerLink="/admin/company-profiles" routerLinkActive="active">
+        <mat-icon matListItemIcon>business</mat-icon>
+        <span matListItemTitle>{{ 'ADMIN_PANEL.MENU.COMPANIES' | translate }}</span>
       </a>
 
       <mat-divider></mat-divider>

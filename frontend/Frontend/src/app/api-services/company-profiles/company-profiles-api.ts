@@ -1,5 +1,6 @@
-import { Injectable } from '@angular/core';
+import { inject, Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
+import { Observable } from 'rxjs';
 import { environment } from '../../../environments/environment';
 
 export interface CreateCompanyProfileCommand {
@@ -15,6 +16,10 @@ export interface CompanyProfileDto {
     name: string;
     description?: string;
     website?: string;
+    cityId?: number;
+    cityName?: string;
+    userId: number;
+    userEmail: string;
 }
 
 @Injectable({
@@ -22,10 +27,21 @@ export interface CompanyProfileDto {
 })
 export class CompanyProfilesApi {
     private baseUrl = `${environment.apiUrl}/CompanyProfiles`;
+    private http = inject(HttpClient);
 
-    constructor(private http: HttpClient) { }
+    list(): Observable<CompanyProfileDto[]> {
+        return this.http.get<CompanyProfileDto[]>(this.baseUrl);
+    }
 
-    create(command: CreateCompanyProfileCommand) {
+    getById(id: number): Observable<CompanyProfileDto> {
+        return this.http.get<CompanyProfileDto>(`${this.baseUrl}/${id}`);
+    }
+
+    create(command: CreateCompanyProfileCommand): Observable<CompanyProfileDto> {
         return this.http.post<CompanyProfileDto>(this.baseUrl, command);
+    }
+
+    delete(id: number): Observable<void> {
+        return this.http.delete<void>(`${this.baseUrl}/${id}`);
     }
 }
