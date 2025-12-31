@@ -1,0 +1,459 @@
+import { injectQuery as __vite__injectQuery } from "/@vite/client";import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/main.js");import {
+  CurrentUserService
+} from "/chunk-TH3ZRM3W.js";
+import {
+  AuthFacadeService
+} from "/chunk-LUEF23MV.js";
+import {
+  FitLoadingBarComponent,
+  FitPaginatorBarComponent,
+  FitTableSkeletonComponent,
+  LoadingBarService,
+  SharedModule,
+  __spreadValues,
+  fit_loading_bar_component_exports,
+  fit_paginator_bar_component_exports,
+  fit_table_skeleton_component_exports,
+  materialModules
+} from "/chunk-EY4NM6SP.js";
+
+// src/main.ts
+import { platformBrowser } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_platform-browser.js?v=9a902004";
+
+// src/app/app-module.ts
+import { NgModule as NgModule2, provideBrowserGlobalErrorListeners, provideZoneChangeDetection } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import { BrowserModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_platform-browser.js?v=9a902004";
+import { provideAnimations } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_platform-browser_animations.js?v=9a902004";
+import { HttpClient, provideHttpClient, withInterceptors } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_common_http.js?v=9a902004";
+
+// src/app/app-routing-module.ts
+import { NgModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import { RouterModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_router.js?v=9a902004";
+
+// src/app/core/guards/my-auth-guard.ts
+import { inject } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import { Router } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_router.js?v=9a902004";
+var myAuthGuard = (route) => {
+  const currentUser = inject(CurrentUserService);
+  const router = inject(Router);
+  const requireAuth = route.data["requireAuth"] === true;
+  const requireAdmin = route.data["requireAdmin"] === true;
+  const isAuth = currentUser.isAuthenticated();
+  if (requireAuth && !isAuth) {
+    router.navigate(["/auth/login"]);
+    return false;
+  }
+  if (!requireAuth) {
+    return true;
+  }
+  const user = currentUser.snapshot;
+  if (!user) {
+    router.navigate(["/auth/login"]);
+    return false;
+  }
+  if (requireAdmin && !user.isAdmin) {
+    router.navigate([currentUser.getDefaultRoute()]);
+    return false;
+  }
+  return true;
+};
+function myAuthData(data) {
+  return { auth: data };
+}
+
+// src/app/app-routing-module.ts
+import * as i0 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import * as i1 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_router.js?v=9a902004";
+var routes = [
+  {
+    path: "admin",
+    canActivate: [myAuthGuard],
+    data: myAuthData({ requireAuth: true, requireAdmin: true }),
+    loadChildren: () => import("/chunk-YUDWOEBO.js").then((m) => m.AdminModule)
+  },
+  {
+    path: "auth",
+    loadChildren: () => import("/chunk-VDHR23K2.js").then((m) => m.AuthModule)
+  },
+  {
+    path: "client",
+    canActivate: [myAuthGuard],
+    data: myAuthData({ requireAuth: true }),
+    // bilo ko logiran
+    loadChildren: () => import("/chunk-6N6PGDWM.js").then((m) => m.ClientModule)
+  },
+  {
+    path: "",
+    loadChildren: () => import("/chunk-AMA2UK3G.js").then((m) => m.PublicModule)
+  },
+  // fallback 404
+  { path: "**", redirectTo: "" }
+];
+var AppRoutingModule = class _AppRoutingModule {
+  static \u0275fac = function AppRoutingModule_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _AppRoutingModule)();
+  };
+  static \u0275mod = /* @__PURE__ */ i0.\u0275\u0275defineNgModule({ type: _AppRoutingModule });
+  static \u0275inj = /* @__PURE__ */ i0.\u0275\u0275defineInjector({ imports: [RouterModule.forRoot(routes), RouterModule] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i0.\u0275setClassMetadata(AppRoutingModule, [{
+    type: NgModule,
+    args: [{
+      imports: [RouterModule.forRoot(routes)],
+      exports: [RouterModule]
+    }]
+  }], null, null);
+})();
+
+// src/app/app.component.ts
+import { Component, signal } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import * as i02 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import * as i12 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@ngx-translate_core.js?v=9a902004";
+import * as i2 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_common.js?v=9a902004";
+import * as i3 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_router.js?v=9a902004";
+import * as i5 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_forms.js?v=9a902004";
+import * as i8 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_cdk_scrolling.js?v=9a902004";
+import * as i9 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_autocomplete.js?v=9a902004";
+import * as i10 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_cdk_bidi.js?v=9a902004";
+import * as i11 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_badge.js?v=9a902004";
+import * as i122 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_bottom-sheet.js?v=9a902004";
+import * as i13 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_button.js?v=9a902004";
+import * as i14 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_button-toggle.js?v=9a902004";
+import * as i15 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_card.js?v=9a902004";
+import * as i16 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_checkbox.js?v=9a902004";
+import * as i17 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_chips.js?v=9a902004";
+import * as i18 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_stepper.js?v=9a902004";
+import * as i19 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_datepicker.js?v=9a902004";
+import * as i20 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_dialog.js?v=9a902004";
+import * as i21 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_divider.js?v=9a902004";
+import * as i22 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_expansion.js?v=9a902004";
+import * as i23 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_form-field.js?v=9a902004";
+import * as i24 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_grid-list.js?v=9a902004";
+import * as i25 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_icon.js?v=9a902004";
+import * as i26 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_input.js?v=9a902004";
+import * as i27 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_cdk_text-field.js?v=9a902004";
+import * as i28 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_list.js?v=9a902004";
+import * as i29 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_menu.js?v=9a902004";
+import * as i30 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_paginator.js?v=9a902004";
+import * as i31 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_progress-bar.js?v=9a902004";
+import * as i32 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_progress-spinner.js?v=9a902004";
+import * as i33 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_radio.js?v=9a902004";
+import * as i34 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_core.js?v=9a902004";
+import * as i35 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_select.js?v=9a902004";
+import * as i36 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_sidenav.js?v=9a902004";
+import * as i37 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_slider.js?v=9a902004";
+import * as i38 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_slide-toggle.js?v=9a902004";
+import * as i39 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_snack-bar.js?v=9a902004";
+import * as i40 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_sort.js?v=9a902004";
+import * as i41 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_table.js?v=9a902004";
+import * as i42 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tabs.js?v=9a902004";
+import * as i43 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_toolbar.js?v=9a902004";
+import * as i44 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tooltip.js?v=9a902004";
+import * as i45 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tree.js?v=9a902004";
+var AppComponent = class _AppComponent {
+  translate;
+  title = signal("rs1-frontend-2025-26", __spreadValues({}, ngDevMode ? { debugName: "title" } : {}));
+  currentLang = "bs";
+  constructor(translate) {
+    this.translate = translate;
+    console.log("AppComponent constructor - initializing TranslateService");
+    this.translate.addLangs(["en", "bs"]);
+    this.translate.setDefaultLang("bs");
+    const savedLang = localStorage.getItem("language") || "bs";
+    this.currentLang = savedLang;
+    this.translate.use(savedLang).subscribe({
+      next: (translations) => {
+        console.log("Translations loaded successfully for language:", savedLang);
+        console.log("Available keys:", Object.keys(translations));
+      },
+      error: (error) => {
+        console.error("Error loading translations:", error);
+        console.error("Check if files exist at: /i18n/" + savedLang + ".json");
+      }
+    });
+  }
+  ngOnInit() {
+    this.translate.get("PRODUCTS.TITLE").subscribe((res) => {
+      console.log("Translation for PRODUCTS.TITLE:", res);
+      if (res === "PRODUCTS.TITLE") {
+        console.error("\u26A0\uFE0F Translation not working! Key returned instead of value.");
+        console.error("Possible causes:");
+        console.error("1. Translation files not in /i18n/ folder");
+        console.error("2. JSON files have syntax errors");
+        console.error("3. TranslateService not properly initialized");
+      }
+    });
+  }
+  switchLanguage(lang) {
+    this.currentLang = lang;
+    localStorage.setItem("language", lang);
+    this.translate.use(lang).subscribe({
+      next: () => {
+        console.log("Language switched to:", lang);
+      },
+      error: (error) => {
+        console.error("Error switching language:", error);
+      }
+    });
+  }
+  static \u0275fac = function AppComponent_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _AppComponent)(i02.\u0275\u0275directiveInject(i12.TranslateService));
+  };
+  static \u0275cmp = /* @__PURE__ */ i02.\u0275\u0275defineComponent({ type: _AppComponent, selectors: [["app-root"]], standalone: false, decls: 2, vars: 0, template: function AppComponent_Template(rf, ctx) {
+    if (rf & 1) {
+      i02.\u0275\u0275element(0, "app-fit-loading-bar")(1, "router-outlet");
+    }
+  }, dependencies: [i2.NgClass, i2.NgComponentOutlet, i2.NgForOf, i2.NgIf, i2.NgTemplateOutlet, i2.NgStyle, i2.NgSwitch, i2.NgSwitchCase, i2.NgSwitchDefault, i2.NgPlural, i2.NgPluralCase, i3.RouterOutlet, i3.RouterLink, i3.RouterLinkActive, i3.\u0275EmptyOutletComponent, i12.TranslateDirective, FitPaginatorBarComponent, i5.\u0275NgNoValidate, i5.NgSelectOption, i5.\u0275NgSelectMultipleOption, i5.DefaultValueAccessor, i5.NumberValueAccessor, i5.RangeValueAccessor, i5.CheckboxControlValueAccessor, i5.SelectControlValueAccessor, i5.SelectMultipleControlValueAccessor, i5.RadioControlValueAccessor, i5.NgControlStatus, i5.NgControlStatusGroup, i5.RequiredValidator, i5.MinLengthValidator, i5.MaxLengthValidator, i5.PatternValidator, i5.CheckboxRequiredValidator, i5.EmailValidator, i5.MinValidator, i5.MaxValidator, i5.FormControlDirective, i5.FormGroupDirective, i5.FormArrayDirective, i5.FormControlName, i5.FormGroupName, i5.FormArrayName, i5.NgModel, i5.NgModelGroup, i5.NgForm, FitLoadingBarComponent, FitTableSkeletonComponent, i8.CdkScrollable, i9.MatAutocomplete, i9.MatOption, i9.MatOptgroup, i10.Dir, i9.MatAutocompleteTrigger, i9.MatAutocompleteOrigin, i11.MatBadge, i122.MatBottomSheetContainer, i13.MatButton, i13.MatMiniFabButton, i13.MatIconButton, i13.MatFabButton, i14.MatButtonToggleGroup, i14.MatButtonToggle, i15.MatCard, i15.MatCardActions, i15.MatCardAvatar, i15.MatCardContent, i15.MatCardFooter, i15.MatCardHeader, i15.MatCardImage, i15.MatCardLgImage, i15.MatCardMdImage, i15.MatCardSmImage, i15.MatCardSubtitle, i15.MatCardTitle, i15.MatCardTitleGroup, i15.MatCardXlImage, i16.MatCheckbox, i17.MatChip, i17.MatChipAvatar, i17.MatChipEdit, i17.MatChipEditInput, i17.MatChipGrid, i17.MatChipInput, i17.MatChipListbox, i17.MatChipOption, i17.MatChipRemove, i17.MatChipRow, i17.MatChipSet, i17.MatChipTrailingIcon, i18.MatStep, i18.MatStepLabel, i18.MatStepper, i18.MatStepperNext, i18.MatStepperPrevious, i18.MatStepHeader, i18.MatStepperIcon, i18.MatStepContent, i19.MatCalendar, i19.MatCalendarBody, i19.MatDatepicker, i19.MatDatepickerContent, i19.MatDatepickerInput, i19.MatDatepickerToggle, i19.MatDatepickerToggleIcon, i19.MatMonthView, i19.MatYearView, i19.MatMultiYearView, i19.MatCalendarHeader, i19.MatDateRangeInput, i19.MatStartDate, i19.MatEndDate, i19.MatDateRangePicker, i19.MatDatepickerActions, i19.MatDatepickerCancel, i19.MatDatepickerApply, i20.MatDialogContainer, i20.MatDialogClose, i20.MatDialogTitle, i20.MatDialogActions, i20.MatDialogContent, i21.MatDivider, i22.MatAccordion, i22.MatExpansionPanel, i22.MatExpansionPanelActionRow, i22.MatExpansionPanelHeader, i22.MatExpansionPanelTitle, i22.MatExpansionPanelDescription, i22.MatExpansionPanelContent, i23.MatFormField, i23.MatLabel, i23.MatHint, i23.MatError, i23.MatPrefix, i23.MatSuffix, i24.MatGridList, i24.MatGridTile, i24.MatGridTileText, i24.MatLine, i24.MatGridTileHeaderCssMatStyler, i24.MatGridTileFooterCssMatStyler, i24.MatGridAvatarCssMatStyler, i25.MatIcon, i26.MatInput, i27.CdkAutofill, i27.CdkTextareaAutosize, i28.MatList, i28.MatActionList, i28.MatNavList, i28.MatSelectionList, i28.MatListItem, i28.MatListOption, i28.MatListItemAvatar, i28.MatListItemIcon, i28.MatListSubheaderCssMatStyler, i28.MatListItemLine, i28.MatListItemTitle, i28.MatListItemMeta, i29.MatMenu, i29.MatMenuItem, i29.MatMenuContent, i29.MatMenuTrigger, i29.MatContextMenuTrigger, i30.MatPaginator, i31.MatProgressBar, i32.MatProgressSpinner, i33.MatRadioGroup, i33.MatRadioButton, i34.MatRipple, i35.MatSelect, i35.MatSelectTrigger, i36.MatDrawer, i36.MatDrawerContainer, i36.MatDrawerContent, i36.MatSidenav, i36.MatSidenavContainer, i36.MatSidenavContent, i37.MatSlider, i37.MatSliderThumb, i37.MatSliderRangeThumb, i38.MatSlideToggle, i39.MatSnackBarContainer, i39.MatSnackBarLabel, i39.MatSnackBarActions, i39.MatSnackBarAction, i40.MatSort, i40.MatSortHeader, i41.MatTable, i41.MatRecycleRows, i41.MatHeaderCellDef, i41.MatHeaderRowDef, i41.MatColumnDef, i41.MatCellDef, i41.MatRowDef, i41.MatFooterCellDef, i41.MatFooterRowDef, i41.MatHeaderCell, i41.MatCell, i41.MatFooterCell, i41.MatHeaderRow, i41.MatRow, i41.MatFooterRow, i41.MatNoDataRow, i41.MatTextColumn, i42.MatTabContent, i42.MatTabLabel, i42.MatTab, i42.MatTabGroup, i42.MatTabNav, i42.MatTabNavPanel, i42.MatTabLink, i43.MatToolbar, i43.MatToolbarRow, i44.MatTooltip, i44.TooltipComponent, i45.MatNestedTreeNode, i45.MatTreeNodeDef, i45.MatTreeNodePadding, i45.MatTreeNodeToggle, i45.MatTree, i45.MatTreeNode, i45.MatTreeNodeOutlet, i2.AsyncPipe, i2.UpperCasePipe, i2.LowerCasePipe, i2.JsonPipe, i2.SlicePipe, i2.DecimalPipe, i2.PercentPipe, i2.TitleCasePipe, i2.CurrencyPipe, i2.DatePipe, i2.I18nPluralPipe, i2.I18nSelectPipe, i2.KeyValuePipe, i12.TranslatePipe], encapsulation: 2 });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i02.\u0275setClassMetadata(AppComponent, [{
+    type: Component,
+    args: [{ selector: "app-root", standalone: false, template: "<!-- Global Loading Bar (shown during HTTP requests) -->\r\n<app-fit-loading-bar></app-fit-loading-bar>\r\n\r\n<!-- Main Application Container -->\r\n<router-outlet></router-outlet>\r\n" }]
+  }], () => [{ type: i12.TranslateService }], null);
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i02.\u0275setClassDebugInfo(AppComponent, { className: "AppComponent", filePath: "src/app/app.component.ts", lineNumber: 10 });
+})();
+(() => {
+  const id = "src%2Fapp%2Fapp.component.ts%40AppComponent";
+  function AppComponent_HmrLoad(t) {
+    import(
+      /* @vite-ignore */
+      __vite__injectQuery(i02.\u0275\u0275getReplaceMetadataURL(id, t, import.meta.url), 'import')
+    ).then((m) => m.default && i02.\u0275\u0275replaceMetadata(AppComponent, m.default, [i02, i2, i3, i12, fit_paginator_bar_component_exports, i5, fit_loading_bar_component_exports, fit_table_skeleton_component_exports, i8, i9, i10, i11, i122, i13, i14, i15, i16, i17, i18, i19, i20, i21, i22, i23, i24, i25, i26, i27, i28, i29, i30, i31, i32, i33, i34, i35, i36, i37, i38, i39, i40, i41, i42, i43, i44, i45], [Component], import.meta, id));
+  }
+  (typeof ngDevMode === "undefined" || ngDevMode) && AppComponent_HmrLoad(Date.now());
+  (typeof ngDevMode === "undefined" || ngDevMode) && (import.meta.hot && import.meta.hot.on("angular:component-update", (d) => d.id === id && AppComponent_HmrLoad(d.timestamp)));
+})();
+
+// src/app/core/interceptors/auth-interceptor.service.ts
+import { HttpErrorResponse } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_common_http.js?v=9a902004";
+import { inject as inject2 } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import { BehaviorSubject, throwError } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/rxjs.js?v=9a902004";
+import { catchError, filter, switchMap, take } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/rxjs_operators.js?v=9a902004";
+var refreshInProgress = false;
+var refreshTokenSubject = new BehaviorSubject(null);
+var authInterceptor = (req, next) => {
+  const auth = inject2(AuthFacadeService);
+  if (isAuthEndpoint(req.url)) {
+    return next(req);
+  }
+  const accessToken = auth.getAccessToken();
+  let authReq = req;
+  if (accessToken) {
+    authReq = req.clone({
+      setHeaders: {
+        Authorization: `Bearer ${accessToken}`
+      }
+    });
+  }
+  return next(authReq).pipe(catchError((err) => {
+    if (err instanceof HttpErrorResponse && err.status === 401) {
+      return handle401Error(authReq, next, auth);
+    }
+    return throwError(() => err);
+  }));
+};
+function isAuthEndpoint(url) {
+  return url.includes("/Auth/");
+}
+function handle401Error(req, next, auth) {
+  const refreshToken = auth.getRefreshToken();
+  if (!refreshToken) {
+    auth.redirectToLogin();
+    return throwError(() => new Error("No refresh token"));
+  }
+  if (refreshInProgress) {
+    return refreshTokenSubject.pipe(filter((token) => token !== null), take(1), switchMap((token) => {
+      const cloned = token ? req.clone({ setHeaders: { Authorization: `Bearer ${token}` } }) : req;
+      return next(cloned);
+    }));
+  }
+  refreshInProgress = true;
+  refreshTokenSubject.next(null);
+  return auth.refresh({ refreshToken, fingerprint: null }).pipe(switchMap((res) => {
+    refreshInProgress = false;
+    const newAccessToken = res.accessToken;
+    refreshTokenSubject.next(newAccessToken);
+    const clonedReq = req.clone({
+      setHeaders: { Authorization: `Bearer ${newAccessToken}` }
+    });
+    return next(clonedReq);
+  }), catchError((error) => {
+    refreshInProgress = false;
+    refreshTokenSubject.next(null);
+    auth.redirectToLogin();
+    return throwError(() => error);
+  }));
+}
+
+// src/app/core/interceptors/loading-bar-interceptor.service.ts
+import { inject as inject3 } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import { finalize } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/rxjs_operators.js?v=9a902004";
+var loadingBarInterceptor = (req, next) => {
+  const loadingBar = inject3(LoadingBarService);
+  if (shouldSkipLoadingBar(req.url)) {
+    return next(req);
+  }
+  loadingBar.show();
+  return next(req).pipe(finalize(() => {
+    loadingBar.hide();
+  }));
+};
+function shouldSkipLoadingBar(url) {
+  const skipPatterns = [
+    // Polling endpoints
+    "/notifications/poll",
+    "/messages/poll",
+    // Health checks
+    "/health",
+    "/ping",
+    "/status",
+    // Analytics
+    "/analytics",
+    "/tracking"
+    // Add more patterns as needed
+  ];
+  return skipPatterns.some((pattern) => url.includes(pattern));
+}
+
+// src/app/core/interceptors/error-logging-interceptor.service.ts
+import { catchError as catchError2, throwError as throwError2 } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/rxjs.js?v=9a902004";
+var errorLoggingInterceptor = (req, next) => {
+  return next(req).pipe(catchError2((error) => {
+    console.error("HTTP Error:", {
+      url: req.url,
+      method: req.method,
+      status: error.status,
+      statusText: error.statusText,
+      message: error.message,
+      error: error.error,
+      timestamp: (/* @__PURE__ */ new Date()).toISOString()
+    });
+    return throwError2(() => error);
+  }));
+};
+
+// src/app/app-module.ts
+import { TranslateLoader, TranslateModule } from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@ngx-translate_core.js?v=9a902004";
+
+// src/app/core/services/custom-translate-loader.ts
+var CustomTranslateLoader = class {
+  http;
+  constructor(http) {
+    this.http = http;
+  }
+  getTranslation(lang) {
+    return this.http.get(`/i18n/${lang}.json`);
+  }
+};
+
+// src/app/app-module.ts
+import * as i03 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_core.js?v=9a902004";
+import * as i110 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@ngx-translate_core.js?v=9a902004";
+import * as i210 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_autocomplete.js?v=9a902004";
+import * as i310 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_badge.js?v=9a902004";
+import * as i4 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_bottom-sheet.js?v=9a902004";
+import * as i52 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_button.js?v=9a902004";
+import * as i6 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_button-toggle.js?v=9a902004";
+import * as i7 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_card.js?v=9a902004";
+import * as i82 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_checkbox.js?v=9a902004";
+import * as i92 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_chips.js?v=9a902004";
+import * as i102 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_stepper.js?v=9a902004";
+import * as i112 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_datepicker.js?v=9a902004";
+import * as i123 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_core.js?v=9a902004";
+import * as i132 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_dialog.js?v=9a902004";
+import * as i142 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_divider.js?v=9a902004";
+import * as i152 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_expansion.js?v=9a902004";
+import * as i162 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_form-field.js?v=9a902004";
+import * as i172 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_grid-list.js?v=9a902004";
+import * as i182 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_icon.js?v=9a902004";
+import * as i192 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_input.js?v=9a902004";
+import * as i202 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_list.js?v=9a902004";
+import * as i212 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_menu.js?v=9a902004";
+import * as i222 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_paginator.js?v=9a902004";
+import * as i232 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_progress-bar.js?v=9a902004";
+import * as i242 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_progress-spinner.js?v=9a902004";
+import * as i252 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_radio.js?v=9a902004";
+import * as i262 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_select.js?v=9a902004";
+import * as i272 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_sidenav.js?v=9a902004";
+import * as i282 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_slider.js?v=9a902004";
+import * as i292 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_slide-toggle.js?v=9a902004";
+import * as i302 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_snack-bar.js?v=9a902004";
+import * as i312 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_sort.js?v=9a902004";
+import * as i322 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_table.js?v=9a902004";
+import * as i332 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tabs.js?v=9a902004";
+import * as i342 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_toolbar.js?v=9a902004";
+import * as i352 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tooltip.js?v=9a902004";
+import * as i362 from "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/@angular_material_tree.js?v=9a902004";
+var AppModule = class _AppModule {
+  static \u0275fac = function AppModule_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _AppModule)();
+  };
+  static \u0275mod = /* @__PURE__ */ i03.\u0275\u0275defineNgModule({ type: _AppModule, bootstrap: [AppComponent] });
+  static \u0275inj = /* @__PURE__ */ i03.\u0275\u0275defineInjector({ providers: [
+    provideAnimations(),
+    provideBrowserGlobalErrorListeners(),
+    provideZoneChangeDetection(),
+    provideHttpClient(withInterceptors([
+      loadingBarInterceptor,
+      authInterceptor,
+      errorLoggingInterceptor
+    ]))
+  ], imports: [
+    BrowserModule,
+    AppRoutingModule,
+    TranslateModule.forRoot({
+      loader: {
+        provide: TranslateLoader,
+        useFactory: (http) => new CustomTranslateLoader(http),
+        deps: [HttpClient]
+      }
+    }),
+    SharedModule,
+    materialModules
+  ] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && i03.\u0275setClassMetadata(AppModule, [{
+    type: NgModule2,
+    args: [{
+      declarations: [
+        AppComponent
+      ],
+      imports: [
+        BrowserModule,
+        AppRoutingModule,
+        TranslateModule.forRoot({
+          loader: {
+            provide: TranslateLoader,
+            useFactory: (http) => new CustomTranslateLoader(http),
+            deps: [HttpClient]
+          }
+        }),
+        SharedModule,
+        materialModules
+      ],
+      providers: [
+        provideAnimations(),
+        provideBrowserGlobalErrorListeners(),
+        provideZoneChangeDetection(),
+        provideHttpClient(withInterceptors([
+          loadingBarInterceptor,
+          authInterceptor,
+          errorLoggingInterceptor
+        ]))
+      ],
+      exports: [],
+      bootstrap: [AppComponent]
+    }]
+  }], null, null);
+})();
+
+// src/main.ts
+import "/@fs/C:/Users/Aisa Redzic/Desktop/epraksav2/epraksa/ePraksa/frontend/Frontend/.angular/cache/21.0.1/rs1-frontend-2025-26/vite/deps/zone__js.js?v=9a902004";
+platformBrowser().bootstrapModule(AppModule, {}).catch((err) => console.error(err));
+
+
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbInNyYy9tYWluLnRzIiwic3JjL2FwcC9hcHAtbW9kdWxlLnRzIiwic3JjL2FwcC9hcHAtcm91dGluZy1tb2R1bGUudHMiLCJzcmMvYXBwL2NvcmUvZ3VhcmRzL215LWF1dGgtZ3VhcmQudHMiLCJzcmMvYXBwL2FwcC5jb21wb25lbnQudHMiLCJzcmMvYXBwL2FwcC5jb21wb25lbnQuaHRtbCIsInNyYy9hcHAvY29yZS9pbnRlcmNlcHRvcnMvYXV0aC1pbnRlcmNlcHRvci5zZXJ2aWNlLnRzIiwic3JjL2FwcC9jb3JlL2ludGVyY2VwdG9ycy9sb2FkaW5nLWJhci1pbnRlcmNlcHRvci5zZXJ2aWNlLnRzIiwic3JjL2FwcC9jb3JlL2ludGVyY2VwdG9ycy9lcnJvci1sb2dnaW5nLWludGVyY2VwdG9yLnNlcnZpY2UudHMiLCJzcmMvYXBwL2NvcmUvc2VydmljZXMvY3VzdG9tLXRyYW5zbGF0ZS1sb2FkZXIudHMiXSwic291cmNlc0NvbnRlbnQiOlsiaW1wb3J0IHsgcGxhdGZvcm1Ccm93c2VyIH0gZnJvbSAnQGFuZ3VsYXIvcGxhdGZvcm0tYnJvd3Nlcic7XHJcbmltcG9ydCB7IEFwcE1vZHVsZSB9IGZyb20gJy4vYXBwL2FwcC1tb2R1bGUnO1xyXG5cclxuaW1wb3J0ICd6b25lLmpzJzsgLy8gUmF6dm9qIHNvZnR2ZXJhIDEgc2V0dXAsIHByZXRob2RubyBpbnN0YWxpcmF0aSBcIm5wbSBpbnN0YWxsIHpvbmUuanNcIlxyXG5cclxucGxhdGZvcm1Ccm93c2VyKCkuYm9vdHN0cmFwTW9kdWxlKEFwcE1vZHVsZSwge1xyXG5cclxufSlcclxuICAuY2F0Y2goZXJyID0+IGNvbnNvbGUuZXJyb3IoZXJyKSk7XHJcbiIsImltcG9ydCB7IE5nTW9kdWxlLCBwcm92aWRlQnJvd3Nlckdsb2JhbEVycm9yTGlzdGVuZXJzLCBwcm92aWRlWm9uZUNoYW5nZURldGVjdGlvbiB9IGZyb20gJ0Bhbmd1bGFyL2NvcmUnO1xyXG5pbXBvcnQgeyBCcm93c2VyTW9kdWxlIH0gZnJvbSAnQGFuZ3VsYXIvcGxhdGZvcm0tYnJvd3Nlcic7XHJcbmltcG9ydCB7IHByb3ZpZGVBbmltYXRpb25zfSBmcm9tICdAYW5ndWxhci9wbGF0Zm9ybS1icm93c2VyL2FuaW1hdGlvbnMnO1xyXG5pbXBvcnQge0h0dHBDbGllbnQsIHByb3ZpZGVIdHRwQ2xpZW50LCB3aXRoSW50ZXJjZXB0b3JzfSBmcm9tICdAYW5ndWxhci9jb21tb24vaHR0cCc7XHJcblxyXG5pbXBvcnQgeyBBcHBSb3V0aW5nTW9kdWxlIH0gZnJvbSAnLi9hcHAtcm91dGluZy1tb2R1bGUnO1xyXG5pbXBvcnQgeyBBcHBDb21wb25lbnQgfSBmcm9tICcuL2FwcC5jb21wb25lbnQnO1xyXG5pbXBvcnQge2F1dGhJbnRlcmNlcHRvcn0gZnJvbSAnLi9jb3JlL2ludGVyY2VwdG9ycy9hdXRoLWludGVyY2VwdG9yLnNlcnZpY2UnO1xyXG5pbXBvcnQge2xvYWRpbmdCYXJJbnRlcmNlcHRvcn0gZnJvbSAnLi9jb3JlL2ludGVyY2VwdG9ycy9sb2FkaW5nLWJhci1pbnRlcmNlcHRvci5zZXJ2aWNlJztcclxuaW1wb3J0IHtlcnJvckxvZ2dpbmdJbnRlcmNlcHRvcn0gZnJvbSAnLi9jb3JlL2ludGVyY2VwdG9ycy9lcnJvci1sb2dnaW5nLWludGVyY2VwdG9yLnNlcnZpY2UnO1xyXG5pbXBvcnQge1RyYW5zbGF0ZUxvYWRlciwgVHJhbnNsYXRlTW9kdWxlfSBmcm9tICdAbmd4LXRyYW5zbGF0ZS9jb3JlJztcclxuaW1wb3J0IHtDdXN0b21UcmFuc2xhdGVMb2FkZXJ9IGZyb20gJy4vY29yZS9zZXJ2aWNlcy9jdXN0b20tdHJhbnNsYXRlLWxvYWRlcic7XHJcbmltcG9ydCB7bWF0ZXJpYWxNb2R1bGVzfSBmcm9tICcuL21vZHVsZXMvc2hhcmVkL21hdGVyaWFsLW1vZHVsZXMnO1xyXG5pbXBvcnQge1NoYXJlZE1vZHVsZX0gZnJvbSAnLi9tb2R1bGVzL3NoYXJlZC9zaGFyZWQtbW9kdWxlJztcclxuXHJcbkBOZ01vZHVsZSh7XHJcbiAgZGVjbGFyYXRpb25zOiBbXHJcbiAgICBBcHBDb21wb25lbnRcclxuICBdLFxyXG4gIGltcG9ydHM6IFtcclxuICAgIEJyb3dzZXJNb2R1bGUsXHJcbiAgICBBcHBSb3V0aW5nTW9kdWxlLFxyXG4gICAgVHJhbnNsYXRlTW9kdWxlLmZvclJvb3Qoe1xyXG4gICAgICBsb2FkZXI6IHtcclxuICAgICAgICBwcm92aWRlOiBUcmFuc2xhdGVMb2FkZXIsXHJcbiAgICAgICAgdXNlRmFjdG9yeTogKGh0dHA6IEh0dHBDbGllbnQpID0+IG5ldyBDdXN0b21UcmFuc2xhdGVMb2FkZXIoaHR0cCksXHJcbiAgICAgICAgZGVwczogW0h0dHBDbGllbnRdXHJcbiAgICAgIH1cclxuICAgIH0pLFxyXG4gICAgU2hhcmVkTW9kdWxlLFxyXG4gICAgbWF0ZXJpYWxNb2R1bGVzLFxyXG4gIF0sXHJcbiAgcHJvdmlkZXJzOiBbXHJcbiAgICBwcm92aWRlQW5pbWF0aW9ucygpLFxyXG4gICAgcHJvdmlkZUJyb3dzZXJHbG9iYWxFcnJvckxpc3RlbmVycygpLFxyXG4gICAgcHJvdmlkZVpvbmVDaGFuZ2VEZXRlY3Rpb24oKSxcclxuICAgIHByb3ZpZGVIdHRwQ2xpZW50KFxyXG4gICAgICB3aXRoSW50ZXJjZXB0b3JzKFtcclxuICAgICAgICBsb2FkaW5nQmFySW50ZXJjZXB0b3IsXHJcbiAgICAgICAgYXV0aEludGVyY2VwdG9yLFxyXG4gICAgICAgIGVycm9yTG9nZ2luZ0ludGVyY2VwdG9yXHJcbiAgICAgIF0pXHJcbiAgICApXHJcbiAgXSxcclxuICBleHBvcnRzOiBbXHJcbiAgXSxcclxuICBib290c3RyYXA6IFtBcHBDb21wb25lbnRdXHJcbn0pXHJcbmV4cG9ydCBjbGFzcyBBcHBNb2R1bGUgeyB9XHJcbiIsImltcG9ydCB7IE5nTW9kdWxlIH0gZnJvbSAnQGFuZ3VsYXIvY29yZSc7XHJcbmltcG9ydCB7IFJvdXRlck1vZHVsZSwgUm91dGVzIH0gZnJvbSAnQGFuZ3VsYXIvcm91dGVyJztcclxuaW1wb3J0IHtteUF1dGhEYXRhLCBteUF1dGhHdWFyZH0gZnJvbSAnLi9jb3JlL2d1YXJkcy9teS1hdXRoLWd1YXJkJztcclxuXHJcbmNvbnN0IHJvdXRlczogUm91dGVzID0gW1xyXG4gIHtcclxuICAgIHBhdGg6ICdhZG1pbicsXHJcbiAgICBjYW5BY3RpdmF0ZTogW215QXV0aEd1YXJkXSxcclxuICAgIGRhdGE6IG15QXV0aERhdGEoeyByZXF1aXJlQXV0aDogdHJ1ZSwgcmVxdWlyZUFkbWluOiB0cnVlIH0pLFxyXG4gICAgbG9hZENoaWxkcmVuOiAoKSA9PlxyXG4gICAgICBpbXBvcnQoJy4vbW9kdWxlcy9hZG1pbi9hZG1pbi1tb2R1bGUnKS50aGVuKG0gPT4gbS5BZG1pbk1vZHVsZSlcclxuICB9LFxyXG4gIHtcclxuICAgIHBhdGg6ICdhdXRoJyxcclxuICAgIGxvYWRDaGlsZHJlbjogKCkgPT5cclxuICAgICAgaW1wb3J0KCcuL21vZHVsZXMvYXV0aC9hdXRoLW1vZHVsZScpLnRoZW4obSA9PiBtLkF1dGhNb2R1bGUpXHJcbiAgfSxcclxuICB7XHJcbiAgICBwYXRoOiAnY2xpZW50JyxcclxuICAgIGNhbkFjdGl2YXRlOiBbbXlBdXRoR3VhcmRdLFxyXG4gICAgZGF0YTogbXlBdXRoRGF0YSh7IHJlcXVpcmVBdXRoOiB0cnVlIH0pLC8vIGJpbG8ga28gbG9naXJhblxyXG4gICAgbG9hZENoaWxkcmVuOiAoKSA9PlxyXG4gICAgICBpbXBvcnQoJy4vbW9kdWxlcy9jbGllbnQvY2xpZW50LW1vZHVsZScpLnRoZW4obSA9PiBtLkNsaWVudE1vZHVsZSlcclxuICB9LFxyXG4gIHtcclxuICAgIHBhdGg6ICcnLFxyXG4gICAgbG9hZENoaWxkcmVuOiAoKSA9PlxyXG4gICAgICBpbXBvcnQoJy4vbW9kdWxlcy9wdWJsaWMvcHVibGljLW1vZHVsZScpLnRoZW4obSA9PiBtLlB1YmxpY01vZHVsZSlcclxuICB9LFxyXG4gIC8vIGZhbGxiYWNrIDQwNFxyXG4gIHsgcGF0aDogJyoqJywgcmVkaXJlY3RUbzogJycgfVxyXG5dO1xyXG5cclxuQE5nTW9kdWxlKHtcclxuICBpbXBvcnRzOiBbUm91dGVyTW9kdWxlLmZvclJvb3Qocm91dGVzKV0sXHJcbiAgZXhwb3J0czogW1JvdXRlck1vZHVsZV1cclxufSlcclxuZXhwb3J0IGNsYXNzIEFwcFJvdXRpbmdNb2R1bGUge31cclxuIiwiLy8gc3JjL2FwcC9jb3JlL2d1YXJkcy9hdXRoLmd1YXJkLnRzXHJcbmltcG9ydCB7IGluamVjdCB9IGZyb20gJ0Bhbmd1bGFyL2NvcmUnO1xyXG5pbXBvcnQgeyBDYW5BY3RpdmF0ZUZuLCBBY3RpdmF0ZWRSb3V0ZVNuYXBzaG90LCBSb3V0ZXIgfSBmcm9tICdAYW5ndWxhci9yb3V0ZXInO1xyXG5pbXBvcnQgeyBDdXJyZW50VXNlclNlcnZpY2UgfSBmcm9tICcuLi9zZXJ2aWNlcy9hdXRoL2N1cnJlbnQtdXNlci5zZXJ2aWNlJztcclxuXHJcbmV4cG9ydCBjb25zdCBteUF1dGhHdWFyZDogQ2FuQWN0aXZhdGVGbiA9IChyb3V0ZTogQWN0aXZhdGVkUm91dGVTbmFwc2hvdCkgPT4ge1xyXG4gIGNvbnN0IGN1cnJlbnRVc2VyID0gaW5qZWN0KEN1cnJlbnRVc2VyU2VydmljZSk7XHJcbiAgY29uc3Qgcm91dGVyID0gaW5qZWN0KFJvdXRlcik7XHJcblxyXG4gIGNvbnN0IHJlcXVpcmVBdXRoID0gcm91dGUuZGF0YVsncmVxdWlyZUF1dGgnXSA9PT0gdHJ1ZTtcclxuICBjb25zdCByZXF1aXJlQWRtaW4gPSByb3V0ZS5kYXRhWydyZXF1aXJlQWRtaW4nXSA9PT0gdHJ1ZTtcclxuXHJcblxyXG4gIGNvbnN0IGlzQXV0aCA9IGN1cnJlbnRVc2VyLmlzQXV0aGVudGljYXRlZCgpO1xyXG5cclxuICAvLyAxKSBha28gcnV0YSB0cmHFvmkgYXV0aCwgYSB1c2VyIG5pamUgbG9naXJhbiDihpIgbG9naW5cclxuICBpZiAocmVxdWlyZUF1dGggJiYgIWlzQXV0aCkge1xyXG4gICAgcm91dGVyLm5hdmlnYXRlKFsnL2F1dGgvbG9naW4nXSk7XHJcbiAgICByZXR1cm4gZmFsc2U7XHJcbiAgfVxyXG5cclxuICAvLyBBa28gbmUgdHJhxb5pIGF1dGgg4oaSIHB1c3RpIChqYXZuZSBydXRlKVxyXG4gIGlmICghcmVxdWlyZUF1dGgpIHtcclxuICAgIHJldHVybiB0cnVlO1xyXG4gIH1cclxuXHJcbiAgLy8gMikgcm9sZSBjaGVjayDigJMgYWRtaW4gPiBtYW5hZ2VyID4gZW1wbG95ZWVcclxuICBjb25zdCB1c2VyID0gY3VycmVudFVzZXIuc25hcHNob3Q7XHJcbiAgaWYgKCF1c2VyKSB7XHJcbiAgICByb3V0ZXIubmF2aWdhdGUoWycvYXV0aC9sb2dpbiddKTtcclxuICAgIHJldHVybiBmYWxzZTtcclxuICB9XHJcblxyXG4gIGlmIChyZXF1aXJlQWRtaW4gJiYgIXVzZXIuaXNBZG1pbikge1xyXG4gICAgcm91dGVyLm5hdmlnYXRlKFtjdXJyZW50VXNlci5nZXREZWZhdWx0Um91dGUoKV0pO1xyXG4gICAgcmV0dXJuIGZhbHNlO1xyXG4gIH1cclxuXHJcbiAgcmV0dXJuIHRydWU7XHJcbn07XHJcblxyXG5leHBvcnQgaW50ZXJmYWNlIE15QXV0aFJvdXRlRGF0YSB7XHJcbiAgcmVxdWlyZUF1dGg/OiBib29sZWFuO1xyXG4gIHJlcXVpcmVBZG1pbj86IGJvb2xlYW47XHJcbn1cclxuXHJcbmV4cG9ydCBmdW5jdGlvbiBteUF1dGhEYXRhKGRhdGE6IE15QXV0aFJvdXRlRGF0YSk6IHsgYXV0aDogTXlBdXRoUm91dGVEYXRhIH0ge1xyXG4gIHJldHVybiB7IGF1dGg6IGRhdGEgfTtcclxufVxyXG4iLCJpbXBvcnQgeyBDb21wb25lbnQsIE9uSW5pdCwgc2lnbmFsIH0gZnJvbSAnQGFuZ3VsYXIvY29yZSc7XHJcbmltcG9ydCB7IFRyYW5zbGF0ZVNlcnZpY2UgfSBmcm9tICdAbmd4LXRyYW5zbGF0ZS9jb3JlJztcclxuXHJcbkBDb21wb25lbnQoe1xyXG4gIHNlbGVjdG9yOiAnYXBwLXJvb3QnLFxyXG4gIHRlbXBsYXRlVXJsOiAnLi9hcHAuY29tcG9uZW50Lmh0bWwnLFxyXG4gIHN0YW5kYWxvbmU6IGZhbHNlLFxyXG4gIHN0eWxlVXJsOiAnLi9hcHAuY29tcG9uZW50LnNjc3MnXHJcbn0pXHJcbmV4cG9ydCBjbGFzcyBBcHBDb21wb25lbnQgaW1wbGVtZW50cyBPbkluaXQge1xyXG4gIHByb3RlY3RlZCByZWFkb25seSB0aXRsZSA9IHNpZ25hbCgncnMxLWZyb250ZW5kLTIwMjUtMjYnKTtcclxuICBjdXJyZW50TGFuZzogc3RyaW5nID0gJ2JzJztcclxuXHJcbiAgY29uc3RydWN0b3IocHJpdmF0ZSB0cmFuc2xhdGU6IFRyYW5zbGF0ZVNlcnZpY2UpIHtcclxuICAgIGNvbnNvbGUubG9nKCdBcHBDb21wb25lbnQgY29uc3RydWN0b3IgLSBpbml0aWFsaXppbmcgVHJhbnNsYXRlU2VydmljZScpO1xyXG5cclxuICAgIC8vIEluaWNpamFsaXphY2lqYSB0cmFuc2xhdGUgc2VydmlzYVxyXG4gICAgdGhpcy50cmFuc2xhdGUuYWRkTGFuZ3MoWydlbicsICdicyddKTtcclxuICAgIHRoaXMudHJhbnNsYXRlLnNldERlZmF1bHRMYW5nKCdicycpO1xyXG5cclxuICAgIC8vIFXEjWl0YWogamV6aWsgaXogbG9jYWxTdG9yYWdlIGlsaSBrb3Jpc3RpIGRlZmF1bHRcclxuICAgIGNvbnN0IHNhdmVkTGFuZyA9IGxvY2FsU3RvcmFnZS5nZXRJdGVtKCdsYW5ndWFnZScpIHx8ICdicyc7XHJcbiAgICB0aGlzLmN1cnJlbnRMYW5nID0gc2F2ZWRMYW5nO1xyXG5cclxuICAgIHRoaXMudHJhbnNsYXRlLnVzZShzYXZlZExhbmcpLnN1YnNjcmliZSh7XHJcbiAgICAgIG5leHQ6ICh0cmFuc2xhdGlvbnMpID0+IHtcclxuICAgICAgICBjb25zb2xlLmxvZygnVHJhbnNsYXRpb25zIGxvYWRlZCBzdWNjZXNzZnVsbHkgZm9yIGxhbmd1YWdlOicsIHNhdmVkTGFuZyk7XHJcbiAgICAgICAgY29uc29sZS5sb2coJ0F2YWlsYWJsZSBrZXlzOicsIE9iamVjdC5rZXlzKHRyYW5zbGF0aW9ucykpO1xyXG4gICAgICB9LFxyXG4gICAgICBlcnJvcjogKGVycm9yKSA9PiB7XHJcbiAgICAgICAgY29uc29sZS5lcnJvcignRXJyb3IgbG9hZGluZyB0cmFuc2xhdGlvbnM6JywgZXJyb3IpO1xyXG4gICAgICAgIGNvbnNvbGUuZXJyb3IoJ0NoZWNrIGlmIGZpbGVzIGV4aXN0IGF0OiAvaTE4bi8nICsgc2F2ZWRMYW5nICsgJy5qc29uJyk7XHJcbiAgICAgIH1cclxuICAgIH0pO1xyXG4gIH1cclxuXHJcbiAgbmdPbkluaXQoKTogdm9pZCB7XHJcbiAgICAvLyBUZXN0IHRyYW5zbGF0aW9uXHJcbiAgICB0aGlzLnRyYW5zbGF0ZS5nZXQoJ1BST0RVQ1RTLlRJVExFJykuc3Vic2NyaWJlKChyZXM6IHN0cmluZykgPT4ge1xyXG4gICAgICBjb25zb2xlLmxvZygnVHJhbnNsYXRpb24gZm9yIFBST0RVQ1RTLlRJVExFOicsIHJlcyk7XHJcbiAgICAgIGlmIChyZXMgPT09ICdQUk9EVUNUUy5USVRMRScpIHtcclxuICAgICAgICBjb25zb2xlLmVycm9yKCfimqDvuI8gVHJhbnNsYXRpb24gbm90IHdvcmtpbmchIEtleSByZXR1cm5lZCBpbnN0ZWFkIG9mIHZhbHVlLicpO1xyXG4gICAgICAgIGNvbnNvbGUuZXJyb3IoJ1Bvc3NpYmxlIGNhdXNlczonKTtcclxuICAgICAgICBjb25zb2xlLmVycm9yKCcxLiBUcmFuc2xhdGlvbiBmaWxlcyBub3QgaW4gL2kxOG4vIGZvbGRlcicpO1xyXG4gICAgICAgIGNvbnNvbGUuZXJyb3IoJzIuIEpTT04gZmlsZXMgaGF2ZSBzeW50YXggZXJyb3JzJyk7XHJcbiAgICAgICAgY29uc29sZS5lcnJvcignMy4gVHJhbnNsYXRlU2VydmljZSBub3QgcHJvcGVybHkgaW5pdGlhbGl6ZWQnKTtcclxuICAgICAgfVxyXG4gICAgfSk7XHJcbiAgfVxyXG5cclxuICBzd2l0Y2hMYW5ndWFnZShsYW5nOiBzdHJpbmcpOiB2b2lkIHtcclxuICAgIHRoaXMuY3VycmVudExhbmcgPSBsYW5nO1xyXG4gICAgbG9jYWxTdG9yYWdlLnNldEl0ZW0oJ2xhbmd1YWdlJywgbGFuZyk7XHJcbiAgICB0aGlzLnRyYW5zbGF0ZS51c2UobGFuZykuc3Vic2NyaWJlKHtcclxuICAgICAgbmV4dDogKCkgPT4ge1xyXG4gICAgICAgIGNvbnNvbGUubG9nKCdMYW5ndWFnZSBzd2l0Y2hlZCB0bzonLCBsYW5nKTtcclxuICAgICAgfSxcclxuICAgICAgZXJyb3I6IChlcnJvcikgPT4ge1xyXG4gICAgICAgIGNvbnNvbGUuZXJyb3IoJ0Vycm9yIHN3aXRjaGluZyBsYW5ndWFnZTonLCBlcnJvcik7XHJcbiAgICAgIH1cclxuICAgIH0pO1xyXG4gIH1cclxufVxyXG4iLCI8IS0tIEdsb2JhbCBMb2FkaW5nIEJhciAoc2hvd24gZHVyaW5nIEhUVFAgcmVxdWVzdHMpIC0tPlxyXG48YXBwLWZpdC1sb2FkaW5nLWJhcj48L2FwcC1maXQtbG9hZGluZy1iYXI+XHJcblxyXG48IS0tIE1haW4gQXBwbGljYXRpb24gQ29udGFpbmVyIC0tPlxyXG48cm91dGVyLW91dGxldD48L3JvdXRlci1vdXRsZXQ+XHJcbiIsImltcG9ydCB7XHJcbiAgICBIdHRwSW50ZXJjZXB0b3JGbixcclxuICAgIEh0dHBFcnJvclJlc3BvbnNlLFxyXG4gICAgSHR0cFJlcXVlc3QsXHJcbiAgICBIdHRwSGFuZGxlckZuXHJcbn0gZnJvbSAnQGFuZ3VsYXIvY29tbW9uL2h0dHAnO1xyXG5pbXBvcnQgeyBpbmplY3QgfSBmcm9tICdAYW5ndWxhci9jb3JlJztcclxuaW1wb3J0IHsgT2JzZXJ2YWJsZSwgQmVoYXZpb3JTdWJqZWN0LCB0aHJvd0Vycm9yIH0gZnJvbSAncnhqcyc7XHJcbmltcG9ydCB7IGNhdGNoRXJyb3IsIGZpbHRlciwgc3dpdGNoTWFwLCB0YWtlIH0gZnJvbSAncnhqcy9vcGVyYXRvcnMnO1xyXG5pbXBvcnQgeyBBdXRoRmFjYWRlU2VydmljZSB9IGZyb20gJy4uL3NlcnZpY2VzL2F1dGgvYXV0aC1mYWNhZGUuc2VydmljZSc7XHJcblxyXG4vLyBHbG9iYWwgc3RhdGUgZm9yIHJlZnJlc2ggKHNoYXJlZCBiZXR3ZWVuIHJlcXVlc3RzKVxyXG5sZXQgcmVmcmVzaEluUHJvZ3Jlc3MgPSBmYWxzZTtcclxuY29uc3QgcmVmcmVzaFRva2VuU3ViamVjdCA9IG5ldyBCZWhhdmlvclN1YmplY3Q8c3RyaW5nIHwgbnVsbD4obnVsbCk7XHJcblxyXG4vKipcclxuICogSFRUUCBpbnRlcmNlcHRvciB0aGF0OlxyXG4gKiAxLiBBZGRzIEF1dGhvcml6YXRpb24gaGVhZGVyIHdpdGggYWNjZXNzIHRva2VuXHJcbiAqIDIuIEhhbmRsZXMgNDAxIGVycm9ycyBieSByZWZyZXNoaW5nIHRva2VuXHJcbiAqIDMuIFJldHJpZXMgZmFpbGVkIHJlcXVlc3Qgd2l0aCBuZXcgdG9rZW5cclxuICovXHJcbmV4cG9ydCBjb25zdCBhdXRoSW50ZXJjZXB0b3I6IEh0dHBJbnRlcmNlcHRvckZuID0gKHJlcSwgbmV4dCkgPT4ge1xyXG4gICAgY29uc3QgYXV0aCA9IGluamVjdChBdXRoRmFjYWRlU2VydmljZSk7XHJcblxyXG4gICAgLy8gMSkgU2tpcCBhdXRoIGVuZHBvaW50cyAobG9naW4vcmVmcmVzaC9sb2dvdXQpXHJcbiAgICBpZiAoaXNBdXRoRW5kcG9pbnQocmVxLnVybCkpIHtcclxuICAgICAgICByZXR1cm4gbmV4dChyZXEpO1xyXG4gICAgfVxyXG5cclxuICAgIC8vIDIpIEFkZCBBdXRob3JpemF0aW9uIGhlYWRlciBpZiB0b2tlbiBleGlzdHNcclxuICAgIGNvbnN0IGFjY2Vzc1Rva2VuID0gYXV0aC5nZXRBY2Nlc3NUb2tlbigpO1xyXG4gICAgbGV0IGF1dGhSZXEgPSByZXE7XHJcblxyXG4gICAgaWYgKGFjY2Vzc1Rva2VuKSB7XHJcbiAgICAgICAgYXV0aFJlcSA9IHJlcS5jbG9uZSh7XHJcbiAgICAgICAgICAgIHNldEhlYWRlcnM6IHtcclxuICAgICAgICAgICAgICAgIEF1dGhvcml6YXRpb246IGBCZWFyZXIgJHthY2Nlc3NUb2tlbn1gXHJcbiAgICAgICAgICAgIH1cclxuICAgICAgICB9KTtcclxuICAgIH1cclxuXHJcbiAgICAvLyAzKSBIYW5kbGUgNDAxIOKGkiByZWZyZXNoIOKGkiByZXRyeVxyXG4gICAgcmV0dXJuIG5leHQoYXV0aFJlcSkucGlwZShcclxuICAgICAgICBjYXRjaEVycm9yKChlcnIpID0+IHtcclxuICAgICAgICAgICAgaWYgKGVyciBpbnN0YW5jZW9mIEh0dHBFcnJvclJlc3BvbnNlICYmIGVyci5zdGF0dXMgPT09IDQwMSkge1xyXG4gICAgICAgICAgICAgICAgcmV0dXJuIGhhbmRsZTQwMUVycm9yKGF1dGhSZXEsIG5leHQsIGF1dGgpO1xyXG4gICAgICAgICAgICB9XHJcbiAgICAgICAgICAgIHJldHVybiB0aHJvd0Vycm9yKCgpID0+IGVycik7XHJcbiAgICAgICAgfSlcclxuICAgICk7XHJcbn07XHJcblxyXG4vKipcclxuICogQ2hlY2sgaWYgVVJMIGlzIGFuIGF1dGggZW5kcG9pbnQgdGhhdCBzaG91bGQgbm90IGJlIGludGVyY2VwdGVkLlxyXG4gKi9cclxuZnVuY3Rpb24gaXNBdXRoRW5kcG9pbnQodXJsOiBzdHJpbmcpOiBib29sZWFuIHtcclxuICAgIHJldHVybiB1cmwuaW5jbHVkZXMoJy9BdXRoLycpO1xyXG59XHJcblxyXG4vKipcclxuICogSGFuZGxlIDQwMSBlcnJvciBieSByZWZyZXNoaW5nIHRva2VuIGFuZCByZXRyeWluZyByZXF1ZXN0LlxyXG4gKi9cclxuZnVuY3Rpb24gaGFuZGxlNDAxRXJyb3IoXHJcbiAgICByZXE6IEh0dHBSZXF1ZXN0PHVua25vd24+LFxyXG4gICAgbmV4dDogSHR0cEhhbmRsZXJGbixcclxuICAgIGF1dGg6IEF1dGhGYWNhZGVTZXJ2aWNlXHJcbik6IE9ic2VydmFibGU8YW55PiB7XHJcbiAgICBjb25zdCByZWZyZXNoVG9rZW4gPSBhdXRoLmdldFJlZnJlc2hUb2tlbigpO1xyXG5cclxuICAgIC8vIE5vIHJlZnJlc2ggdG9rZW4g4oaSIHJlZGlyZWN0IHRvIGxvZ2luXHJcbiAgICBpZiAoIXJlZnJlc2hUb2tlbikge1xyXG4gICAgICAgIGF1dGgucmVkaXJlY3RUb0xvZ2luKCk7XHJcbiAgICAgICAgcmV0dXJuIHRocm93RXJyb3IoKCkgPT4gbmV3IEVycm9yKCdObyByZWZyZXNoIHRva2VuJykpO1xyXG4gICAgfVxyXG5cclxuICAgIC8vIElmIHJlZnJlc2ggYWxyZWFkeSBpbiBwcm9ncmVzcyDihpIgd2FpdCBmb3IgcmVzdWx0XHJcbiAgICBpZiAocmVmcmVzaEluUHJvZ3Jlc3MpIHtcclxuICAgICAgICByZXR1cm4gcmVmcmVzaFRva2VuU3ViamVjdC5waXBlKFxyXG4gICAgICAgICAgICBmaWx0ZXIoKHRva2VuKSA9PiB0b2tlbiAhPT0gbnVsbCksXHJcbiAgICAgICAgICAgIHRha2UoMSksXHJcbiAgICAgICAgICAgIHN3aXRjaE1hcCgodG9rZW4pID0+IHtcclxuICAgICAgICAgICAgICAgIGNvbnN0IGNsb25lZCA9IHRva2VuXHJcbiAgICAgICAgICAgICAgICAgICAgPyByZXEuY2xvbmUoeyBzZXRIZWFkZXJzOiB7IEF1dGhvcml6YXRpb246IGBCZWFyZXIgJHt0b2tlbn1gIH0gfSlcclxuICAgICAgICAgICAgICAgICAgICA6IHJlcTtcclxuICAgICAgICAgICAgICAgIHJldHVybiBuZXh0KGNsb25lZCk7XHJcbiAgICAgICAgICAgIH0pXHJcbiAgICAgICAgKTtcclxuICAgIH1cclxuXHJcbiAgICAvLyBTdGFydCByZWZyZXNoIHByb2Nlc3NcclxuICAgIHJlZnJlc2hJblByb2dyZXNzID0gdHJ1ZTtcclxuICAgIHJlZnJlc2hUb2tlblN1YmplY3QubmV4dChudWxsKTtcclxuXHJcbiAgICByZXR1cm4gYXV0aC5yZWZyZXNoKHsgcmVmcmVzaFRva2VuLCBmaW5nZXJwcmludDogbnVsbCB9KS5waXBlKFxyXG4gICAgICAgIHN3aXRjaE1hcCgocmVzKSA9PiB7XHJcbiAgICAgICAgICAgIHJlZnJlc2hJblByb2dyZXNzID0gZmFsc2U7XHJcbiAgICAgICAgICAgIGNvbnN0IG5ld0FjY2Vzc1Rva2VuID0gcmVzLmFjY2Vzc1Rva2VuO1xyXG4gICAgICAgICAgICByZWZyZXNoVG9rZW5TdWJqZWN0Lm5leHQobmV3QWNjZXNzVG9rZW4pO1xyXG5cclxuICAgICAgICAgICAgLy8gUmV0cnkgb3JpZ2luYWwgcmVxdWVzdCB3aXRoIG5ldyB0b2tlblxyXG4gICAgICAgICAgICBjb25zdCBjbG9uZWRSZXEgPSByZXEuY2xvbmUoe1xyXG4gICAgICAgICAgICAgICAgc2V0SGVhZGVyczogeyBBdXRob3JpemF0aW9uOiBgQmVhcmVyICR7bmV3QWNjZXNzVG9rZW59YCB9XHJcbiAgICAgICAgICAgIH0pO1xyXG5cclxuICAgICAgICAgICAgcmV0dXJuIG5leHQoY2xvbmVkUmVxKTtcclxuICAgICAgICB9KSxcclxuICAgICAgICBjYXRjaEVycm9yKChlcnJvcikgPT4ge1xyXG4gICAgICAgICAgICByZWZyZXNoSW5Qcm9ncmVzcyA9IGZhbHNlO1xyXG4gICAgICAgICAgICByZWZyZXNoVG9rZW5TdWJqZWN0Lm5leHQobnVsbCk7XHJcbiAgICAgICAgICAgIGF1dGgucmVkaXJlY3RUb0xvZ2luKCk7XHJcbiAgICAgICAgICAgIHJldHVybiB0aHJvd0Vycm9yKCgpID0+IGVycm9yKTtcclxuICAgICAgICB9KVxyXG4gICAgKTtcclxufVxyXG4iLCJpbXBvcnQgeyBIdHRwSW50ZXJjZXB0b3JGbiB9IGZyb20gJ0Bhbmd1bGFyL2NvbW1vbi9odHRwJztcclxuaW1wb3J0IHsgaW5qZWN0IH0gZnJvbSAnQGFuZ3VsYXIvY29yZSc7XHJcbmltcG9ydCB7IGZpbmFsaXplIH0gZnJvbSAncnhqcy9vcGVyYXRvcnMnO1xyXG5pbXBvcnQgeyBMb2FkaW5nQmFyU2VydmljZSB9IGZyb20gJy4uL3NlcnZpY2VzL2xvYWRpbmctYmFyLnNlcnZpY2UnO1xyXG5cclxuLyoqXHJcbiAqIEhUVFAgSW50ZXJjZXB0b3IgdGhhdCBzaG93cy9oaWRlcyB0b3AgbG9hZGluZyBiYXIgZHVyaW5nIEhUVFAgcmVxdWVzdHNcclxuICpcclxuICogRmVhdHVyZXM6XHJcbiAqIC0gQXV0b21hdGljYWxseSBzaG93cyBsb2FkaW5nIGJhciB3aGVuIEhUVFAgcmVxdWVzdCBzdGFydHNcclxuICogLSBBdXRvbWF0aWNhbGx5IGhpZGVzIGxvYWRpbmcgYmFyIHdoZW4gSFRUUCByZXF1ZXN0IGNvbXBsZXRlc1xyXG4gKiAtIEhhbmRsZXMgbXVsdGlwbGUgc2ltdWx0YW5lb3VzIHJlcXVlc3RzIChjb3VudGVyLWJhc2VkKVxyXG4gKiAtIENhbiBza2lwIGxvYWRpbmcgYmFyIGZvciBzcGVjaWZpYyBlbmRwb2ludHMgKHBvbGxpbmcsIGhlYWx0aCBjaGVja3MsIGV0Yy4pXHJcbiAqXHJcbiAqIFVzYWdlOlxyXG4gKiAxLiBSZWdpc3RlciBpbiBhcHAuY29uZmlnLnRzOlxyXG4gKiAgICB3aXRoSW50ZXJjZXB0b3JzKFtsb2FkaW5nQmFySW50ZXJjZXB0b3IsIC4uLl0pXHJcbiAqXHJcbiAqIDIuIEFkZCA8YXBwLWZpdC1sb2FkaW5nLWJhcj48L2FwcC1maXQtbG9hZGluZy1iYXI+IHRvIGFwcC5jb21wb25lbnQuaHRtbFxyXG4gKlxyXG4gKiAzLiBEb25lISBMb2FkaW5nIGJhciB3aWxsIHNob3cgYXV0b21hdGljYWxseSBmb3IgYWxsIEhUVFAgcmVxdWVzdHNcclxuICovXHJcbmV4cG9ydCBjb25zdCBsb2FkaW5nQmFySW50ZXJjZXB0b3I6IEh0dHBJbnRlcmNlcHRvckZuID0gKHJlcSwgbmV4dCkgPT4ge1xyXG4gIGNvbnN0IGxvYWRpbmdCYXIgPSBpbmplY3QoTG9hZGluZ0JhclNlcnZpY2UpO1xyXG5cclxuICAvLyBTa2lwIGxvYWRpbmcgYmFyIGZvciBjZXJ0YWluIGVuZHBvaW50c1xyXG4gIGlmIChzaG91bGRTa2lwTG9hZGluZ0JhcihyZXEudXJsKSkge1xyXG4gICAgcmV0dXJuIG5leHQocmVxKTtcclxuICB9XHJcblxyXG4gIC8vIFNob3cgbG9hZGluZyBiYXIgKGluY3JlbWVudHMgY291bnRlcilcclxuICBsb2FkaW5nQmFyLnNob3coKTtcclxuXHJcbiAgLy8gUHJvY2VzcyByZXF1ZXN0IGFuZCBoaWRlIGxvYWRpbmcgYmFyIHdoZW4gZG9uZVxyXG4gIHJldHVybiBuZXh0KHJlcSkucGlwZShcclxuICAgIGZpbmFsaXplKCgpID0+IHtcclxuICAgICAgLy8gSGlkZSBsb2FkaW5nIGJhciAoZGVjcmVtZW50cyBjb3VudGVyKVxyXG4gICAgICAvLyBXaWxsIG9ubHkgaGlkZSB3aGVuIGFsbCByZXF1ZXN0cyBhcmUgY29tcGxldGVcclxuICAgICAgbG9hZGluZ0Jhci5oaWRlKCk7XHJcbiAgICB9KVxyXG4gICk7XHJcbn07XHJcblxyXG4vKipcclxuICogRGV0ZXJtaW5lIGlmIGxvYWRpbmcgYmFyIHNob3VsZCBiZSBza2lwcGVkIGZvciB0aGlzIFVSTFxyXG4gKlxyXG4gKiBTa2lwIGxvYWRpbmcgYmFyIGZvcjpcclxuICogLSBQb2xsaW5nIGVuZHBvaW50cyAoZnJlcXVlbnQgYmFja2dyb3VuZCByZXF1ZXN0cylcclxuICogLSBIZWFsdGggY2hlY2sgZW5kcG9pbnRzXHJcbiAqIC0gQW5hbHl0aWNzL3RyYWNraW5nIGVuZHBvaW50c1xyXG4gKiAtIEFueSBvdGhlciBlbmRwb2ludHMgdGhhdCBzaG91bGRuJ3Qgc2hvdyBsb2FkaW5nIGluZGljYXRvclxyXG4gKlxyXG4gKiBAcGFyYW0gdXJsIC0gVGhlIHJlcXVlc3QgVVJMXHJcbiAqIEByZXR1cm5zIHRydWUgaWYgbG9hZGluZyBiYXIgc2hvdWxkIGJlIHNraXBwZWRcclxuICovXHJcbmZ1bmN0aW9uIHNob3VsZFNraXBMb2FkaW5nQmFyKHVybDogc3RyaW5nKTogYm9vbGVhbiB7XHJcbiAgY29uc3Qgc2tpcFBhdHRlcm5zID0gW1xyXG4gICAgLy8gUG9sbGluZyBlbmRwb2ludHNcclxuICAgICcvbm90aWZpY2F0aW9ucy9wb2xsJyxcclxuICAgICcvbWVzc2FnZXMvcG9sbCcsXHJcblxyXG4gICAgLy8gSGVhbHRoIGNoZWNrc1xyXG4gICAgJy9oZWFsdGgnLFxyXG4gICAgJy9waW5nJyxcclxuICAgICcvc3RhdHVzJyxcclxuXHJcbiAgICAvLyBBbmFseXRpY3NcclxuICAgICcvYW5hbHl0aWNzJyxcclxuICAgICcvdHJhY2tpbmcnLFxyXG5cclxuICAgIC8vIEFkZCBtb3JlIHBhdHRlcm5zIGFzIG5lZWRlZFxyXG4gIF07XHJcblxyXG4gIHJldHVybiBza2lwUGF0dGVybnMuc29tZShwYXR0ZXJuID0+IHVybC5pbmNsdWRlcyhwYXR0ZXJuKSk7XHJcbn1cclxuIiwiaW1wb3J0IHsgSHR0cEludGVyY2VwdG9yRm4sIEh0dHBFcnJvclJlc3BvbnNlIH0gZnJvbSAnQGFuZ3VsYXIvY29tbW9uL2h0dHAnO1xyXG5pbXBvcnQgeyBpbmplY3QgfSBmcm9tICdAYW5ndWxhci9jb3JlJztcclxuaW1wb3J0IHsgY2F0Y2hFcnJvciwgdGhyb3dFcnJvciB9IGZyb20gJ3J4anMnO1xyXG5pbXBvcnQgeyBUb2FzdGVyU2VydmljZSB9IGZyb20gJy4uL3NlcnZpY2VzL3RvYXN0ZXIuc2VydmljZSc7XHJcblxyXG4vKipcclxuICogSFRUUCBpbnRlcmNlcHRvciB0aGF0IGxvZ3MgZXJyb3JzLlxyXG4gKlxyXG4gKiBJTVBPUlRBTlQ6IFRoaXMgaW50ZXJjZXB0b3Igb25seSBMT0dTIGVycm9ycywgaXQgZG9lcyBOT1Qgc2hvdyB0b2FzdGVycy5cclxuICogVG9hc3RlciBub3RpZmljYXRpb25zIHNob3VsZCBiZSBoYW5kbGVkIGluIGluZGl2aWR1YWwgY29tcG9uZW50cyB3aGVyZSB5b3VcclxuICogY2FuIHByb3ZpZGUgY29udGV4dC1zcGVjaWZpYyBlcnJvciBtZXNzYWdlcy5cclxuICpcclxuICogRmVhdHVyZXM6XHJcbiAqIC0gTG9ncyBhbGwgSFRUUCBlcnJvcnMgdG8gY29uc29sZVxyXG4gKiAtIENhbiBiZSBleHRlbmRlZCB0byBzZW5kIGVycm9ycyB0byBsb2dnaW5nIHNlcnZpY2UgKFNlbnRyeSwgZXRjLilcclxuICogLSBSZS10aHJvd3MgZXJyb3JzIHNvIGNvbXBvbmVudHMgY2FuIGhhbmRsZSB0aGVtXHJcbiAqL1xyXG5leHBvcnQgY29uc3QgZXJyb3JMb2dnaW5nSW50ZXJjZXB0b3I6IEh0dHBJbnRlcmNlcHRvckZuID0gKHJlcSwgbmV4dCkgPT4ge1xyXG4gIHJldHVybiBuZXh0KHJlcSkucGlwZShcclxuICAgIGNhdGNoRXJyb3IoKGVycm9yOiBIdHRwRXJyb3JSZXNwb25zZSkgPT4ge1xyXG4gICAgICAvLyBMb2cgZXJyb3IgdG8gY29uc29sZVxyXG4gICAgICAvLyBJbiBwcm9kdWN0aW9uLCBzZW5kIHRvIGxvZ2dpbmcgc2VydmljZSBsaWtlIFNlbnRyeVxyXG4gICAgICBjb25zb2xlLmVycm9yKCdIVFRQIEVycm9yOicsIHtcclxuICAgICAgICB1cmw6IHJlcS51cmwsXHJcbiAgICAgICAgbWV0aG9kOiByZXEubWV0aG9kLFxyXG4gICAgICAgIHN0YXR1czogZXJyb3Iuc3RhdHVzLFxyXG4gICAgICAgIHN0YXR1c1RleHQ6IGVycm9yLnN0YXR1c1RleHQsXHJcbiAgICAgICAgbWVzc2FnZTogZXJyb3IubWVzc2FnZSxcclxuICAgICAgICBlcnJvcjogZXJyb3IuZXJyb3IsXHJcbiAgICAgICAgdGltZXN0YW1wOiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKClcclxuICAgICAgfSk7XHJcblxyXG4gICAgICAvLyBPcHRpb25hbDogU2VuZCB0byBleHRlcm5hbCBsb2dnaW5nIHNlcnZpY2VcclxuICAgICAgLy8gbG9nVG9TZW50cnkoZXJyb3IsIHJlcSk7XHJcblxyXG4gICAgICAvLyBSZS10aHJvdyBlcnJvciBzbyBjb21wb25lbnRzIGNhbiBoYW5kbGUgaXRcclxuICAgICAgLy8gQ29tcG9uZW50cyBzaG91bGQgc2hvdyBhcHByb3ByaWF0ZSB0b2FzdGVyIG1lc3NhZ2VzIHdpdGggY29udGV4dFxyXG4gICAgICByZXR1cm4gdGhyb3dFcnJvcigoKSA9PiBlcnJvcik7XHJcbiAgICB9KVxyXG4gICk7XHJcbn07XHJcblxyXG4vKipcclxuICogT3B0aW9uYWw6IFNlbmQgZXJyb3JzIHRvIGV4dGVybmFsIGxvZ2dpbmcgc2VydmljZVxyXG4gKiBVbmNvbW1lbnQgYW5kIGltcGxlbWVudCB3aGVuIHVzaW5nIFNlbnRyeSwgTG9nUm9ja2V0LCBldGMuXHJcbiAqL1xyXG4vLyBmdW5jdGlvbiBsb2dUb1NlbnRyeShlcnJvcjogSHR0cEVycm9yUmVzcG9uc2UsIHJlcTogSHR0cFJlcXVlc3Q8YW55Pik6IHZvaWQge1xyXG4vLyAgIGlmIChlbnZpcm9ubWVudC5wcm9kdWN0aW9uKSB7XHJcbi8vICAgICBTZW50cnkuY2FwdHVyZUV4Y2VwdGlvbihlcnJvciwge1xyXG4vLyAgICAgICBleHRyYToge1xyXG4vLyAgICAgICAgIHVybDogcmVxLnVybCxcclxuLy8gICAgICAgICBtZXRob2Q6IHJlcS5tZXRob2QsXHJcbi8vICAgICAgICAgc3RhdHVzOiBlcnJvci5zdGF0dXMsXHJcbi8vICAgICAgICAgYm9keTogcmVxLmJvZHlcclxuLy8gICAgICAgfVxyXG4vLyAgICAgfSk7XHJcbi8vICAgfVxyXG4vLyB9XHJcblxyXG4vKipcclxuICogSGVscGVyOiBHZXQgdXNlci1mcmllbmRseSBlcnJvciBtZXNzYWdlXHJcbiAqIENhbiBiZSB1c2VkIGJ5IGNvbXBvbmVudHMgdG8gZXh0cmFjdCBlcnJvciBtZXNzYWdlc1xyXG4gKi9cclxuZXhwb3J0IGZ1bmN0aW9uIGdldEVycm9yTWVzc2FnZShlcnJvcjogSHR0cEVycm9yUmVzcG9uc2UpOiBzdHJpbmcge1xyXG4gIC8vIENoZWNrIGlmIGVycm9yIGhhcyBhIGN1c3RvbSBtZXNzYWdlIGZyb20gYmFja2VuZFxyXG4gIGlmIChlcnJvci5lcnJvcj8ubWVzc2FnZSkge1xyXG4gICAgcmV0dXJuIGVycm9yLmVycm9yLm1lc3NhZ2U7XHJcbiAgfVxyXG5cclxuICAvLyBDaGVjayBmb3IgdmFsaWRhdGlvbiBlcnJvcnNcclxuICBpZiAoZXJyb3IuZXJyb3I/LmVycm9ycyAmJiB0eXBlb2YgZXJyb3IuZXJyb3IuZXJyb3JzID09PSAnb2JqZWN0Jykge1xyXG4gICAgY29uc3QgZXJyb3JzID0gT2JqZWN0LnZhbHVlcyhlcnJvci5lcnJvci5lcnJvcnMpLmZsYXQoKTtcclxuICAgIGlmIChlcnJvcnMubGVuZ3RoID4gMCkge1xyXG4gICAgICByZXR1cm4gZXJyb3JzLmpvaW4oJywgJyk7XHJcbiAgICB9XHJcbiAgfVxyXG5cclxuICAvLyBDaGVjayBmb3IgdGl0bGUgKFByb2JsZW1EZXRhaWxzIGZvcm1hdClcclxuICBpZiAoZXJyb3IuZXJyb3I/LnRpdGxlKSB7XHJcbiAgICByZXR1cm4gZXJyb3IuZXJyb3IudGl0bGU7XHJcbiAgfVxyXG5cclxuICAvLyBGYWxsYmFjayB0byBnZW5lcmljIG1lc3NhZ2VzIGJhc2VkIG9uIHN0YXR1cyBjb2RlXHJcbiAgc3dpdGNoIChlcnJvci5zdGF0dXMpIHtcclxuICAgIGNhc2UgMDpcclxuICAgICAgcmV0dXJuICdVbmFibGUgdG8gY29ubmVjdCB0byBzZXJ2ZXIuIFBsZWFzZSBjaGVjayB5b3VyIGludGVybmV0IGNvbm5lY3Rpb24uJztcclxuICAgIGNhc2UgNDAwOlxyXG4gICAgICByZXR1cm4gJ0ludmFsaWQgcmVxdWVzdC4gUGxlYXNlIGNoZWNrIHlvdXIgaW5wdXQuJztcclxuICAgIGNhc2UgNDAxOlxyXG4gICAgICByZXR1cm4gJ1VuYXV0aG9yaXplZC4gUGxlYXNlIGxvZyBpbiBhZ2Fpbi4nO1xyXG4gICAgY2FzZSA0MDM6XHJcbiAgICAgIHJldHVybiAnWW91IGRvIG5vdCBoYXZlIHBlcm1pc3Npb24gdG8gcGVyZm9ybSB0aGlzIGFjdGlvbi4nO1xyXG4gICAgY2FzZSA0MDQ6XHJcbiAgICAgIHJldHVybiAnVGhlIHJlcXVlc3RlZCByZXNvdXJjZSB3YXMgbm90IGZvdW5kLic7XHJcbiAgICBjYXNlIDQwOTpcclxuICAgICAgcmV0dXJuICdDb25mbGljdC4gVGhlIG9wZXJhdGlvbiBjYW5ub3QgYmUgY29tcGxldGVkLic7XHJcbiAgICBjYXNlIDUwMDpcclxuICAgICAgcmV0dXJuICdTZXJ2ZXIgZXJyb3IuIFBsZWFzZSB0cnkgYWdhaW4gbGF0ZXIuJztcclxuICAgIGNhc2UgNTAzOlxyXG4gICAgICByZXR1cm4gJ1NlcnZpY2UgdGVtcG9yYXJpbHkgdW5hdmFpbGFibGUuIFBsZWFzZSB0cnkgYWdhaW4gbGF0ZXIuJztcclxuICAgIGRlZmF1bHQ6XHJcbiAgICAgIHJldHVybiBgQW4gZXJyb3Igb2NjdXJyZWQ6ICR7ZXJyb3Iuc3RhdHVzVGV4dCB8fCAnVW5rbm93biBlcnJvcid9YDtcclxuICB9XHJcbn1cclxuIiwiaW1wb3J0IHtUcmFuc2xhdGVMb2FkZXJ9IGZyb20gJ0BuZ3gtdHJhbnNsYXRlL2NvcmUnO1xyXG5pbXBvcnQge0h0dHBDbGllbnR9IGZyb20gJ0Bhbmd1bGFyL2NvbW1vbi9odHRwJztcclxuaW1wb3J0IHtPYnNlcnZhYmxlfSBmcm9tICdyeGpzJztcclxuXHJcbmV4cG9ydCBjbGFzcyBDdXN0b21UcmFuc2xhdGVMb2FkZXIgaW1wbGVtZW50cyBUcmFuc2xhdGVMb2FkZXIge1xyXG4gIGNvbnN0cnVjdG9yKHByaXZhdGUgaHR0cDogSHR0cENsaWVudCkge1xyXG4gIH1cclxuXHJcbiAgZ2V0VHJhbnNsYXRpb24obGFuZzogc3RyaW5nKTogT2JzZXJ2YWJsZTxhbnk+IHtcclxuICAgIHJldHVybiB0aGlzLmh0dHAuZ2V0KGAvaTE4bi8ke2xhbmd9Lmpzb25gKTsgLy8gRm9sZGVyIHphIHByZXZvZGVcclxuICB9XHJcbn1cclxuIl0sIm1hcHBpbmdzIjoiOzs7Ozs7Ozs7Ozs7Ozs7Ozs7OztBQUFBLFNBQVMsdUJBQXVCOzs7QUNBaEMsU0FBUyxZQUFBQSxXQUFVLG9DQUFvQyxrQ0FBa0M7QUFDekYsU0FBUyxxQkFBcUI7QUFDOUIsU0FBUyx5QkFBd0I7QUFDakMsU0FBUSxZQUFZLG1CQUFtQix3QkFBdUI7OztBQ0g5RCxTQUFTLGdCQUFnQjtBQUN6QixTQUFTLG9CQUE0Qjs7O0FDQXJDLFNBQVMsY0FBYztBQUN2QixTQUFnRCxjQUFjO0FBR3ZELElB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Q2xDLDJCQUEwQjtJQUMxQixrQkFDRSxpQkFBaUI7TUFDZjtNQUNBO01BQ0E7S0FDRCxDQUFDO0tBRUwsU0FBQTtJQXZCQztJQUNBO0lBQ0EsZ0JBQWdCLFFBQVE7TUFDdEIsUUFBUTtRQUNOLFNBQVM7UUFDVCxZQUFZLENBQUMsU0FBcUIsSUFBSSxzQkFBc0IsSUFBSTtRQUNoRSxNQUFNLENBQUMsVUFBVTs7S0FFcEI7SUFDRDtJQUNBO0VBQWUsRUFBQSxDQUFBOzs7Z0ZBa0JOLFdBQVMsQ0FBQTtVQWpDckJDO1dBQVM7TUFDUixjQUFjO1FBQ1o7O01BRUYsU0FBUztRQUNQO1FBQ0E7UUFDQSxnQkFBZ0IsUUFBUTtVQUN0QixRQUFRO1lBQ04sU0FBUztZQUNULFlBQVksQ0FBQyxTQUFxQixJQUFJLHNCQUFzQixJQUFJO1lBQ2hFLE1BQU0sQ0FBQyxVQUFVOztTQUVwQjtRQUNEO1FBQ0E7O01BRUYsV0FBVztRQUNULGtCQUFpQjtRQUNqQixtQ0FBa0M7UUFDbEMsMkJBQTBCO1FBQzFCLGtCQUNFLGlCQUFpQjtVQUNmO1VBQ0E7VUFDQTtTQUNELENBQUM7O01BR04sU0FBUyxDQUFBO01BRVQsV0FBVyxDQUFDLFlBQVk7S0FDekI7Ozs7O0FENUNELE9BQU87QUFFUCxnQkFBZSxFQUFHLGdCQUFnQixXQUFXLENBQUEsQ0FFNUMsRUFDRSxNQUFNLFNBQU8sUUFBUSxNQUFNLEdBQUcsQ0FBQzsiLCJuYW1lcyI6WyJOZ01vZHVsZSIsImkwIiwiaTEiLCJpMTIiLCJpbmplY3QiLCJpbmplY3QiLCJpbmplY3QiLCJpbmplY3QiLCJjYXRjaEVycm9yIiwidGhyb3dFcnJvciIsIk5nTW9kdWxlIl19

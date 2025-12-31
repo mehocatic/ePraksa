@@ -24,9 +24,9 @@ namespace ePraksa.Application.Modules.Internships.Commands.Create
                 Location = request.Location,
                 DateEnd = request.DateEnd,
 
-               
+                IsActive=request.IsActive,
                 DatePosted = DateTime.UtcNow,
-                IsActive = true
+                
             };
 
            

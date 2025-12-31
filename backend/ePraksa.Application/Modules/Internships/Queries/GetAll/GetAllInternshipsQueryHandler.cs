@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore;
 using ePraksa.Application.Abstractions;
 using ePraksa.Application.Internships.DTOs;
 
-namespace ePraksa.Application.Internships.Queries.GetInternships
+namespace ePraksa.Application.Internships.Queries.GetAll
 {
     public class GetInternshipsQueryHandler : IRequestHandler<GetAllInternshipsQuery, List<InternshipDto>>
     {
@@ -30,6 +30,8 @@ namespace ePraksa.Application.Internships.Queries.GetInternships
                 query = query.Where(x => x.IsActive);
             }
 
+
+
             if (request.CompanyId.HasValue)
             {
                 query = query.Where(x => x.CompanyId == request.CompanyId.Value);
@@ -44,8 +46,16 @@ namespace ePraksa.Application.Internships.Queries.GetInternships
                     (x.Location != null && x.Location.ToLower().Contains(term))
                 );
             }
+            if (!string.IsNullOrWhiteSpace(request.Location))
+            {
+                query = query.Where(x => x.Location.ToLower().Contains(request.Location.ToLower()));
+            }
+            if (request.DurationMin.HasValue)
+            {
+                query = query.Where(x => x.DurationMonths >= request.DurationMin.Value);
+            }
 
-        
+
             var dtos = await query
                 .OrderByDescending(x => x.DatePosted) // Show newest first
                 .Select(x => new InternshipDto

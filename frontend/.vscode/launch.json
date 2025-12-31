@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "ng serve (localhost:4200)",
+            "url": "http://localhost:4200",
+            "webRoot": "${workspaceFolder}",
+            "sourceMapPathOverrides": {
+                "webpack:///./*": "${webRoot}/src/*",
+                "webpack:///*": "*"
+            },
+            "userDataDir": "${workspaceFolder}/.vscode/chrome-debug-profile"
+        }
+    ]
+}

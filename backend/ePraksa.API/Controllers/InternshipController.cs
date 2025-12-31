@@ -1,5 +1,5 @@
-﻿using ePraksa.Application.Internships.Queries.GetInternshipById;
-using ePraksa.Application.Internships.Queries.GetInternships;
+﻿using ePraksa.Application.Internships.Queries.GetById;
+using ePraksa.Application.Internships.Queries.GetAll;
 using ePraksa.Application.Modules.Internships.Commands.Create;
 using ePraksa.Application.Modules.Internships.Commands.Delete;
 using ePraksa.Application.Modules.Internships.Commands.UpdateInternship;

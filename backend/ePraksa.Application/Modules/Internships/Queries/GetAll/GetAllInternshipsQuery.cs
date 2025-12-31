@@ -1,12 +1,14 @@
 ﻿using MediatR;
 using ePraksa.Application.Internships.DTOs;
 
-namespace ePraksa.Application.Internships.Queries.GetInternships
+namespace ePraksa.Application.Internships.Queries.GetAll
 {
     public class GetAllInternshipsQuery : IRequest<List<InternshipDto>>
     {
         public int? CompanyId { get; set; }
-        public string? SearchTerm { get; set; } 
-        public bool OnlyActive { get; set; } = true; 
+        public string? SearchTerm { get; set; }
+        public bool OnlyActive { get; set; } = true;
+        public string? Location { get; set; }       
+        public int? DurationMin { get; set; }        
     }
 }

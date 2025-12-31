@@ -19,6 +19,8 @@ export class GetAllInternshipsQuery extends BasePagedQuery {
     companyId?: number | null;
     searchTerm?: string | null;
     onlyActive: boolean = true;
+     location?: string;     
+  durationMin?: number; 
 }
 
 export type GetAllInternshipsResponse = InternshipDto[];
