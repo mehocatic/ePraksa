@@ -9,7 +9,7 @@ import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
 import { MatSelectModule } from '@angular/material/select';
 import { MatCheckboxModule } from '@angular/material/checkbox';
-import { MatDialog, MatDialogModule } from '@angular/material/dialog'; // ✅ DODANO
+import { MatDialog, MatDialogModule } from '@angular/material/dialog';
 import { TranslateModule } from '@ngx-translate/core';
 
 import { InternshipsApiService } from '../../../../api-services/internships/internships-api.service';
@@ -19,6 +19,7 @@ import { SharedModule } from '../../../shared/shared-module';
 import { FitConfirmDialogComponent } from '../../../shared/components/fit-confirm-dialog/fit-confirm-dialog.component';
 import { DialogButton, DialogType } from '../../../shared/models/dialog-config.model';
 import { MatSlideToggleChange } from '@angular/material/slide-toggle';
+import { BaseListPagedComponent } from '../../../../core/components/base-classes/base-list-paged-component';
 
 @Component({
   selector: 'app-internship-list',
@@ -33,7 +34,6 @@ import { MatSlideToggleChange } from '@angular/material/slide-toggle';
         <h1>{{ 'INTERNSHIPS.TITLE' | translate }}</h1>
         <p>{{ 'INTERNSHIPS.SUBTITLE' | translate }}</p>
         
-        <!-- ✅ CREATE DUGME -->
         <div class="header-actions">
           <button mat-raised-button color="primary" routerLink="/admin/internships/create">
             <mat-icon>add</mat-icon>
@@ -72,10 +72,10 @@ import { MatSlideToggleChange } from '@angular/material/slide-toggle';
           </mat-checkbox>
 
           <div class="filter-actions">
-            <button mat-raised-button color="primary" type="submit">
+            <button mat-raised-button color="primary" type="submit" [disabled]="isLoading">
               Search
             </button>
-            <button mat-button type="button" (click)="onReset()">
+            <button mat-button type="button" (click)="onReset()" [disabled]="isLoading">
               Reset
             </button>
           </div>
@@ -84,8 +84,7 @@ import { MatSlideToggleChange } from '@angular/material/slide-toggle';
     </div>
 
     <div class="content-card">
-      <table mat-table [dataSource]="internships$" class="full-width-table">
-        <!-- ✅ SVE POSTOJEĆE KOLONE -->
+      <table mat-table [dataSource]="items" class="full-width-table">
         <ng-container matColumnDef="name">
           <th mat-header-cell *matHeaderCellDef>{{ 'INTERNSHIPS.TABLE.NAME' | translate }}</th>
           <td mat-cell *matCellDef="let element">{{ element.name }}</td>
@@ -118,7 +117,8 @@ import { MatSlideToggleChange } from '@angular/material/slide-toggle';
                 <mat-slide-toggle 
                   [checked]="element.isActive" 
                   (change)="toggleStatus(element, $event)"
-                  color="primary">
+                  color="primary"
+                  [disabled]="isLoading">
                 </mat-slide-toggle>
                 <span class="status-text" [class.active]="element.isActive">
                   {{ (element.isActive ? 'COMMON.ACTIVE' : 'COMMON.INACTIVE') | translate }}
@@ -127,14 +127,13 @@ import { MatSlideToggleChange } from '@angular/material/slide-toggle';
           </td>
         </ng-container>
 
-        <!-- ✅ NOVA ACTIONS KOLONA -->
         <ng-container matColumnDef="actions">
           <th mat-header-cell *matHeaderCellDef>Akcije</th>
           <td mat-cell *matCellDef="let element">
-            <button mat-icon-button color="primary" (click)="editInternship(element.id)" matTooltip="Uredi">
+            <button mat-icon-button color="primary" (click)="editInternship(element.id)" matTooltip="Uredi" [disabled]="isLoading">
               <mat-icon>edit</mat-icon>
             </button>
-            <button mat-icon-button color="warn" (click)="deleteInternship(element.id, element.name)" matTooltip="Obriši">
+            <button mat-icon-button color="warn" (click)="deleteInternship(element.id, element.name)" matTooltip="Obriši" [disabled]="isLoading">
               <mat-icon>delete</mat-icon>
             </button>
           </td>
@@ -144,10 +143,12 @@ import { MatSlideToggleChange } from '@angular/material/slide-toggle';
         <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
       </table>
 
-      <div *ngIf="(internships$ | async)?.length === 0" class="no-data">
+      <div *ngIf="items.length === 0 && !isLoading" class="no-data">
         <mat-icon>info</mat-icon>
         <p>{{ 'COMMON.NO_DATA' | translate }}</p>
       </div>
+
+      <app-fit-paginator-bar [vm]="this"></app-fit-paginator-bar>
     </div>
   `,
   styles: [`
@@ -157,7 +158,6 @@ import { MatSlideToggleChange } from '@angular/material/slide-toggle';
     .page-header h1 { margin: 0 0 0.5rem 0; font-size: 1.875rem; font-weight: 700; color: #ffffff; }
     .page-header p { margin: 0; color: #e5e7eb; }
 
-    /* ✅ NOVI CSS za CREATE dugme */
     .header-actions {
       margin-top: 1rem;
     }
@@ -173,11 +173,11 @@ import { MatSlideToggleChange } from '@angular/material/slide-toggle';
         display: flex;
         gap: 1.5rem;
         flex-wrap: wrap;
-        align-items: center; // Centralize alignment for all items
+        align-items: center;
       }
 
       ::ng-deep {
-        .mat-mdc-form-field-subscript-wrapper { display: none; } // Remove bottom spacing for better alignment
+        .mat-mdc-form-field-subscript-wrapper { display: none; }
         
         .mat-mdc-form-field-label,
         .mat-mdc-form-field-input-control {
@@ -206,7 +206,7 @@ import { MatSlideToggleChange } from '@angular/material/slide-toggle';
     .filter-checkbox { 
         display: flex;
         align-items: center;
-        height: 56px; // Match mat-form-field height
+        height: 56px;
         margin: 0;
         color: white;
     }
@@ -252,13 +252,13 @@ import { MatSlideToggleChange } from '@angular/material/slide-toggle';
       display: flex;
       align-items: center;
       gap: 0.75rem;
-      width: 130px; // Fixed width to prevent shifting when text changes
+      width: 130px;
       
       .status-text {
           font-size: 0.85rem;
           font-weight: 500;
           color: #9ca3af;
-          width: 70px; // Stabilize text width
+          width: 70px;
           &.active { color: #86efac; }
       }
     }
@@ -279,22 +279,24 @@ import { MatSlideToggleChange } from '@angular/material/slide-toggle';
     }
   `]
 })
-export class InternshipListComponent implements OnInit {
+export class InternshipListComponent extends BaseListPagedComponent<InternshipDto, GetAllInternshipsQuery> implements OnInit {
   private api = inject(InternshipsApiService);
   private fb = inject(FormBuilder);
   private dialog = inject(MatDialog);
   private router = inject(Router);
 
-  internships$!: Observable<InternshipDto[]>;
-  private refresh$ = new BehaviorSubject<void>(undefined);
   filterForm!: FormGroup;
-  displayedColumns = ['name', 'company', 'location', 'duration', 'datePosted', 'status', 'actions']; // ✅ + actions
+  displayedColumns = ['name', 'company', 'location', 'duration', 'datePosted', 'status', 'actions'];
+
+  constructor() {
+    super();
+    this.request = new GetAllInternshipsQuery();
+    this.request.paging.pageSize = 5; // Default 5 items per page
+  }
 
   ngOnInit() {
     this.initFilterForm();
-    this.internships$ = this.refresh$.pipe(
-      switchMap(() => this.getInternships())
-    );
+    this.loadData();
   }
 
   private initFilterForm() {
@@ -307,33 +309,38 @@ export class InternshipListComponent implements OnInit {
     });
   }
 
-  private getInternships() {
-    const onlyActiveValue = this.filterForm.value.onlyActive;
-    const filters: any = {
-      paging: { page: 1, pageSize: 100 },
-      companyId: this.filterForm.value.companyId || undefined,
-      searchTerm: this.filterForm.value.searchTerm || undefined,
-      onlyActive: onlyActiveValue ? true : false, // Fixed logic: false means show all, true means only active
-      location: this.filterForm.value.location || undefined,
-      durationMin: this.filterForm.value.durationMin || undefined
-    };
-    return this.api.list(filters);
-  }
+  protected override loadPagedData(): void {
+    this.startLoading();
 
-  loadInternships() {
-    this.refresh$.next();
+    // Sync filter form with request
+    this.request.searchTerm = this.filterForm.value.searchTerm || undefined;
+    this.request.location = this.filterForm.value.location || undefined;
+    this.request.durationMin = this.filterForm.value.durationMin || undefined;
+    this.request.onlyActive = this.filterForm.value.onlyActive;
+    this.request.companyId = this.filterForm.value.companyId || undefined;
+
+    this.api.list(this.request).subscribe({
+      next: (result) => {
+        this.handlePageResult(result);
+        this.stopLoading();
+      },
+      error: (err) => {
+        this.stopLoading(err.message);
+      }
+    });
   }
 
   onSearch() {
-    this.loadInternships();
+    this.request.paging.page = 1;
+    this.loadData();
   }
 
   onReset() {
-    this.filterForm.reset({ onlyActive: true });
-    this.loadInternships();
+    this.filterForm.reset({ onlyActive: false });
+    this.request.paging.page = 1;
+    this.loadData();
   }
 
-  // ✅ CRUD METODE
   toggleStatus(element: InternshipDto, event: MatSlideToggleChange) {
     const updatedStatus = event.checked;
 
@@ -349,13 +356,13 @@ export class InternshipListComponent implements OnInit {
 
     this.api.update(element.id, command).subscribe({
       next: () => {
-        element.isActive = updatedStatus; // Local update to avoid full reload
+        element.isActive = updatedStatus;
         console.log(`Status prakse "${element.name}" promijenjen u: ${updatedStatus ? 'Aktivna' : 'Neaktivna'}`);
       },
       error: (err) => {
         console.error('Toggle status error:', err);
-        event.source.checked = !updatedStatus; // Revert toggle on error
-        this.loadInternships();
+        event.source.checked = !updatedStatus;
+        this.loadData();
       }
     });
   }
@@ -383,7 +390,7 @@ export class InternshipListComponent implements OnInit {
       if (result && result.button === DialogButton.DELETE) {
         this.api.delete(id).subscribe({
           next: () => {
-            this.loadInternships();
+            this.loadData();
             console.log('Praksa obrisana!');
           },
           error: (err) => console.error('Delete error:', err)

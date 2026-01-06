@@ -1,63 +1,75 @@
 ﻿using MediatR;
 using Microsoft.EntityFrameworkCore;
-using ePraksa.Domain.Entities.Internships;
 using ePraksa.Application.Abstractions;
-using ePraksa.Application.Common.Exceptions;
+using ePraksa.Application.Common;
+using ePraksa.Application.Internships.DTOs;
 
-namespace ePraksa.Application.Modules.Internships.Commands.UpdateInternship
+namespace ePraksa.Application.Internships.Queries.GetAll
 {
-    public class UpdateInternshipCommandHandler : IRequestHandler<UpdateInternshipCommand, Unit>
+    public class GetAllInternshipsQueryHandler : IRequestHandler<GetAllInternshipsQuery, PageResult<InternshipDto>>
     {
         private readonly IAppDbContext _context;
 
-        public UpdateInternshipCommandHandler(IAppDbContext context)
+        public GetAllInternshipsQueryHandler(IAppDbContext context)
         {
             _context = context;
         }
 
-        public async Task<Unit> Handle(UpdateInternshipCommand request, CancellationToken cancellationToken)
+        public async Task<PageResult<InternshipDto>> Handle(GetAllInternshipsQuery request, CancellationToken cancellationToken)
         {
-            
-            var entity = await _context.Internships
-                .Include(i => i.InternshipTechnologies)
-                .FirstOrDefaultAsync(i => i.Id == request.Id, cancellationToken);
+            var query = _context.Internships
+                .Include(x => x.Company)
+                .AsNoTracking()
+                .Where(x => !x.IsDeleted);
 
-            
-            if (entity == null)
+            // Filtering
+            if (request.CompanyId.HasValue)
             {
-                
-
-                throw new KeyNotFoundException($"Internship with ID {request.Id} not found.");
+                query = query.Where(x => x.CompanyId == request.CompanyId.Value);
             }
 
-          
-            entity.CompanyId = request.CompanyId;
-            entity.Name = request.Name;
-            entity.Description = request.Description;
-            entity.DurationMonths = request.DurationMonths;
-            entity.Location = request.Location;
-            entity.DateEnd = request.DateEnd;
-            entity.IsActive = request.IsActive;
-
-            
-
-            if (request.TechnologyIds != null)
+            if (!string.IsNullOrWhiteSpace(request.SearchTerm))
             {
-                entity.InternshipTechnologies.Clear();
-                foreach (var techId in request.TechnologyIds)
-                {
-                    entity.InternshipTechnologies.Add(new InternshipTechnology
-                    {
-                        InternshipId = entity.Id,
-                        TechnologyId = techId
-                    });
-                }
+                var term = request.SearchTerm.ToLower();
+                query = query.Where(x => x.Name.ToLower().Contains(term) || x.Description.ToLower().Contains(term));
             }
 
-            // 5. Save changes
-            await _context.SaveChangesAsync(cancellationToken);
+            if (request.OnlyActive)
+            {
+                query = query.Where(x => x.IsActive);
+            }
 
-            return Unit.Value;
+            if (!string.IsNullOrWhiteSpace(request.Location))
+            {
+                var loc = request.Location.ToLower();
+                query = query.Where(x => x.Location.ToLower().Contains(loc));
+            }
+
+            if (request.DurationMin.HasValue)
+            {
+                query = query.Where(x => x.DurationMonths >= request.DurationMin.Value);
+            }
+
+            // Project to DTO
+            var projectedQuery = query.Select(x => new InternshipDto
+            {
+                Id = x.Id,
+                Name = x.Name,
+                Description = x.Description,
+                DurationMonths = x.DurationMonths,
+                Location = x.Location,
+                DatePosted = x.DatePosted,
+                DateEnd = x.DateEnd,
+                IsActive = x.IsActive,
+                CompanyId = x.CompanyId,
+                CompanyName = x.Company.Name,
+                TechnologyNames = x.InternshipTechnologies
+                    .Select(it => it.Technology.Name)
+                    .ToList()
+            });
+
+            // Pagination
+            return await PageResult<InternshipDto>.FromQueryableAsync(projectedQuery, request.Paging, cancellationToken);
         }
     }
 }
