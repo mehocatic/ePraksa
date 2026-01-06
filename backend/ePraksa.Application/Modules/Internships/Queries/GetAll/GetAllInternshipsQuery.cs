@@ -3,7 +3,7 @@ using ePraksa.Application.Internships.DTOs;
 
 namespace ePraksa.Application.Internships.Queries.GetAll
 {
-    public class GetAllInternshipsQuery : IRequest<List<InternshipDto>>
+    public class GetAllInternshipsQuery : BasePagedQuery<InternshipDto>
     {
         public int? CompanyId { get; set; }
         public string? SearchTerm { get; set; }

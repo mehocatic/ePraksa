@@ -23,7 +23,7 @@ export class GetAllInternshipsQuery extends BasePagedQuery {
     durationMin?: number;
 }
 
-export type GetAllInternshipsResponse = InternshipDto[];
+export type GetAllInternshipsResponse = PageResult<InternshipDto>;
 
 export interface CreateInternshipCommand {
     name: string;
