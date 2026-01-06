@@ -40,6 +40,7 @@
   "INTERNSHIPS": {
     "TITLE": "Internships",
     "SUBTITLE": "Manage available internships",
+    "ADD_NEW": "Add New",
     "TABLE": {
       "NAME": "Position Name",
       "COMPANY": "Company",
@@ -170,7 +171,7 @@
       "INFO": "Information"
     },
     "MESSAGES": {
-      "DELETE_CONFIRM": "Are you sure you want to delete \"{{name}}\"?",
+      "DELETE_CONFIRM": "Are you sure you want to delete <b>{{name}}</b>?",
       "DELETE_WARNING": "This action cannot be undone.",
       "UNSAVED_CHANGES": "You have unsaved changes. Do you want to continue?",
       "SUCCESS_SAVE": "Data saved successfully.",

@@ -4,6 +4,7 @@ import { RouterModule, Routes } from '@angular/router';
 import { AdminLayoutComponent } from './admin-layout/admin-layout.component';
 import { AdminSettingsComponent } from './admin-settings/admin-settings.component';
 import { InternshipListComponent } from './internships/internship-list/internship-list.component';
+import { InternshipFormComponent } from './internships/internship-form/internship-form.component';
 import { StudentProfileListComponent } from './students/student-profile-list/student-profile-list.component';
 import { CompanyProfileListComponent } from './companies/company-profile-list/company-profile-list.component';
 
@@ -15,6 +16,14 @@ const routes: Routes = [
       {
         path: 'internships',
         component: InternshipListComponent,
+      },
+      {
+        path: 'internships/create',
+        component: InternshipFormComponent,
+      },
+      {
+        path: 'internships/edit/:id',
+        component: InternshipFormComponent,
       },
       {
         path: 'student-profiles',
