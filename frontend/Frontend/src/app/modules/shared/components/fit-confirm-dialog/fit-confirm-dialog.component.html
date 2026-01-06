@@ -11,7 +11,7 @@
 
   <!-- Content -->
   <mat-dialog-content>
-    <p class="dialog-message">{{ getMessage() }}</p>
+    <p class="dialog-message" [innerHTML]="getMessage()"></p>
   </mat-dialog-content>
 
   <!-- Actions -->

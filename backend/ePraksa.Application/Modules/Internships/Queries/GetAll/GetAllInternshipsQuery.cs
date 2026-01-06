@@ -7,7 +7,7 @@ namespace ePraksa.Application.Internships.Queries.GetAll
     {
         public int? CompanyId { get; set; }
         public string? SearchTerm { get; set; }
-        public bool OnlyActive { get; set; } = true;
+        public bool OnlyActive { get; set; } = false;
         public string? Location { get; set; }       
         public int? DurationMin { get; set; }        
     }

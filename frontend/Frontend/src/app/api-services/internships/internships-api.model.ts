@@ -18,9 +18,28 @@ export interface InternshipDto {
 export class GetAllInternshipsQuery extends BasePagedQuery {
     companyId?: number | null;
     searchTerm?: string | null;
-    onlyActive: boolean = true;
-     location?: string;     
-  durationMin?: number; 
+    onlyActive: boolean = false;
+    location?: string;
+    durationMin?: number;
 }
 
 export type GetAllInternshipsResponse = InternshipDto[];
+
+export interface CreateInternshipCommand {
+    name: string;
+    description: string;
+    durationMonths: number;
+    location: string;
+    isActive: boolean;
+    companyId: number;
+}
+
+export interface UpdateInternshipCommand {
+    id: number;
+    name: string;
+    description: string;
+    durationMonths: number;
+    location: string;
+    isActive: boolean;
+    companyId: number;
+}

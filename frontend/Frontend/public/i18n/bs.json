@@ -40,6 +40,7 @@
   "INTERNSHIPS": {
     "TITLE": "Praksa",
     "SUBTITLE": "Upravljanje dostupnim praksama",
+    "ADD_NEW": "Dodaj novu",
     "TABLE": {
       "NAME": "Naziv Pozicije",
       "COMPANY": "Kompanija",
@@ -170,7 +171,7 @@
       "INFO": "Informacija"
     },
     "MESSAGES": {
-      "DELETE_CONFIRM": "Da li ste sigurni da želite obrisati \"{{name}}\"?",
+      "DELETE_CONFIRM": "Da li ste sigurni da želite obrisati <b>{{name}}</b>?",
       "DELETE_WARNING": "Ova akcija se ne može poništiti.",
       "UNSAVED_CHANGES": "Imate nesačuvane izmjene. Da li želite nastaviti?",
       "SUCCESS_SAVE": "Podaci uspješno sačuvani.",

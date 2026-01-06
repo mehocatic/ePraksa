@@ -1,4 +1,5 @@
 import { Component, inject, OnInit } from '@angular/core';
+import { Router, RouterModule } from '@angular/router';
 import { CommonModule } from '@angular/common';
 import { ReactiveFormsModule, FormBuilder, FormGroup } from '@angular/forms';
 import { MatTableModule } from '@angular/material/table';
@@ -12,15 +13,19 @@ import { MatDialog, MatDialogModule } from '@angular/material/dialog'; // ✅ DO
 import { TranslateModule } from '@ngx-translate/core';
 
 import { InternshipsApiService } from '../../../../api-services/internships/internships-api.service';
-import { InternshipDto, GetAllInternshipsQuery } from '../../../../api-services/internships/internships-api.model';
-import { Observable } from 'rxjs';
+import { InternshipDto, GetAllInternshipsQuery, UpdateInternshipCommand } from '../../../../api-services/internships/internships-api.model';
+import { BehaviorSubject, Observable, switchMap } from 'rxjs';
+import { SharedModule } from '../../../shared/shared-module';
+import { FitConfirmDialogComponent } from '../../../shared/components/fit-confirm-dialog/fit-confirm-dialog.component';
+import { DialogButton, DialogType } from '../../../shared/models/dialog-config.model';
+import { MatSlideToggleChange } from '@angular/material/slide-toggle';
 
 @Component({
   selector: 'app-internship-list',
   standalone: true,
   imports: [
     CommonModule, ReactiveFormsModule, MatFormFieldModule, MatInputModule, MatSelectModule, MatCheckboxModule,
-    MatTableModule, MatIconModule, MatButtonModule, MatDialogModule, TranslateModule // ✅ MatDialogModule
+    MatTableModule, MatIconModule, MatButtonModule, MatDialogModule, TranslateModule, RouterModule, SharedModule
   ],
   template: `
     <div class="page-header">
@@ -109,9 +114,16 @@ import { Observable } from 'rxjs';
         <ng-container matColumnDef="status">
           <th mat-header-cell *matHeaderCellDef>{{ 'INTERNSHIPS.TABLE.STATUS' | translate }}</th>
           <td mat-cell *matCellDef="let element">
-            <span class="status-badge" [class.active]="element.isActive">
-              {{ (element.isActive ? 'COMMON.ACTIVE' : 'COMMON.INACTIVE') | translate }}
-            </span>
+            <div class="status-container">
+                <mat-slide-toggle 
+                  [checked]="element.isActive" 
+                  (change)="toggleStatus(element, $event)"
+                  color="primary">
+                </mat-slide-toggle>
+                <span class="status-text" [class.active]="element.isActive">
+                  {{ (element.isActive ? 'COMMON.ACTIVE' : 'COMMON.INACTIVE') | translate }}
+                </span>
+            </div>
           </td>
         </ng-container>
 
@@ -122,7 +134,7 @@ import { Observable } from 'rxjs';
             <button mat-icon-button color="primary" (click)="editInternship(element.id)" matTooltip="Uredi">
               <mat-icon>edit</mat-icon>
             </button>
-            <button mat-icon-button color="warn" (click)="deleteInternship(element.id)" matTooltip="Obriši">
+            <button mat-icon-button color="warn" (click)="deleteInternship(element.id, element.name)" matTooltip="Obriši">
               <mat-icon>delete</mat-icon>
             </button>
           </td>
@@ -156,18 +168,54 @@ import { Observable } from 'rxjs';
       background: rgba(255,255,255,0.05);
       border: 1px solid rgba(255,255,255,0.1);
       border-radius: 12px;
-      display: flex;
-      gap: 1rem;
-      flex-wrap: wrap;
-      align-items: end;
+      
+      form {
+        display: flex;
+        gap: 1.5rem;
+        flex-wrap: wrap;
+        align-items: center; // Centralize alignment for all items
+      }
+
+      ::ng-deep {
+        .mat-mdc-form-field-subscript-wrapper { display: none; } // Remove bottom spacing for better alignment
+        
+        .mat-mdc-form-field-label,
+        .mat-mdc-form-field-input-control {
+          color: white !important;
+        }
+        .mdc-text-field--outlined:not(.mdc-text-field--disabled) .mdc-notched-outline__leading,
+        .mdc-text-field--outlined:not(.mdc-text-field--disabled) .mdc-notched-outline__notch,
+        .mdc-text-field--outlined:not(.mdc-text-field--disabled) .mdc-notched-outline__trailing {
+          border-color: rgba(255, 255, 255, 0.3) !important;
+        }
+        .mat-mdc-select-value, .mat-mdc-select-arrow {
+            color: white !important;
+        }
+        .mat-mdc-checkbox label {
+            color: white !important;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        .mdc-checkbox .mdc-checkbox__native-control:enabled:checked ~ .mdc-checkbox__background {
+            background-color: #3b82f6 !important;
+            border-color: #3b82f6 !important;
+        }
+      }
     }
-    .filter-field { width: 200px; }
-    .filter-checkbox { margin-left: auto; transform: translateY(8px); }
+    .filter-field { width: 180px; }
+    .filter-checkbox { 
+        display: flex;
+        align-items: center;
+        height: 56px; // Match mat-form-field height
+        margin: 0;
+        color: white;
+    }
     .filter-actions { 
       margin-left: auto; 
       display: flex; 
       gap: 0.5rem; 
-      transform: translateY(4px);
+      height: 56px;
+      align-items: center;
     }
 
     .content-card {
@@ -200,18 +248,27 @@ import { Observable } from 'rxjs';
       tr:hover { background-color: rgba(255, 255, 255, 0.02); }
     }
 
-    .status-badge {
-      display: inline-flex;
-      padding: 0.25rem 0.75rem;
-      border-radius: 9999px;
-      font-size: 0.75rem;
-      font-weight: 600;
-      background-color: rgba(239, 68, 68, 0.1);
-      color: #fca5a5;
-      &.active {
-        background-color: rgba(34, 197, 94, 0.1);
-        color: #86efac;
+    .status-container {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      width: 130px; // Fixed width to prevent shifting when text changes
+      
+      .status-text {
+          font-size: 0.85rem;
+          font-weight: 500;
+          color: #9ca3af;
+          width: 70px; // Stabilize text width
+          &.active { color: #86efac; }
       }
+    }
+
+    ::ng-deep .mat-mdc-slide-toggle {
+        --mdc-switch-selected-focus-state-layer-color: #3b82f6;
+        --mdc-switch-selected-handle-color: #3b82f6;
+        --mdc-switch-selected-hover-state-layer-color: #3b82f6;
+        --mdc-switch-selected-pressed-state-layer-color: #3b82f6;
+        --mdc-switch-selected-track-color: rgba(59, 130, 246, 0.5);
     }
 
     .no-data {
@@ -225,15 +282,19 @@ import { Observable } from 'rxjs';
 export class InternshipListComponent implements OnInit {
   private api = inject(InternshipsApiService);
   private fb = inject(FormBuilder);
-  private dialog = inject(MatDialog); // ✅ DODANO
+  private dialog = inject(MatDialog);
+  private router = inject(Router);
 
   internships$!: Observable<InternshipDto[]>;
+  private refresh$ = new BehaviorSubject<void>(undefined);
   filterForm!: FormGroup;
   displayedColumns = ['name', 'company', 'location', 'duration', 'datePosted', 'status', 'actions']; // ✅ + actions
 
   ngOnInit() {
     this.initFilterForm();
-    this.loadInternships();
+    this.internships$ = this.refresh$.pipe(
+      switchMap(() => this.getInternships())
+    );
   }
 
   private initFilterForm() {
@@ -241,21 +302,26 @@ export class InternshipListComponent implements OnInit {
       searchTerm: [''],
       location: [''],
       durationMin: [null],
-      onlyActive: [true],
+      onlyActive: [false],
       companyId: [null]
     });
   }
 
-  loadInternships() {
+  private getInternships() {
+    const onlyActiveValue = this.filterForm.value.onlyActive;
     const filters: any = {
       paging: { page: 1, pageSize: 100 },
       companyId: this.filterForm.value.companyId || undefined,
       searchTerm: this.filterForm.value.searchTerm || undefined,
-      onlyActive: Boolean(this.filterForm.value.onlyActive),
+      onlyActive: onlyActiveValue ? true : false, // Fixed logic: false means show all, true means only active
       location: this.filterForm.value.location || undefined,
       durationMin: this.filterForm.value.durationMin || undefined
     };
-    this.internships$ = this.api.list(filters);
+    return this.api.list(filters);
+  }
+
+  loadInternships() {
+    this.refresh$.next();
   }
 
   onSearch() {
@@ -268,19 +334,61 @@ export class InternshipListComponent implements OnInit {
   }
 
   // ✅ CRUD METODE
-  editInternship(id: number) {
-    window.location.href = `/admin/internships/edit/${id}`;
+  toggleStatus(element: InternshipDto, event: MatSlideToggleChange) {
+    const updatedStatus = event.checked;
+
+    const command: UpdateInternshipCommand = {
+      id: element.id,
+      name: element.name,
+      description: element.description,
+      durationMonths: element.durationMonths,
+      location: element.location,
+      isActive: updatedStatus,
+      companyId: element.companyId
+    };
+
+    this.api.update(element.id, command).subscribe({
+      next: () => {
+        element.isActive = updatedStatus; // Local update to avoid full reload
+        console.log(`Status prakse "${element.name}" promijenjen u: ${updatedStatus ? 'Aktivna' : 'Neaktivna'}`);
+      },
+      error: (err) => {
+        console.error('Toggle status error:', err);
+        event.source.checked = !updatedStatus; // Revert toggle on error
+        this.loadInternships();
+      }
+    });
   }
 
-  deleteInternship(id: number) {
-    if (confirm('Sigurno želiš obrisati ovu praksu?')) { // ✅ SIMPLIFIED bez MatDialog
-      this.api.delete(id).subscribe({
-        next: () => {
-          this.loadInternships(); // refresh liste
-          console.log('Praksa obrisana!');
-        },
-        error: (err) => console.error('Delete error:', err)
-      });
-    }
+  editInternship(id: number) {
+    this.router.navigate(['/admin/internships/edit', id]);
+  }
+
+  deleteInternship(id: number, name: string) {
+    const dialogRef = this.dialog.open(FitConfirmDialogComponent, {
+      width: '400px',
+      data: {
+        type: DialogType.WARNING,
+        titleKey: 'DIALOGS.TITLES.CONFIRM_DELETE',
+        messageKey: 'DIALOGS.MESSAGES.DELETE_CONFIRM',
+        messageParams: { name: name },
+        buttons: [
+          { type: DialogButton.CANCEL },
+          { type: DialogButton.DELETE, color: 'warn' }
+        ]
+      }
+    });
+
+    dialogRef.afterClosed().subscribe(result => {
+      if (result && result.button === DialogButton.DELETE) {
+        this.api.delete(id).subscribe({
+          next: () => {
+            this.loadInternships();
+            console.log('Praksa obrisana!');
+          },
+          error: (err) => console.error('Delete error:', err)
+        });
+      }
+    });
   }
 }
