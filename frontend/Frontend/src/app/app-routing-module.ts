@@ -1,6 +1,6 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
-import {myAuthData, myAuthGuard} from './core/guards/my-auth-guard';
+import { myAuthData, myAuthGuard } from './core/guards/my-auth-guard';
 
 const routes: Routes = [
   {
@@ -18,9 +18,16 @@ const routes: Routes = [
   {
     path: 'client',
     canActivate: [myAuthGuard],
-    data: myAuthData({ requireAuth: true }),// bilo ko logiran
+    data: myAuthData({ requireAuth: true }),
     loadChildren: () =>
       import('./modules/client/client-module').then(m => m.ClientModule)
+  },
+  {
+    path: 'student',
+    canActivate: [myAuthGuard],
+    data: myAuthData({ requireAuth: true }),
+    loadChildren: () =>
+      import('./modules/student/student-module').then(m => m.StudentModule)
   },
   {
     path: '',
@@ -35,4 +42,4 @@ const routes: Routes = [
   imports: [RouterModule.forRoot(routes)],
   exports: [RouterModule]
 })
-export class AppRoutingModule {}
+export class AppRoutingModule { }

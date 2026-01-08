@@ -228,5 +228,21 @@
     "CONFLICT": "Ova akcija je u konfliktu sa postojećim podacima.",
     "VALIDATION": "Provjerite formu za greške.",
     "UNKNOWN": "Nepoznata greška."
+  },
+  "STUDENT_PANEL": {
+    "TITLE": "Studentski Panel",
+    "MENU": {
+      "DASHBOARD": "Dashboard",
+      "IT_INTERNSHIPS": "IT Prakse",
+      "MY_APPLICATIONS": "Moje Prijave",
+      "PROFILE": "Profil",
+      "LOGOUT": "Odjava"
+    }
+  },
+  "STUDENT_DASHBOARD": {
+    "WELCOME_SUBTITLE": "Dobrodošli na vaš studentski portal. Ovdje možete pratiti vaše prijave i pronaći nove IT prakse.",
+    "CARD_TITLE": "Započnite svoju karijeru",
+    "CARD_DESCRIPTION": "Istražite najnovije IT prakse i prijavite se na one koje najbolje odgovaraju vašim vještinama.",
+    "CARD_BUTTON": "Pregledaj prakse"
   }
 }
