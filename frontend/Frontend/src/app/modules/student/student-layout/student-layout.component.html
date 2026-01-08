@@ -1,0 +1,85 @@
+<mat-sidenav-container class="sidenav-container">
+  <!-- SIDEBAR -->
+  <mat-sidenav mode="side" opened class="sidenav">
+    <!-- SIDEBAR HEADER WITH USER INFO -->
+    <div class="sidebar-header">
+      <!-- User Info -->
+      <div class="user-info">
+        <div class="user-avatar">
+          <mat-icon>account_circle</mat-icon>
+        </div>
+        <div class="user-details">
+          <div class="user-email">{{ auth.currentUser()?.email }}</div>
+          <div class="user-role">
+            @if (auth.isStudent()) {
+            <mat-chip class="role-chip student">
+              {{ 'STUDENT_PANEL.TITLE' | translate }}
+            </mat-chip>
+            }
+          </div>
+        </div>
+      </div>
+
+      <!-- Language Selector -->
+      <div class="language-selector">
+        <button mat-icon-button [matMenuTriggerFor]="langMenu" class="lang-button">
+          <span class="flag-icon">{{ getCurrentLanguage()?.flag }}</span>
+          <mat-icon>arrow_drop_down</mat-icon>
+        </button>
+
+        <mat-menu #langMenu="matMenu">
+          <button
+            mat-menu-item
+            *ngFor="let lang of languages"
+            (click)="switchLanguage(lang.code)"
+            [class.active-lang]="currentLang === lang.code"
+          >
+            <span class="flag-icon">{{ lang.flag }}</span>
+            <span>{{ lang.name }}</span>
+            <mat-icon *ngIf="currentLang === lang.code" class="check-icon">check</mat-icon>
+          </button>
+        </mat-menu>
+      </div>
+    </div>
+
+    <!-- STUDENT MENU SECTION -->
+    <mat-nav-list>
+      <div class="nav-section-title">
+        {{ 'STUDENT_PANEL.TITLE' | translate }}
+      </div>
+
+      <a mat-list-item routerLink="/student/dashboard" routerLinkActive="active">
+        <mat-icon matListItemIcon>dashboard</mat-icon>
+        <span matListItemTitle>{{ 'STUDENT_PANEL.MENU.DASHBOARD' | translate }}</span>
+      </a>
+
+      <a mat-list-item routerLink="/student/internships" routerLinkActive="active">
+        <mat-icon matListItemIcon>work</mat-icon>
+        <span matListItemTitle>{{ 'STUDENT_PANEL.MENU.IT_INTERNSHIPS' | translate }}</span>
+      </a>
+
+      <a mat-list-item routerLink="/student/applications" routerLinkActive="active">
+        <mat-icon matListItemIcon>assignment</mat-icon>
+        <span matListItemTitle>{{ 'STUDENT_PANEL.MENU.MY_APPLICATIONS' | translate }}</span>
+      </a>
+
+      <a mat-list-item routerLink="/student/profile" routerLinkActive="active">
+        <mat-icon matListItemIcon>person</mat-icon>
+        <span matListItemTitle>{{ 'STUDENT_PANEL.MENU.PROFILE' | translate }}</span>
+      </a>
+
+      <mat-divider></mat-divider>
+
+      <!-- LOGOUT -->
+      <a mat-list-item routerLink="/auth/logout" routerLinkActive="active" class="logout-item">
+        <mat-icon matListItemIcon>logout</mat-icon>
+        <span matListItemTitle>{{ 'STUDENT_PANEL.MENU.LOGOUT' | translate }}</span>
+      </a>
+    </mat-nav-list>
+  </mat-sidenav>
+
+  <!-- MAIN CONTENT -->
+  <mat-sidenav-content class="main-content">
+    <router-outlet></router-outlet>
+  </mat-sidenav-content>
+</mat-sidenav-container>

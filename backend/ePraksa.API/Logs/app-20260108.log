@@ -1,0 +1,54 @@
+[][2026-01-08 18:28:01 INF] ePraksa API started successfully.
+[][2026-01-08 18:28:02 INF] Now listening on: https://localhost:7260
+[][2026-01-08 18:28:02 INF] Now listening on: http://localhost:5177
+[][2026-01-08 18:28:02 INF] Application started. Press Ctrl+C to shut down.
+[][2026-01-08 18:28:02 INF] Hosting environment: Development
+[][2026-01-08 18:28:02 INF] Content root path: C:\Users\meho\epraksa-student-dash\ePraksa\backend\ePraksa.API
+[][2026-01-08 18:28:21 WRN] [SLOW REQUEST] /api/auth/login took 693 ms
+[][2026-01-08 18:28:21 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 693 ms
+  Request Body: {"email":"hajra@gmail.com","password":"Hajra123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMDE3IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxMDE3IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiaGFqcmFAZ21haWwuY29tIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJ0cnVlIiwiaWF0IjoxNzY3ODkzMzAxLCJqdGkiOiJmYmJlNmZiMjI1NTU0YjA5OTc0ZjljNmNlNTFjOTJmNyIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2Nzg5MzMwMSwiZXhwIjoxNzY3ODk0NTAxLCJpc3MiOiJlUHJha3NhLkFwaSJ9.ou-JF5z6EWOl1UxzQCZkuw9K13zbo8JNHAMatytUr2Y","refreshToken":"Tb9k2wrwbDjUYLu_1lk_iTs_2tC_Z2t9t11rnUOPaAFjBZX3OB3a_WDowH8vUknnhqjjQ84UncOA7VDYkmY9kg","expiresAtUtc":"2026-01-22T17:28:21.476364Z"}
+
+[][2026-01-08 18:28:44 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: POST
+  Status: 200
+  Duration: 165 ms
+  Request Body: {"email":"skylounge@gmail.com","password":"skylounge","userType":"Student"}
+  Response Body: {"id":1018,"email":"skylounge@gmail.com","userType":"Student"}
+
+[][2026-01-08 18:28:44 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 74 ms
+  Request Body: {"email":"skylounge@gmail.com","password":"skylounge","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMDE4IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxMDE4IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoic2t5bG91bmdlQGdtYWlsLmNvbSIsImlzX2FkbWluIjoiZmFsc2UiLCJpc19jb21wYW55IjoiZmFsc2UiLCJpc19zdHVkZW50IjoidHJ1ZSIsImlhdCI6MTc2Nzg5MzMyNCwianRpIjoiZmU4MGM5OTVhMTZiNDg1ZmE1ODMxMWJiZDdkZmZjZDEiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3Njc4OTMzMjQsImV4cCI6MTc2Nzg5NDUyNCwiaXNzIjoiZVByYWtzYS5BcGkifQ.ulrak_CRR5l2ltgWiBBp7PS1E62P6NDWXYZoF5yXzbQ","refreshToken":"XKkIXZ_MY5q801NwleOJvXg9i_gNYoItJYzh7Zvp9FRXI5DUXzWFXOoH8DwAsrK_Eo34N8R1yiHxJEuQ9aMhOQ","expiresAtUtc":"2026-01-22T17:28:44.1280602Z"}
+
+[][2026-01-08 18:28:44 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: POST
+  Status: 200
+  Duration: 77 ms
+  Request Body: {"userId":1018,"firstName":"sky","lastName":"lounge","faculty":"sky"}
+  Response Body: {"id":11,"userId":1018,"firstName":"sky","lastName":"lounge","birthDate":null,"faculty":"sky","cityId":null}
+
+[][2026-01-08 18:31:01 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 78 ms
+  Request Body: {"email":"hajra@gmail.com","password":"Hajra123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMDE3IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxMDE3IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiaGFqcmFAZ21haWwuY29tIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJ0cnVlIiwiaWF0IjoxNzY3ODkzNDYxLCJqdGkiOiIwMGI3MjdjMjkzODM0YmVhODczZmJkNGVmZGZlZmM1MiIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2Nzg5MzQ2MSwiZXhwIjoxNzY3ODk0NjYxLCJpc3MiOiJlUHJha3NhLkFwaSJ9.6eutIV6J1m1cKQElryfLnMKXSh1Hp0shvgHK154Vykg","refreshToken":"BjI7czxpwaN9V0jeOiXHfFcOWj5z_X0EUCWoIBpoGT5IDynTi6pQoi4XINh-qfyGhhcVfzImKDU2jbUf_33vIA","expiresAtUtc":"2026-01-22T17:31:01.9592569Z"}
+
+[][2026-01-08 18:31:17 INF] HTTP Request/Response Log:
+  Path: /api/auth/logout
+  Method: POST
+  Status: 401
+  Duration: 3 ms
+  Request Body: {"refreshToken":"BjI7czxpwaN9V0jeOiXHfFcOWj5z_X0EUCWoIBpoGT5IDynTi6pQoi4XINh-qfyGhhcVfzImKDU2jbUf_33vIA"}
+

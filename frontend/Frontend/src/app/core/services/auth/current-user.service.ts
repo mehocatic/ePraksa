@@ -25,7 +25,7 @@ export class CurrentUserService {
 
     if (user.isAdmin) return '/admin/settings';
     if (user.isCompany) return '/dashboard/company';
-    if (user.isStudent) return '/dashboard/student';
+    if (user.isStudent) return '/student/dashboard';
 
     // Fallback
     return '/auth/login';

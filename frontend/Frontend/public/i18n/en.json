@@ -228,5 +228,21 @@
     "CONFLICT": "This action conflicts with existing data.",
     "VALIDATION": "Please check the form for errors.",
     "UNKNOWN": "Unknown error occurred."
+  },
+  "STUDENT_PANEL": {
+    "TITLE": "Student Panel",
+    "MENU": {
+      "DASHBOARD": "Dashboard",
+      "IT_INTERNSHIPS": "IT Internships",
+      "MY_APPLICATIONS": "My Applications",
+      "PROFILE": "Profile",
+      "LOGOUT": "Logout"
+    }
+  },
+  "STUDENT_DASHBOARD": {
+    "WELCOME_SUBTITLE": "Welcome to your student portal. Here you can track your applications and find new IT internships.",
+    "CARD_TITLE": "Start your career",
+    "CARD_DESCRIPTION": "Explore the latest IT internships and apply for those that best match your skills.",
+    "CARD_BUTTON": "View Internships"
   }
 }
