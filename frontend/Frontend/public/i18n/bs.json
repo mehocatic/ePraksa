@@ -244,5 +244,24 @@
     "CARD_TITLE": "Započnite svoju karijeru",
     "CARD_DESCRIPTION": "Istražite najnovije IT prakse i prijavite se na one koje najbolje odgovaraju vašim vještinama.",
     "CARD_BUTTON": "Pregledaj prakse"
+  },
+  "STUDENT_INTERNSHIPS": {
+    "TITLE": "IT Prakse",
+    "SUBTITLE": "Pronađite idealnu priliku za praksu",
+    "FILTERS": {
+      "SEARCH": "Pretraga",
+      "SEARCH_PLACEHOLDER": "Ključne riječi...",
+      "LOCATION": "Lokacija",
+      "LOCATION_PLACEHOLDER": "npr. Sarajevo",
+      "COMPANY": "Kompanija",
+      "ALL_COMPANIES": "Sve Kompanije",
+      "MIN_DURATION": "Min. Mjeseci",
+      "ONLY_ACTIVE": "Samo Aktivne"
+    },
+    "MONTHS": "mjeseci",
+    "VIEW_DETAILS": "Pogledaj Detalje",
+    "APPLY_NOW": "Prijavi se",
+    "NO_RESULTS": "Nema pronađenih praksi",
+    "NO_RESULTS_HINT": "Pokušajte prilagoditi filtere pretrage"
   }
 }

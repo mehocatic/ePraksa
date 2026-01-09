@@ -4778,11 +4778,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\meho\\epraksa-student-dash\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
+      "projectUniqueName": "C:\\Users\\meho\\studentDashFilter_EPRAKSA\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
       "projectName": "ePraksa.Infrastructure",
-      "projectPath": "C:\\Users\\meho\\epraksa-student-dash\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
+      "projectPath": "C:\\Users\\meho\\studentDashFilter_EPRAKSA\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
       "packagesPath": "C:\\Users\\meho\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\meho\\epraksa-student-dash\\ePraksa\\backend\\ePraksa.Infrastructure\\obj\\",
+      "outputPath": "C:\\Users\\meho\\studentDashFilter_EPRAKSA\\ePraksa\\backend\\ePraksa.Infrastructure\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -4803,14 +4803,14 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\meho\\epraksa-student-dash\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj": {
-              "projectPath": "C:\\Users\\meho\\epraksa-student-dash\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj"
+            "C:\\Users\\meho\\studentDashFilter_EPRAKSA\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj": {
+              "projectPath": "C:\\Users\\meho\\studentDashFilter_EPRAKSA\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj"
             },
-            "C:\\Users\\meho\\epraksa-student-dash\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj": {
-              "projectPath": "C:\\Users\\meho\\epraksa-student-dash\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj"
+            "C:\\Users\\meho\\studentDashFilter_EPRAKSA\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj": {
+              "projectPath": "C:\\Users\\meho\\studentDashFilter_EPRAKSA\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj"
             },
-            "C:\\Users\\meho\\epraksa-student-dash\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
-              "projectPath": "C:\\Users\\meho\\epraksa-student-dash\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj"
+            "C:\\Users\\meho\\studentDashFilter_EPRAKSA\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
+              "projectPath": "C:\\Users\\meho\\studentDashFilter_EPRAKSA\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj"
             }
           }
         }
