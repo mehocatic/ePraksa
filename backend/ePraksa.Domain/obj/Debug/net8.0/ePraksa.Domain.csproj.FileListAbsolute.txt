@@ -76,3 +76,16 @@ C:\Users\meho\epraksa-student-dash\ePraksa\backend\ePraksa.Domain\obj\Debug\net8
 C:\Users\meho\epraksa-student-dash\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\refint\ePraksa.Domain.dll
 C:\Users\meho\epraksa-student-dash\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.pdb
 C:\Users\meho\epraksa-student-dash\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ref\ePraksa.Domain.dll
+C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.Domain\bin\Debug\net8.0\ePraksa.Domain.deps.json
+C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.Domain\bin\Debug\net8.0\ePraksa.Domain.dll
+C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.Domain\bin\Debug\net8.0\ePraksa.Domain.pdb
+C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.csproj.AssemblyReference.cache
+C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.AssemblyInfoInputs.cache
+C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.AssemblyInfo.cs
+C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.csproj.CoreCompileInputs.cache
+C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.sourcelink.json
+C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.dll
+C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\refint\ePraksa.Domain.dll
+C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ePraksa.Domain.pdb
+C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.Domain\obj\Debug\net8.0\ref\ePraksa.Domain.dll

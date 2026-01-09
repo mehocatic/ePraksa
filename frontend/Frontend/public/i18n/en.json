@@ -244,5 +244,24 @@
     "CARD_TITLE": "Start your career",
     "CARD_DESCRIPTION": "Explore the latest IT internships and apply for those that best match your skills.",
     "CARD_BUTTON": "View Internships"
+  },
+  "STUDENT_INTERNSHIPS": {
+    "TITLE": "IT Internships",
+    "SUBTITLE": "Find your perfect internship opportunity",
+    "FILTERS": {
+      "SEARCH": "Search",
+      "SEARCH_PLACEHOLDER": "Keywords...",
+      "LOCATION": "Location",
+      "LOCATION_PLACEHOLDER": "e.g. Sarajevo",
+      "COMPANY": "Company",
+      "ALL_COMPANIES": "All Companies",
+      "MIN_DURATION": "Min. Months",
+      "ONLY_ACTIVE": "Only Active"
+    },
+    "MONTHS": "months",
+    "VIEW_DETAILS": "View Details",
+    "APPLY_NOW": "Apply Now",
+    "NO_RESULTS": "No internships found",
+    "NO_RESULTS_HINT": "Try adjusting your search filters"
   }
 }

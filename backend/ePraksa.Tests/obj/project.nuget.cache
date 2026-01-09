@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "6aoq4x3p9DE=",
+  "dgSpecHash": "XGg2fuskiP8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\meho\\epraksa-student-dash\\ePraksa\\backend\\ePraksa.Tests\\ePraksa.Tests.csproj",
+  "projectFilePath": "C:\\Users\\meho\\studentDashFilter_EPRAKSA\\ePraksa\\backend\\ePraksa.Tests\\ePraksa.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\meho\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\meho\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

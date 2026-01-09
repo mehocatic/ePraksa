@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "/ewn1Dr2Uqw=",
+  "dgSpecHash": "vk8SjXrYWuU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\meho\\epraksa-student-dash\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj",
+  "projectFilePath": "C:\\Users\\meho\\studentDashFilter_EPRAKSA\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\meho\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.9\\microsoft.extensions.configuration.abstractions.9.0.9.nupkg.sha512",
     "C:\\Users\\meho\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512",

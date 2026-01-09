@@ -291,7 +291,7 @@ export class InternshipListComponent extends BaseListPagedComponent<InternshipDt
   constructor() {
     super();
     this.request = new GetAllInternshipsQuery();
-    this.request.paging.pageSize = 5; // Default 5 items per page
+    this.request.paging.pageSize = 6; // Default 6 items per page
   }
 
   ngOnInit() {

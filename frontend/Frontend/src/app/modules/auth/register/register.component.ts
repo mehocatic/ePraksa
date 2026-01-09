@@ -169,7 +169,7 @@ export class RegisterComponent extends BaseComponent {
       next: () => {
         this.stopLoading();
         // Use CurrentUserService to get the correct route, or hardcode the correct new path
-        const target = this.selectedRole === 'student' ? '/student/dashboard' : '/dashboard/company';
+        const target = this.selectedRole === 'student' ? '/student/dashboard' : '/company/dashboard';
         this.router.navigate([target]);
       },
       error: (err) => {
