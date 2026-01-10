@@ -5,6 +5,7 @@ import { StudentDashboardComponent } from './student-dashboard/student-dashboard
 import { StudentInternshipsComponent } from './student-internships/student-internships.component';
 import { StudentApplicationsComponent } from './student-applications/student-applications.component';
 import { StudentProfileComponent } from './student-profile/student-profile.component';
+import { StudentFavoritesComponent } from './student-favorites/student-favorites.component';
 
 const routes: Routes = [
     {
@@ -22,6 +23,10 @@ const routes: Routes = [
             {
                 path: 'applications',
                 component: StudentApplicationsComponent
+            },
+            {
+                path: 'favorites',
+                component: StudentFavoritesComponent
             },
             {
                 path: 'profile',

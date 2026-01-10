@@ -181,6 +181,38 @@
             color: #86efac;
         }
     }
+
+    .favorite-btn {
+        color: #ef4444; // Red default (strokes)
+        transition: all 0.2s ease;
+
+        &.active {
+            // color: #ef4444; // Already red, but keeping valid
+
+            mat-icon {
+                animation: heartBeat 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+        }
+
+        &:hover {
+            color: #f87171;
+            background: rgba(239, 68, 68, 0.1);
+        }
+    }
+}
+
+@keyframes heartBeat {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.3);
+    }
+
+    100% {
+        transform: scale(1);
+    }
 }
 
 .card-body {

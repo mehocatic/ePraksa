@@ -1,10 +1,12 @@
 import { Component, OnInit, inject } from '@angular/core';
 import { FormBuilder, FormGroup } from '@angular/forms';
 import { trigger, transition, style, animate, query, stagger } from '@angular/animations';
+import { Observable } from 'rxjs';
 import { BaseListPagedComponent } from '../../../core/components/base-classes/base-list-paged-component';
 import { InternshipDto, GetAllInternshipsQuery } from '../../../api-services/internships/internships-api.model';
 import { InternshipsApiService } from '../../../api-services/internships/internships-api.service';
 import { CompanyProfilesApi, CompanyProfileDto } from '../../../api-services/company-profiles/company-profiles-api';
+import { FavoriteInternshipsApiService } from '../../../api-services/favorite-internships/favorite-internships-api.service';
 
 @Component({
   selector: 'app-student-internships',
@@ -29,10 +31,12 @@ import { CompanyProfilesApi, CompanyProfileDto } from '../../../api-services/com
 export class StudentInternshipsComponent extends BaseListPagedComponent<InternshipDto, GetAllInternshipsQuery> implements OnInit {
   private api = inject(InternshipsApiService);
   private companyApi = inject(CompanyProfilesApi);
+  private favoritesApi = inject(FavoriteInternshipsApiService);
   private fb = inject(FormBuilder);
 
   filterForm!: FormGroup;
   companies: CompanyProfileDto[] = [];
+  favoriteInternshipIds: Set<number> = new Set();
 
   constructor() {
     super();
@@ -44,6 +48,7 @@ export class StudentInternshipsComponent extends BaseListPagedComponent<Internsh
   ngOnInit(): void {
     this.initFilterForm();
     this.loadCompanies();
+    this.loadFavorites();
     this.loadData();
   }
 
@@ -53,7 +58,7 @@ export class StudentInternshipsComponent extends BaseListPagedComponent<Internsh
       location: [''],
       durationMin: [null],
       companyId: [null],
-      onlyActive: [true] // Included in filter to allow checking inactive if needed, or just strict param
+      onlyActive: [true] 
     });
   }
 
@@ -61,6 +66,15 @@ export class StudentInternshipsComponent extends BaseListPagedComponent<Internsh
     this.companyApi.list().subscribe({
       next: (data) => this.companies = data,
       error: (err) => console.error('Error loading companies', err)
+    });
+  }
+
+  private loadFavorites() {
+    this.favoritesApi.list().subscribe({
+      next: (data) => {
+        this.favoriteInternshipIds = new Set(data.map(x => x.id));
+      },
+      error: (err) => console.error('Error loading favorites', err)
     });
   }
 
@@ -95,9 +109,43 @@ export class StudentInternshipsComponent extends BaseListPagedComponent<Internsh
     this.loadData();
   }
 
-  // Placeholder for future implementation
+  isFavorite(internshipId: number): boolean {
+    return this.favoriteInternshipIds.has(internshipId);
+  }
+
+  toggleFavorite(internship: InternshipDto, event: Event) {
+    event.stopPropagation(); // Prevent card click
+    const id = internship.id;
+    const wasFavorite = this.isFavorite(id);
+
+    // Optimistic Update: Update UI immediately
+    if (wasFavorite) {
+      this.favoriteInternshipIds.delete(id);
+    } else {
+      this.favoriteInternshipIds.add(id);
+    }
+
+    const action$: Observable<any> = wasFavorite
+      ? this.favoritesApi.delete(id)
+      : this.favoritesApi.create(id);
+
+    action$.subscribe({
+      next: () => {
+        console.log(wasFavorite ? 'Removed from favorites' : 'Added to favorites');
+      },
+      error: (err: any) => {
+        // Revert on error
+        console.error('Error updating favorite', err);
+        if (wasFavorite) {
+          this.favoriteInternshipIds.add(id);
+        } else {
+          this.favoriteInternshipIds.delete(id);
+        }
+      }
+    });
+  }
+
   apply(internship: InternshipDto) {
     console.log('Applying for:', internship);
-    // TODO: Navigate to application form or open dialog
   }
 }

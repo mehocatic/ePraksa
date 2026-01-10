@@ -7,6 +7,7 @@ import { StudentDashboardComponent } from './student-dashboard/student-dashboard
 import { StudentInternshipsComponent } from './student-internships/student-internships.component';
 import { StudentApplicationsComponent } from './student-applications/student-applications.component';
 import { StudentProfileComponent } from './student-profile/student-profile.component';
+import { StudentFavoritesComponent } from './student-favorites/student-favorites.component';
 
 @NgModule({
     declarations: [
@@ -14,7 +15,8 @@ import { StudentProfileComponent } from './student-profile/student-profile.compo
         StudentDashboardComponent,
         StudentInternshipsComponent,
         StudentApplicationsComponent,
-        StudentProfileComponent
+        StudentProfileComponent,
+        StudentFavoritesComponent
     ],
     imports: [
         CommonModule,

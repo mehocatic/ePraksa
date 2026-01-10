@@ -70,8 +70,17 @@
                         <h4>{{ item.name }}</h4>
                         <span class="company-name">{{ item.companyName }}</span>
                     </div>
-                    <div class="status-badge" [class.active]="item.isActive">
-                        {{ (item.isActive ? 'COMMON.ACTIVE' : 'COMMON.INACTIVE') | translate }}
+
+                    <div class="actions"
+                        style="display: flex; flex-direction: column; align-items: flex-end; gap: 0.5rem;">
+                        <div class="status-badge" [class.active]="item.isActive">
+                            {{ (item.isActive ? 'COMMON.ACTIVE' : 'COMMON.INACTIVE') | translate }}
+                        </div>
+                        <button mat-icon-button class="favorite-btn" (click)="toggleFavorite(item, $event)"
+                            [class.active]="isFavorite(item.id)"
+                            [matTooltip]="isFavorite(item.id) ? 'Unfavorite' : 'Favorite'">
+                            <mat-icon>{{ isFavorite(item.id) ? 'favorite' : 'favorite_border' }}</mat-icon>
+                        </button>
                     </div>
                 </div>
 
