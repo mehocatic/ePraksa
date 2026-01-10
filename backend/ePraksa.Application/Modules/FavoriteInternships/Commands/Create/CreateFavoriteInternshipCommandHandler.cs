@@ -44,11 +44,20 @@ namespace ePraksa.Application.Modules.FavoriteInternships.Commands.Create
 
             // Check if already favorite
             var existingFavorite = await _context.FavoriteInternships
+                .IgnoreQueryFilters()
                 .FirstOrDefaultAsync(f => f.ProfileId == studentProfile.Id && f.InternshipId == request.InternshipId, cancellationToken);
 
             if (existingFavorite != null)
             {
-                return existingFavorite.Id; // Already favorite, return existing ID
+                // If it was deleted, restore it
+                if (existingFavorite.IsDeleted)
+                {
+                    existingFavorite.IsDeleted = false;
+                    existingFavorite.DateAdded = DateTime.UtcNow;
+                    await _context.SaveChangesAsync(cancellationToken);
+                }
+
+                return existingFavorite.Id;
             }
 
             var entity = new FavoriteInternship
@@ -58,8 +67,6 @@ namespace ePraksa.Application.Modules.FavoriteInternships.Commands.Create
                 DateAdded = DateTime.UtcNow
             };
 
-            // Assuming BaseEntity sets CreatedAt etc. or DateAdded handles it. 
-            // FavoriteInternship entity has DateAdded property as per strict check.
 
             _context.FavoriteInternships.Add(entity);
             await _context.SaveChangesAsync(cancellationToken);

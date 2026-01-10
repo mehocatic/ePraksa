@@ -74,6 +74,7 @@
   "COMMON": {
     "YES": "Yes",
     "NO": "No",
+    "ITEMS": "items",
     "CANCEL": "Cancel",
     "SAVE": "Save",
     "DELETE": "Delete",
@@ -236,7 +237,8 @@
       "IT_INTERNSHIPS": "IT Internships",
       "MY_APPLICATIONS": "My Applications",
       "PROFILE": "Profile",
-      "LOGOUT": "Logout"
+      "LOGOUT": "Logout",
+      "FAVORITES": "Favorites"
     }
   },
   "STUDENT_DASHBOARD": {
@@ -263,5 +265,10 @@
     "APPLY_NOW": "Apply Now",
     "NO_RESULTS": "No internships found",
     "NO_RESULTS_HINT": "Try adjusting your search filters"
+  },
+  "STUDENT_FAVORITES": {
+    "NO_RESULTS": "No favorites yet",
+    "NO_RESULTS_HINT": "Mark internships as favorite to see them here",
+    "BROWSE_INTERNSHIPS": "Browse Internships"
   }
 }

@@ -461,3 +461,357 @@ System.Collections.Generic.KeyNotFoundException: Student profile not found for c
 }
   Response Body: 2
 
+[][2026-01-10 12:10:00 INF] ePraksa API started successfully.
+[][2026-01-10 12:10:01 INF] Now listening on: https://localhost:7260
+[][2026-01-10 12:10:01 INF] Now listening on: http://localhost:5177
+[][2026-01-10 12:10:01 INF] Application started. Press Ctrl+C to shut down.
+[][2026-01-10 12:10:01 INF] Hosting environment: Development
+[][2026-01-10 12:10:01 INF] Content root path: C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.API
+[][2026-01-10 12:10:29 WRN] [SLOW REQUEST] /api/auth/login took 767 ms
+[][2026-01-10 12:10:29 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 767 ms
+  Request Body: {"email":"hajra@gmail.com","password":"Hajra123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMDE3IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxMDE3IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiaGFqcmFAZ21haWwuY29tIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJ0cnVlIiwiaWF0IjoxNzY4MDQzNDI5LCJqdGkiOiIxZTY1Zjc3MWQyMTY0YzM3OTQ2ZmJiZmM4ODEzNzcyNSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODA0MzQyOSwiZXhwIjoxNzY4MDQ0NjI5LCJpc3MiOiJlUHJha3NhLkFwaSJ9.NHMK0moPfYuWx7Dn3uc1H8CNdDQvOtioiqrm551uWJI","refreshToken":"WKOEfqGjFfqIXpd8MDvjvSTlTRx6UbfXZr2dKdTPv2_6cnWrz9y9d8ojZOgPVlr3L3uw6u91X4p9ibJD2bivGw","expiresAtUtc":"2026-01-24T11:10:29.0699561Z"}
+
+[][2026-01-10 12:10:31 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-10 12:10:31 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-10 12:10:31 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 294 ms
+  Response Body: [{"id":2,"name":"Mujo doo","description":"Mujina firma","website":"mujo.ba","cityId":3,"cityName":"Tuzla","userId":1008,"userEmail":"mujo@gmail.ba"},{"id":3,"name":"GAT doo","description":"cnc/it company\n","website":"gat.ba","cityId":null,"cityName":null,"userId":1011,"userEmail":"gat@gmail.com"}]
+
+[][2026-01-10 12:10:31 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 319 ms
+  Response Body: [{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":8,"name":"Test 1","description":"teat1","durationMonths":12,"location":"Sana","datePosted":"2026-01-06T14:12:18.5092268","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}]
+
+[][2026-01-10 12:10:31 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 319 ms
+  Response Body: {"totalItems":11,"items":[{"id":3,"name":"Senior Developer (Java)","description":"senior developer with 3+ years of exs","durationMonths":1,"location":"Banja Luka","datePosted":"2025-12-07T11:25:55.7353607","dateEnd":"2026-01-07T11:24:49.125","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":7,"name":"Junior Angular Intern","description":"junior intern","durationMonths":12,"location":"Prijedor","datePosted":"2026-01-06T13:58:46.2626487","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":8,"name":"Test 1","description":"teat1","durationMonths":12,"location":"Sana","datePosted":"2026-01-06T14:12:18.5092268","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":9,"name":"teST 2","description":"teat2","durationMonths":5,"location":"Prijedor","datePosted":"2026-01-06T14:12:35.3547218","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}],"totalPages":2,"pageSize":6,"currentPage":1}
+
+[][2026-01-10 12:10:33 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 115 ms
+  Request Body: {"internshipId":3}
+  Response Body: 4
+
+[][2026-01-10 12:10:36 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships/3
+  Method: DELETE
+  Status: 204
+  Duration: 47 ms
+
+[][2026-01-10 12:10:37 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships/5
+  Method: DELETE
+  Status: 204
+  Duration: 15 ms
+
+[][2026-01-10 12:10:38 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships/6
+  Method: DELETE
+  Status: 204
+  Duration: 16 ms
+
+[][2026-01-10 12:10:39 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships/8
+  Method: DELETE
+  Status: 204
+  Duration: 20 ms
+
+[][2026-01-10 12:10:40 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-10 12:10:40 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-10 12:10:40 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 45 ms
+  Response Body: {"totalItems":11,"items":[{"id":10,"name":"test 111","description":"test 111","durationMonths":5,"location":"Sana","datePosted":"2026-01-06T14:18:31.9524664","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":11,"name":"Novi","description":"test","durationMonths":12,"location":"remote","datePosted":"2026-01-06T14:19:30.875691","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":14,"name":"Software Engineer Intern","description":"This is a test internship description.","durationMonths":3,"location":"Sarajevo","datePosted":"2026-01-06T16:53:40.1441309","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":16,"name":"testfavorite","description":"test","durationMonths":2,"location":"Sana","datePosted":"2026-01-09T17:43:41.1564542","dateEnd":"2026-03-09T17:43:14.608","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}],"totalPages":2,"pageSize":6,"currentPage":2}
+
+[][2026-01-10 12:10:51 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 19 ms
+  Response Body: [{"id":2,"name":"Mujo doo","description":"Mujina firma","website":"mujo.ba","cityId":3,"cityName":"Tuzla","userId":1008,"userEmail":"mujo@gmail.ba"},{"id":3,"name":"GAT doo","description":"cnc/it company\n","website":"gat.ba","cityId":null,"cityName":null,"userId":1011,"userEmail":"gat@gmail.com"}]
+
+[][2026-01-10 12:10:51 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 56 ms
+  Response Body: {"totalItems":11,"items":[{"id":3,"name":"Senior Developer (Java)","description":"senior developer with 3+ years of exs","durationMonths":1,"location":"Banja Luka","datePosted":"2025-12-07T11:25:55.7353607","dateEnd":"2026-01-07T11:24:49.125","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":7,"name":"Junior Angular Intern","description":"junior intern","durationMonths":12,"location":"Prijedor","datePosted":"2026-01-06T13:58:46.2626487","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":8,"name":"Test 1","description":"teat1","durationMonths":12,"location":"Sana","datePosted":"2026-01-06T14:12:18.5092268","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":9,"name":"teST 2","description":"teat2","durationMonths":5,"location":"Prijedor","datePosted":"2026-01-06T14:12:35.3547218","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}],"totalPages":2,"pageSize":6,"currentPage":1}
+
+[][2026-01-10 12:10:51 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 73 ms
+  Response Body: [{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}]
+
+[][2026-01-10 12:10:56 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 24 ms
+  Response Body: {"totalItems":11,"items":[{"id":3,"name":"Senior Developer (Java)","description":"senior developer with 3+ years of exs","durationMonths":1,"location":"Banja Luka","datePosted":"2025-12-07T11:25:55.7353607","dateEnd":"2026-01-07T11:24:49.125","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":7,"name":"Junior Angular Intern","description":"junior intern","durationMonths":12,"location":"Prijedor","datePosted":"2026-01-06T13:58:46.2626487","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":8,"name":"Test 1","description":"teat1","durationMonths":12,"location":"Sana","datePosted":"2026-01-06T14:12:18.5092268","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":9,"name":"teST 2","description":"teat2","durationMonths":5,"location":"Prijedor","datePosted":"2026-01-06T14:12:35.3547218","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":10,"name":"test 111","description":"test 111","durationMonths":5,"location":"Sana","datePosted":"2026-01-06T14:18:31.9524664","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":11,"name":"Novi","description":"test","durationMonths":12,"location":"remote","datePosted":"2026-01-06T14:19:30.875691","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":14,"name":"Software Engineer Intern","description":"This is a test internship description.","durationMonths":3,"location":"Sarajevo","datePosted":"2026-01-06T16:53:40.1441309","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":16,"name":"testfavorite","description":"test","durationMonths":2,"location":"Sana","datePosted":"2026-01-09T17:43:41.1564542","dateEnd":"2026-03-09T17:43:14.608","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}],"totalPages":1,"pageSize":15,"currentPage":1}
+
+[][2026-01-10 12:18:36 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 45 ms
+  Response Body: [{"id":2,"name":"Mujo doo","description":"Mujina firma","website":"mujo.ba","cityId":3,"cityName":"Tuzla","userId":1008,"userEmail":"mujo@gmail.ba"},{"id":3,"name":"GAT doo","description":"cnc/it company\n","website":"gat.ba","cityId":null,"cityName":null,"userId":1011,"userEmail":"gat@gmail.com"}]
+
+[][2026-01-10 12:18:36 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 52 ms
+  Response Body: [{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}]
+
+[][2026-01-10 12:18:36 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 60 ms
+  Response Body: {"totalItems":11,"items":[{"id":3,"name":"Senior Developer (Java)","description":"senior developer with 3+ years of exs","durationMonths":1,"location":"Banja Luka","datePosted":"2025-12-07T11:25:55.7353607","dateEnd":"2026-01-07T11:24:49.125","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":7,"name":"Junior Angular Intern","description":"junior intern","durationMonths":12,"location":"Prijedor","datePosted":"2026-01-06T13:58:46.2626487","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":8,"name":"Test 1","description":"teat1","durationMonths":12,"location":"Sana","datePosted":"2026-01-06T14:12:18.5092268","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":9,"name":"teST 2","description":"teat2","durationMonths":5,"location":"Prijedor","datePosted":"2026-01-06T14:12:35.3547218","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}],"totalPages":2,"pageSize":6,"currentPage":1}
+
+[][2026-01-10 12:19:03 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 17 ms
+  Response Body: [{"id":2,"name":"Mujo doo","description":"Mujina firma","website":"mujo.ba","cityId":3,"cityName":"Tuzla","userId":1008,"userEmail":"mujo@gmail.ba"},{"id":3,"name":"GAT doo","description":"cnc/it company\n","website":"gat.ba","cityId":null,"cityName":null,"userId":1011,"userEmail":"gat@gmail.com"}]
+
+[][2026-01-10 12:19:03 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 27 ms
+  Response Body: [{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}]
+
+[][2026-01-10 12:19:03 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 34 ms
+  Response Body: {"totalItems":11,"items":[{"id":3,"name":"Senior Developer (Java)","description":"senior developer with 3+ years of exs","durationMonths":1,"location":"Banja Luka","datePosted":"2025-12-07T11:25:55.7353607","dateEnd":"2026-01-07T11:24:49.125","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":7,"name":"Junior Angular Intern","description":"junior intern","durationMonths":12,"location":"Prijedor","datePosted":"2026-01-06T13:58:46.2626487","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":8,"name":"Test 1","description":"teat1","durationMonths":12,"location":"Sana","datePosted":"2026-01-06T14:12:18.5092268","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":9,"name":"teST 2","description":"teat2","durationMonths":5,"location":"Prijedor","datePosted":"2026-01-06T14:12:35.3547218","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}],"totalPages":2,"pageSize":6,"currentPage":1}
+
+[][2026-01-10 12:19:09 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 12 ms
+  Response Body: [{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}]
+
+[][2026-01-10 12:19:14 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 6 ms
+  Response Body: [{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}]
+
+[][2026-01-10 12:19:14 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 5 ms
+  Response Body: [{"id":2,"name":"Mujo doo","description":"Mujina firma","website":"mujo.ba","cityId":3,"cityName":"Tuzla","userId":1008,"userEmail":"mujo@gmail.ba"},{"id":3,"name":"GAT doo","description":"cnc/it company\n","website":"gat.ba","cityId":null,"cityName":null,"userId":1011,"userEmail":"gat@gmail.com"}]
+
+[][2026-01-10 12:19:14 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 18 ms
+  Response Body: {"totalItems":11,"items":[{"id":3,"name":"Senior Developer (Java)","description":"senior developer with 3+ years of exs","durationMonths":1,"location":"Banja Luka","datePosted":"2025-12-07T11:25:55.7353607","dateEnd":"2026-01-07T11:24:49.125","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":7,"name":"Junior Angular Intern","description":"junior intern","durationMonths":12,"location":"Prijedor","datePosted":"2026-01-06T13:58:46.2626487","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":8,"name":"Test 1","description":"teat1","durationMonths":12,"location":"Sana","datePosted":"2026-01-06T14:12:18.5092268","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":9,"name":"teST 2","description":"teat2","durationMonths":5,"location":"Prijedor","datePosted":"2026-01-06T14:12:35.3547218","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}],"totalPages":2,"pageSize":6,"currentPage":1}
+
+[][2026-01-10 12:19:16 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 14 ms
+  Request Body: {"internshipId":3}
+  Response Body: 4
+
+[][2026-01-10 12:19:16 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 9 ms
+  Request Body: {"internshipId":5}
+  Response Body: 3
+
+[][2026-01-10 12:19:17 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 7 ms
+  Request Body: {"internshipId":6}
+  Response Body: 5
+
+[][2026-01-10 12:19:18 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 6 ms
+  Response Body: [{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":3,"name":"Senior Developer (Java)","description":"senior developer with 3+ years of exs","durationMonths":1,"location":"Banja Luka","datePosted":"2025-12-07T11:25:55.7353607","dateEnd":"2026-01-07T11:24:49.125","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}]
+
+[][2026-01-10 12:19:22 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 7 ms
+  Response Body: [{"id":2,"name":"Mujo doo","description":"Mujina firma","website":"mujo.ba","cityId":3,"cityName":"Tuzla","userId":1008,"userEmail":"mujo@gmail.ba"},{"id":3,"name":"GAT doo","description":"cnc/it company\n","website":"gat.ba","cityId":null,"cityName":null,"userId":1011,"userEmail":"gat@gmail.com"}]
+
+[][2026-01-10 12:19:22 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 7 ms
+  Response Body: [{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":3,"name":"Senior Developer (Java)","description":"senior developer with 3+ years of exs","durationMonths":1,"location":"Banja Luka","datePosted":"2025-12-07T11:25:55.7353607","dateEnd":"2026-01-07T11:24:49.125","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}]
+
+[][2026-01-10 12:19:22 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 20 ms
+  Response Body: {"totalItems":11,"items":[{"id":3,"name":"Senior Developer (Java)","description":"senior developer with 3+ years of exs","durationMonths":1,"location":"Banja Luka","datePosted":"2025-12-07T11:25:55.7353607","dateEnd":"2026-01-07T11:24:49.125","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":7,"name":"Junior Angular Intern","description":"junior intern","durationMonths":12,"location":"Prijedor","datePosted":"2026-01-06T13:58:46.2626487","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":8,"name":"Test 1","description":"teat1","durationMonths":12,"location":"Sana","datePosted":"2026-01-06T14:12:18.5092268","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":9,"name":"teST 2","description":"teat2","durationMonths":5,"location":"Prijedor","datePosted":"2026-01-06T14:12:35.3547218","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}],"totalPages":2,"pageSize":6,"currentPage":1}
+
+[][2026-01-10 12:19:23 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 6 ms
+  Request Body: {"internshipId":8}
+  Response Body: 6
+
+[][2026-01-10 12:19:24 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 7 ms
+  Request Body: {"internshipId":7}
+  Response Body: 8
+
+[][2026-01-10 12:19:25 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 8 ms
+  Request Body: {"internshipId":9}
+  Response Body: 7
+
+[][2026-01-10 12:19:26 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 13 ms
+  Response Body: {"totalItems":11,"items":[{"id":10,"name":"test 111","description":"test 111","durationMonths":5,"location":"Sana","datePosted":"2026-01-06T14:18:31.9524664","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":11,"name":"Novi","description":"test","durationMonths":12,"location":"remote","datePosted":"2026-01-06T14:19:30.875691","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":14,"name":"Software Engineer Intern","description":"This is a test internship description.","durationMonths":3,"location":"Sarajevo","datePosted":"2026-01-06T16:53:40.1441309","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":16,"name":"testfavorite","description":"test","durationMonths":2,"location":"Sana","datePosted":"2026-01-09T17:43:41.1564542","dateEnd":"2026-03-09T17:43:14.608","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}],"totalPages":2,"pageSize":6,"currentPage":2}
+
+[][2026-01-10 12:19:27 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 8 ms
+  Request Body: {"internshipId":10}
+  Response Body: 24
+
+[][2026-01-10 12:19:27 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 10 ms
+  Request Body: {"internshipId":11}
+  Response Body: 22
+
+[][2026-01-10 12:19:29 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 5 ms
+  Request Body: {"internshipId":14}
+  Response Body: 23
+
+[][2026-01-10 12:19:30 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 6 ms
+  Response Body: [{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":3,"name":"Senior Developer (Java)","description":"senior developer with 3+ years of exs","durationMonths":1,"location":"Banja Luka","datePosted":"2025-12-07T11:25:55.7353607","dateEnd":"2026-01-07T11:24:49.125","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":8,"name":"Test 1","description":"teat1","durationMonths":12,"location":"Sana","datePosted":"2026-01-06T14:12:18.5092268","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":9,"name":"teST 2","description":"teat2","durationMonths":5,"location":"Prijedor","datePosted":"2026-01-06T14:12:35.3547218","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":7,"name":"Junior Angular Intern","description":"junior intern","durationMonths":12,"location":"Prijedor","datePosted":"2026-01-06T13:58:46.2626487","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":11,"name":"Novi","description":"test","durationMonths":12,"location":"remote","datePosted":"2026-01-06T14:19:30.875691","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":14,"name":"Software Engineer Intern","description":"This is a test internship description.","durationMonths":3,"location":"Sarajevo","datePosted":"2026-01-06T16:53:40.1441309","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":10,"name":"test 111","description":"test 111","durationMonths":5,"location":"Sana","datePosted":"2026-01-06T14:18:31.9524664","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}]
+
+[][2026-01-10 12:19:45 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships/3
+  Method: DELETE
+  Status: 204
+  Duration: 8 ms
+
+[][2026-01-10 12:19:49 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 12 ms
+  Response Body: [{"id":2,"name":"Mujo doo","description":"Mujina firma","website":"mujo.ba","cityId":3,"cityName":"Tuzla","userId":1008,"userEmail":"mujo@gmail.ba"},{"id":3,"name":"GAT doo","description":"cnc/it company\n","website":"gat.ba","cityId":null,"cityName":null,"userId":1011,"userEmail":"gat@gmail.com"}]
+
+[][2026-01-10 12:19:49 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 28 ms
+  Response Body: [{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":8,"name":"Test 1","description":"teat1","durationMonths":12,"location":"Sana","datePosted":"2026-01-06T14:12:18.5092268","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":9,"name":"teST 2","description":"teat2","durationMonths":5,"location":"Prijedor","datePosted":"2026-01-06T14:12:35.3547218","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":7,"name":"Junior Angular Intern","description":"junior intern","durationMonths":12,"location":"Prijedor","datePosted":"2026-01-06T13:58:46.2626487","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":11,"name":"Novi","description":"test","durationMonths":12,"location":"remote","datePosted":"2026-01-06T14:19:30.875691","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":14,"name":"Software Engineer Intern","description":"This is a test internship description.","durationMonths":3,"location":"Sarajevo","datePosted":"2026-01-06T16:53:40.1441309","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":10,"name":"test 111","description":"test 111","durationMonths":5,"location":"Sana","datePosted":"2026-01-06T14:18:31.9524664","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}]
+
+[][2026-01-10 12:19:49 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 38 ms
+  Response Body: {"totalItems":11,"items":[{"id":3,"name":"Senior Developer (Java)","description":"senior developer with 3+ years of exs","durationMonths":1,"location":"Banja Luka","datePosted":"2025-12-07T11:25:55.7353607","dateEnd":"2026-01-07T11:24:49.125","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":7,"name":"Junior Angular Intern","description":"junior intern","durationMonths":12,"location":"Prijedor","datePosted":"2026-01-06T13:58:46.2626487","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":8,"name":"Test 1","description":"teat1","durationMonths":12,"location":"Sana","datePosted":"2026-01-06T14:12:18.5092268","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":9,"name":"teST 2","description":"teat2","durationMonths":5,"location":"Prijedor","datePosted":"2026-01-06T14:12:35.3547218","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}],"totalPages":2,"pageSize":6,"currentPage":1}
+
+[][2026-01-10 12:48:34 INF] ePraksa API started successfully.
+[][2026-01-10 12:48:34 INF] Now listening on: https://localhost:7260
+[][2026-01-10 12:48:34 INF] Now listening on: http://localhost:5177
+[][2026-01-10 12:48:34 INF] Application started. Press Ctrl+C to shut down.
+[][2026-01-10 12:48:34 INF] Hosting environment: Development
+[][2026-01-10 12:48:34 INF] Content root path: C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.API
+[][2026-01-10 12:49:27 WRN] [SLOW REQUEST] /api/auth/login took 586 ms
+[][2026-01-10 12:49:27 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 586 ms
+  Request Body: {"email":"hajra@gmail.com","password":"Hajra123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMDE3IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxMDE3IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiaGFqcmFAZ21haWwuY29tIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJ0cnVlIiwiaWF0IjoxNzY4MDQ1NzY3LCJqdGkiOiIyOTJmZmQyMWQ4YWQ0NTBhODk1YTRjMDhlZDg0N2M5YyIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODA0NTc2NywiZXhwIjoxNzY4MDQ2OTY3LCJpc3MiOiJlUHJha3NhLkFwaSJ9.uE4DNKQKIda01dnif5mOJBWU_tGucFhRgiXrQIpqfc0","refreshToken":"HkZ8Fgn-_pZ28BkPWsAl3I_noHsghGZr1iN6AbabUErVlsO7vt2TmThTphA4ojwODZ3EWpX_wChjyfPXElIB6g","expiresAtUtc":"2026-01-24T11:49:27.2238825Z"}
+
+[][2026-01-10 12:49:29 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 257 ms
+  Response Body: [{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":8,"name":"Test 1","description":"teat1","durationMonths":12,"location":"Sana","datePosted":"2026-01-06T14:12:18.5092268","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":9,"name":"teST 2","description":"teat2","durationMonths":5,"location":"Prijedor","datePosted":"2026-01-06T14:12:35.3547218","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":7,"name":"Junior Angular Intern","description":"junior intern","durationMonths":12,"location":"Prijedor","datePosted":"2026-01-06T13:58:46.2626487","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":11,"name":"Novi","description":"test","durationMonths":12,"location":"remote","datePosted":"2026-01-06T14:19:30.875691","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":14,"name":"Software Engineer Intern","description":"This is a test internship description.","durationMonths":3,"location":"Sarajevo","datePosted":"2026-01-06T16:53:40.1441309","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":10,"name":"test 111","description":"test 111","durationMonths":5,"location":"Sana","datePosted":"2026-01-06T14:18:31.9524664","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}]
+
+[][2026-01-10 12:51:03 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 85 ms
+  Response Body: [{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":8,"name":"Test 1","description":"teat1","durationMonths":12,"location":"Sana","datePosted":"2026-01-06T14:12:18.5092268","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":9,"name":"teST 2","description":"teat2","durationMonths":5,"location":"Prijedor","datePosted":"2026-01-06T14:12:35.3547218","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":7,"name":"Junior Angular Intern","description":"junior intern","durationMonths":12,"location":"Prijedor","datePosted":"2026-01-06T13:58:46.2626487","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":11,"name":"Novi","description":"test","durationMonths":12,"location":"remote","datePosted":"2026-01-06T14:19:30.875691","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":14,"name":"Software Engineer Intern","description":"This is a test internship description.","durationMonths":3,"location":"Sarajevo","datePosted":"2026-01-06T16:53:40.1441309","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":10,"name":"test 111","description":"test 111","durationMonths":5,"location":"Sana","datePosted":"2026-01-06T14:18:31.9524664","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}]
+
+[][2026-01-10 12:51:07 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 15 ms
+  Response Body: [{"id":5,"name":"Webflow Developer","description":"Junior Webflow Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-06T13:30:03.753011","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":6,"name":"SQL Developer","description":"Under 21 y.","durationMonths":4,"location":"Remote","datePosted":"2026-01-06T13:31:09.7066012","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":8,"name":"Test 1","description":"teat1","durationMonths":12,"location":"Sana","datePosted":"2026-01-06T14:12:18.5092268","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":9,"name":"teST 2","description":"teat2","durationMonths":5,"location":"Prijedor","datePosted":"2026-01-06T14:12:35.3547218","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":7,"name":"Junior Angular Intern","description":"junior intern","durationMonths":12,"location":"Prijedor","datePosted":"2026-01-06T13:58:46.2626487","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":11,"name":"Novi","description":"test","durationMonths":12,"location":"remote","datePosted":"2026-01-06T14:19:30.875691","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":14,"name":"Software Engineer Intern","description":"This is a test internship description.","durationMonths":3,"location":"Sarajevo","datePosted":"2026-01-06T16:53:40.1441309","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]},{"id":10,"name":"test 111","description":"test 111","durationMonths":5,"location":"Sana","datePosted":"2026-01-06T14:18:31.9524664","dateEnd":null,"isActive":true,"companyId":3,"companyName":"GAT doo","technologyNames":[]},{"id":17,"name":"Probni favorit","description":"test favorit","durationMonths":1,"location":"Sana","datePosted":"2026-01-10T10:14:36.5744169","dateEnd":"2026-02-10T10:14:08.881","isActive":true,"companyId":2,"companyName":"Mujo doo","technologyNames":[]}]
+

@@ -74,6 +74,7 @@
   "COMMON": {
     "YES": "Da",
     "NO": "Ne",
+    "ITEMS": "stavki",
     "CANCEL": "Otkaži",
     "SAVE": "Sačuvaj",
     "DELETE": "Obriši",
@@ -236,7 +237,8 @@
       "IT_INTERNSHIPS": "IT Prakse",
       "MY_APPLICATIONS": "Moje Prijave",
       "PROFILE": "Profil",
-      "LOGOUT": "Odjava"
+      "LOGOUT": "Odjava",
+      "FAVORITES": "Omiljene"
     }
   },
   "STUDENT_DASHBOARD": {
@@ -263,5 +265,10 @@
     "APPLY_NOW": "Prijavi se",
     "NO_RESULTS": "Nema pronađenih praksi",
     "NO_RESULTS_HINT": "Pokušajte prilagoditi filtere pretrage"
+  },
+  "STUDENT_FAVORITES": {
+    "NO_RESULTS": "Još nemate omiljenih praksi",
+    "NO_RESULTS_HINT": "Označite prakse kao omiljene da biste ih vidjeli ovdje",
+    "BROWSE_INTERNSHIPS": "Pregledaj Prakse"
   }
 }
