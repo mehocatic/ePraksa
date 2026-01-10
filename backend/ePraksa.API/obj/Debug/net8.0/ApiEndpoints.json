@@ -153,6 +153,64 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "ePraksa.API.Controllers.FavoriteInternshipsController",
+    "Method": "Create",
+    "RelativePath": "api/FavoriteInternships",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.FavoriteInternshipsController",
+    "Method": "GetAll",
+    "RelativePath": "api/FavoriteInternships",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.FavoriteInternshipsController",
+    "Method": "Delete",
+    "RelativePath": "api/FavoriteInternships/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.FavoriteInternshipsController",
+    "Method": "GetById",
+    "RelativePath": "api/FavoriteInternships/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "ePraksa.API.Controllers.InternshipsController",
     "Method": "GetInternships",
     "RelativePath": "api/Internships",
