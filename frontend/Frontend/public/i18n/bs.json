@@ -270,5 +270,51 @@
     "NO_RESULTS": "Još nemate omiljenih praksi",
     "NO_RESULTS_HINT": "Označite prakse kao omiljene da biste ih vidjeli ovdje",
     "BROWSE_INTERNSHIPS": "Pregledaj Prakse"
+  },
+    "COMPANY_PANEL":
+    
+{
+    "TITLE": "Company Panel",
+    "MENU": {
+      "DASHBOARD": "Dashboard",
+      "INTERNSHIPS": "Moje Prakse",
+      "APPLICATIONS": "Prijave",
+"ANALYTICS": "Analitika",
+      "PROFILE": "Profil",
+      "LOGOUT": "Odjava"
+    }
+  }
+  ,
+  
+  "COMPANY_DASHBOARD": {
+    "TITLE": "Dobrodošli na portal vaše kompanije",
+    "SUBTITLE": "Upravljajte praksama, pregledajte prijave i proširite svoj tim",
+
+    "EDIT_DASHBOARD": "Uredi dashboard",
+    "SAVE_LAYOUT": "Sačuvaj raspored",
+    "ADD_WIDGET": "Dodaj widget",
+
+    "STATS": {
+      "TOTAL_INTERNSHIPS": "Ukupno praksi",
+      "ACTIVE_APPLICATIONS": "Aktivne prijave",
+      "PENDING_APPLICATIONS": "Prijave na čekanju",
+      "HIRED_CANDIDATES": "Zaposleni kandidati"
+    },
+
+    "VIEW_ALL_INTERNSHIPS": "Pogledaj sve prakse",
+    "APPLICATIONS_COUNT": "{{count}} prijava",
+
+    "APPEARANCE": {
+      "ACCENT_COLOR": "Akcent boja",
+      "BIG_TITLES": "Veliki naslovi"
+    },
+
+    "WIDGETS": {
+      "STATS_TITLE": "Statistika",
+      "ACTIVE_INTERNSHIPS_TITLE": "Aktivne prakse",
+      "APPEARANCE_TITLE": "Izgled"
+    }
   }
 }
+
+

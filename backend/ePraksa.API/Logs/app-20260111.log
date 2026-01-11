@@ -1,0 +1,1205 @@
+[][2026-01-11 19:06:16 INF] ePraksa API started successfully.
+[][2026-01-11 19:06:17 INF] Now listening on: https://localhost:7260
+[][2026-01-11 19:06:17 INF] Now listening on: http://localhost:5177
+[][2026-01-11 19:06:17 INF] Application started. Press Ctrl+C to shut down.
+[][2026-01-11 19:06:17 INF] Hosting environment: Development
+[][2026-01-11 19:06:17 INF] Content root path: C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API
+[][2026-01-11 19:07:28 WRN] [SLOW REQUEST] /api/auth/login took 1443 ms
+[][2026-01-11 19:07:28 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 1443 ms
+  Request Body: {
+  "email": "admin@epraksa.local",
+  "password": "Admin123!",
+  "fingerprint": "global"
+}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoidHJ1ZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODE1NDg0OCwianRpIjoiOWRmM2ZjMWQyMjEzNDM5MmE0Yjk0YmM4Y2Q0OGFjMWMiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgxNTQ4NDgsImV4cCI6MTc2ODE1NjA0OCwiaXNzIjoiZVByYWtzYS5BcGkifQ.xcKXzOAI71v4MerKTG70-zdJ0_jGN1VayT4ZD-PBZ2Q","refreshToken":"S3bVlV0lkuADsT1oWUcjFVHOSQXnMqfA8G3-AQpnlYanui6pb-gALsZf-eXWd4cZtAF_f0nD-G6DFoYbgmWiWw","expiresAtUtc":"2026-01-25T18:07:28.4312492Z"}
+
+[][2026-01-11 19:10:33 WRN] [SLOW REQUEST] /api/auth/login took 546 ms
+[][2026-01-11 19:10:33 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 546 ms
+  Request Body: {"email":"admin@epraksa.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoidHJ1ZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODE1NTAzMywianRpIjoiNWQ5ZjUwNTZlZmI0NGU0NGE2YzEwYTEyYzczZTc2ZmIiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgxNTUwMzMsImV4cCI6MTc2ODE1NjIzMywiaXNzIjoiZVByYWtzYS5BcGkifQ.o2GZ7pz4OjTknNMIFqqEjI7MqjJfDLnqRehOXj0Z1So","refreshToken":"LPDJxlpt58H76NlKJq5KoligJmr-w7R64sA8d3mEIaTr_gQB2TemRS3fMpCIQ80tzgqV8GR8E7F_dHeldWeW_g","expiresAtUtc":"2026-01-25T18:10:33.082594Z"}
+
+[][2026-01-11 19:10:33 WRN] [SLOW REQUEST] /api/users took 427 ms
+[][2026-01-11 19:10:33 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: GET
+  Status: 200
+  Duration: 427 ms
+  Response Body: [{"id":1002,"email":"aisaredzic@edu.fit.ba","userType":"Student","isEnabled":true},{"id":4,"email":"test1@email.com","userType":"student","isEnabled":false},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2026-01-11 19:10:35 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-11 19:10:35 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-11 19:10:35 WRN] [SLOW REQUEST] /api/Internships took 517 ms
+[][2026-01-11 19:10:35 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 517 ms
+  Response Body: {"totalItems":2,"items":[{"id":7,"name":"Backend Junior","description":"C# .NET praksa","durationMonths":2,"location":"Sarajevo","datePosted":"2025-12-31T21:03:21.314732","dateEnd":"2026-02-15T00:00:00","isActive":true,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]},{"id":11,"name":"test","description":"test","durationMonths":3,"location":"string","datePosted":"2025-12-31T22:34:30.3784096","dateEnd":"2026-12-31T22:33:59.137","isActive":false,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-11 19:10:40 WRN] [SLOW REQUEST] /api/Internships/11 took 1132 ms
+[][2026-01-11 19:10:40 INF] HTTP Request/Response Log:
+  Path: /api/Internships/11
+  Method: PUT
+  Status: 200
+  Duration: 1132 ms
+  Request Body: {"id":11,"name":"test","description":"test","durationMonths":3,"location":"string","isActive":true,"companyId":1}
+
+[][2026-01-11 19:10:40 WRN] [SLOW REQUEST] /api/Internships/11 took 450 ms
+[][2026-01-11 19:10:40 INF] HTTP Request/Response Log:
+  Path: /api/Internships/11
+  Method: PUT
+  Status: 200
+  Duration: 450 ms
+  Request Body: {"id":11,"name":"test","description":"test","durationMonths":3,"location":"string","isActive":false,"companyId":1}
+
+[][2026-01-11 19:10:41 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: The association between entity types 'Internship' and 'InternshipTechnology' has been severed, but the relationship is either marked as required or is implicitly required because the foreign key is not nullable. If the dependent/child entity should be deleted when a required relationship is severed, configure the relationship to use cascade deletes. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see the key values.
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.HandleConceptualNulls(Boolean sensitiveLoggingEnabled, Boolean force, Boolean isCascadeDelete)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.HandleNullForeignKey(IProperty property, Boolean setModified, Boolean isCascadeDelete)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.SetProperty(IPropertyBase propertyBase, Object value, Boolean isMaterialization, Boolean setModified, Boolean isCascadeDelete, CurrentValueType valueType)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.SetProperty(IPropertyBase propertyBase, Object value, Boolean isMaterialization, Boolean setModified, Boolean isCascadeDelete)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.set_Item(IPropertyBase propertyBase, Object value)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.NavigationFixer.ConditionallyNullForeignKeyProperties(InternalEntityEntry dependentEntry, InternalEntityEntry principalEntry, IForeignKey foreignKey)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.NavigationFixer.NavigationCollectionChanged(InternalEntityEntry entry, INavigationBase navigationBase, IEnumerable`1 added, IEnumerable`1 removed)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntryNotifier.NavigationCollectionChanged(InternalEntityEntry entry, INavigationBase navigationBase, IEnumerable`1 added, IEnumerable`1 removed)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.ChangeDetector.DetectNavigationChange(InternalEntityEntry entry, INavigationBase navigationBase)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.ChangeDetector.LocalDetectChanges(InternalEntityEntry entry)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.ChangeDetector.DetectChanges(IStateManager stateManager)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.ChangeTracker.DetectChanges()
+   at Microsoft.EntityFrameworkCore.ChangeTracking.ChangeTracker.TryDetectChanges()
+   at Microsoft.EntityFrameworkCore.ChangeTracking.ChangeTracker.Entries[TEntity]()
+   at ePraksa.Infrastructure.Database.DatabaseContext.ApplyAuditAndSoftDelete() in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Infrastructure\Database\DatabaseConfiguration.cs:line 16
+   at ePraksa.Infrastructure.Database.DatabaseContext.SaveChangesAsync(CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Infrastructure\Database\DatabaseConfiguration.cs:line 91
+   at ePraksa.Application.Modules.Internships.Commands.UpdateInternship.UpdateInternshipCommandHandler.Handle(UpdateInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\Internships\Commands\Update\UpdateInternshipCommandHandlercs.cs:line 59
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.InternshipsController.UpdateInternship(Int32 id, UpdateInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\InternshipController.cs:line 62
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:10:41 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: The association between entity types 'Internship' and 'InternshipTechnology' has been severed, but the relationship is either marked as required or is implicitly required because the foreign key is not nullable. If the dependent/child entity should be deleted when a required relationship is severed, configure the relationship to use cascade deletes. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see the key values.
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.HandleConceptualNulls(Boolean sensitiveLoggingEnabled, Boolean force, Boolean isCascadeDelete)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.HandleNullForeignKey(IProperty property, Boolean setModified, Boolean isCascadeDelete)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.SetProperty(IPropertyBase propertyBase, Object value, Boolean isMaterialization, Boolean setModified, Boolean isCascadeDelete, CurrentValueType valueType)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.SetProperty(IPropertyBase propertyBase, Object value, Boolean isMaterialization, Boolean setModified, Boolean isCascadeDelete)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.set_Item(IPropertyBase propertyBase, Object value)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.NavigationFixer.ConditionallyNullForeignKeyProperties(InternalEntityEntry dependentEntry, InternalEntityEntry principalEntry, IForeignKey foreignKey)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.NavigationFixer.NavigationCollectionChanged(InternalEntityEntry entry, INavigationBase navigationBase, IEnumerable`1 added, IEnumerable`1 removed)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntryNotifier.NavigationCollectionChanged(InternalEntityEntry entry, INavigationBase navigationBase, IEnumerable`1 added, IEnumerable`1 removed)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.ChangeDetector.DetectNavigationChange(InternalEntityEntry entry, INavigationBase navigationBase)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.ChangeDetector.LocalDetectChanges(InternalEntityEntry entry)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.ChangeDetector.DetectChanges(IStateManager stateManager)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.ChangeTracker.DetectChanges()
+   at Microsoft.EntityFrameworkCore.ChangeTracking.ChangeTracker.TryDetectChanges()
+   at Microsoft.EntityFrameworkCore.ChangeTracking.ChangeTracker.Entries[TEntity]()
+   at ePraksa.Infrastructure.Database.DatabaseContext.ApplyAuditAndSoftDelete() in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Infrastructure\Database\DatabaseConfiguration.cs:line 16
+   at ePraksa.Infrastructure.Database.DatabaseContext.SaveChangesAsync(CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Infrastructure\Database\DatabaseConfiguration.cs:line 91
+   at ePraksa.Application.Modules.Internships.Commands.UpdateInternship.UpdateInternshipCommandHandler.Handle(UpdateInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\Internships\Commands\Update\UpdateInternshipCommandHandlercs.cs:line 59
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.InternshipsController.UpdateInternship(Int32 id, UpdateInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\InternshipController.cs:line 62
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:10:41 ERR] Unhandled exception. Path: /api/Internships/11, Method: PUT, TraceId: 00-27fc43b5e064367878a152497fc55d27-8f82855bfac83435-00, User: anonymous
+System.InvalidOperationException: The association between entity types 'Internship' and 'InternshipTechnology' has been severed, but the relationship is either marked as required or is implicitly required because the foreign key is not nullable. If the dependent/child entity should be deleted when a required relationship is severed, configure the relationship to use cascade deletes. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see the key values.
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.HandleConceptualNulls(Boolean sensitiveLoggingEnabled, Boolean force, Boolean isCascadeDelete)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.HandleNullForeignKey(IProperty property, Boolean setModified, Boolean isCascadeDelete)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.SetProperty(IPropertyBase propertyBase, Object value, Boolean isMaterialization, Boolean setModified, Boolean isCascadeDelete, CurrentValueType valueType)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.SetProperty(IPropertyBase propertyBase, Object value, Boolean isMaterialization, Boolean setModified, Boolean isCascadeDelete)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.set_Item(IPropertyBase propertyBase, Object value)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.NavigationFixer.ConditionallyNullForeignKeyProperties(InternalEntityEntry dependentEntry, InternalEntityEntry principalEntry, IForeignKey foreignKey)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.NavigationFixer.NavigationCollectionChanged(InternalEntityEntry entry, INavigationBase navigationBase, IEnumerable`1 added, IEnumerable`1 removed)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntryNotifier.NavigationCollectionChanged(InternalEntityEntry entry, INavigationBase navigationBase, IEnumerable`1 added, IEnumerable`1 removed)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.ChangeDetector.DetectNavigationChange(InternalEntityEntry entry, INavigationBase navigationBase)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.ChangeDetector.LocalDetectChanges(InternalEntityEntry entry)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.ChangeDetector.DetectChanges(IStateManager stateManager)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.ChangeTracker.DetectChanges()
+   at Microsoft.EntityFrameworkCore.ChangeTracking.ChangeTracker.TryDetectChanges()
+   at Microsoft.EntityFrameworkCore.ChangeTracking.ChangeTracker.Entries[TEntity]()
+   at ePraksa.Infrastructure.Database.DatabaseContext.ApplyAuditAndSoftDelete() in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Infrastructure\Database\DatabaseConfiguration.cs:line 16
+   at ePraksa.Infrastructure.Database.DatabaseContext.SaveChangesAsync(CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Infrastructure\Database\DatabaseConfiguration.cs:line 91
+   at ePraksa.Application.Modules.Internships.Commands.UpdateInternship.UpdateInternshipCommandHandler.Handle(UpdateInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\Internships\Commands\Update\UpdateInternshipCommandHandlercs.cs:line 59
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.InternshipsController.UpdateInternship(Int32 id, UpdateInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\InternshipController.cs:line 62
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:10:41 ERR] Unhandled exception. Path: /api/Internships/11, Method: PUT, TraceId: 00-96f96643c2a495fd0552986ff0b96bfc-eaa87f574ca8b62b-00, User: anonymous
+System.InvalidOperationException: The association between entity types 'Internship' and 'InternshipTechnology' has been severed, but the relationship is either marked as required or is implicitly required because the foreign key is not nullable. If the dependent/child entity should be deleted when a required relationship is severed, configure the relationship to use cascade deletes. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see the key values.
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.HandleConceptualNulls(Boolean sensitiveLoggingEnabled, Boolean force, Boolean isCascadeDelete)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.HandleNullForeignKey(IProperty property, Boolean setModified, Boolean isCascadeDelete)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.SetProperty(IPropertyBase propertyBase, Object value, Boolean isMaterialization, Boolean setModified, Boolean isCascadeDelete, CurrentValueType valueType)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.SetProperty(IPropertyBase propertyBase, Object value, Boolean isMaterialization, Boolean setModified, Boolean isCascadeDelete)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntry.set_Item(IPropertyBase propertyBase, Object value)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.NavigationFixer.ConditionallyNullForeignKeyProperties(InternalEntityEntry dependentEntry, InternalEntityEntry principalEntry, IForeignKey foreignKey)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.NavigationFixer.NavigationCollectionChanged(InternalEntityEntry entry, INavigationBase navigationBase, IEnumerable`1 added, IEnumerable`1 removed)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.InternalEntityEntryNotifier.NavigationCollectionChanged(InternalEntityEntry entry, INavigationBase navigationBase, IEnumerable`1 added, IEnumerable`1 removed)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.ChangeDetector.DetectNavigationChange(InternalEntityEntry entry, INavigationBase navigationBase)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.ChangeDetector.LocalDetectChanges(InternalEntityEntry entry)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.ChangeDetector.DetectChanges(IStateManager stateManager)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.ChangeTracker.DetectChanges()
+   at Microsoft.EntityFrameworkCore.ChangeTracking.ChangeTracker.TryDetectChanges()
+   at Microsoft.EntityFrameworkCore.ChangeTracking.ChangeTracker.Entries[TEntity]()
+   at ePraksa.Infrastructure.Database.DatabaseContext.ApplyAuditAndSoftDelete() in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Infrastructure\Database\DatabaseConfiguration.cs:line 16
+   at ePraksa.Infrastructure.Database.DatabaseContext.SaveChangesAsync(CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Infrastructure\Database\DatabaseConfiguration.cs:line 91
+   at ePraksa.Application.Modules.Internships.Commands.UpdateInternship.UpdateInternshipCommandHandler.Handle(UpdateInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\Internships\Commands\Update\UpdateInternshipCommandHandlercs.cs:line 59
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.InternshipsController.UpdateInternship(Int32 id, UpdateInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\InternshipController.cs:line 62
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:10:41 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 76 ms
+  Response Body: {"totalItems":2,"items":[{"id":7,"name":"Backend Junior","description":"C# .NET praksa","durationMonths":2,"location":"Sarajevo","datePosted":"2025-12-31T21:03:21.314732","dateEnd":"2026-02-15T00:00:00","isActive":true,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]},{"id":11,"name":"test","description":"test","durationMonths":3,"location":"string","datePosted":"2025-12-31T22:34:30.3784096","dateEnd":"2026-12-31T22:33:59.137","isActive":false,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-11 19:10:41 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 50 ms
+  Response Body: {"totalItems":2,"items":[{"id":7,"name":"Backend Junior","description":"C# .NET praksa","durationMonths":2,"location":"Sarajevo","datePosted":"2025-12-31T21:03:21.314732","dateEnd":"2026-02-15T00:00:00","isActive":true,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]},{"id":11,"name":"test","description":"test","durationMonths":3,"location":"string","datePosted":"2025-12-31T22:34:30.3784096","dateEnd":"2026-12-31T22:33:59.137","isActive":false,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-11 19:10:44 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 126 ms
+  Response Body: [{"id":1,"name":"Test IT Kompanija","description":"IT firma za prakse","website":"www.testit.ba","cityId":1,"cityName":"Sarajevo","userId":1,"userEmail":"admin@epraksa.local"}]
+
+[][2026-01-11 19:10:44 INF] HTTP Request/Response Log:
+  Path: /api/Internships/7
+  Method: GET
+  Status: 200
+  Duration: 234 ms
+  Response Body: {"id":7,"name":"Backend Junior","description":"C# .NET praksa","durationMonths":2,"location":"Sarajevo","datePosted":"2025-12-31T21:03:21.314732","dateEnd":"2026-02-15T00:00:00","isActive":true,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]}
+
+[][2026-01-11 19:10:46 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 62 ms
+  Response Body: {"totalItems":2,"items":[{"id":7,"name":"Backend Junior","description":"C# .NET praksa","durationMonths":2,"location":"Sarajevo","datePosted":"2025-12-31T21:03:21.314732","dateEnd":"2026-02-15T00:00:00","isActive":true,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]},{"id":11,"name":"test","description":"test","durationMonths":3,"location":"string","datePosted":"2025-12-31T22:34:30.3784096","dateEnd":"2026-12-31T22:33:59.137","isActive":false,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-11 19:10:53 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: GET
+  Status: 200
+  Duration: 112 ms
+  Response Body: [{"id":1,"userId":1002,"firstName":"Aisa","lastName":"Redzic","birthDate":null,"faculty":"","cityId":null}]
+
+[][2026-01-11 19:10:53 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: GET
+  Status: 200
+  Duration: 30 ms
+  Response Body: [{"id":1,"userId":1002,"firstName":"Aisa","lastName":"Redzic","birthDate":null,"faculty":"","cityId":null}]
+
+[][2026-01-11 19:10:55 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 30 ms
+  Response Body: [{"id":1,"name":"Test IT Kompanija","description":"IT firma za prakse","website":"www.testit.ba","cityId":1,"cityName":"Sarajevo","userId":1,"userEmail":"admin@epraksa.local"}]
+
+[][2026-01-11 19:10:55 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 28 ms
+  Response Body: [{"id":1,"name":"Test IT Kompanija","description":"IT firma za prakse","website":"www.testit.ba","cityId":1,"cityName":"Sarajevo","userId":1,"userEmail":"admin@epraksa.local"}]
+
+[][2026-01-11 19:10:55 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: GET
+  Status: 200
+  Duration: 25 ms
+  Response Body: [{"id":1,"userId":1002,"firstName":"Aisa","lastName":"Redzic","birthDate":null,"faculty":"","cityId":null}]
+
+[][2026-01-11 19:10:56 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: GET
+  Status: 200
+  Duration: 32 ms
+  Response Body: [{"id":1,"userId":1002,"firstName":"Aisa","lastName":"Redzic","birthDate":null,"faculty":"","cityId":null}]
+
+[][2026-01-11 19:10:59 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 46 ms
+  Response Body: [{"id":1,"name":"Test IT Kompanija","description":"IT firma za prakse","website":"www.testit.ba","cityId":1,"cityName":"Sarajevo","userId":1,"userEmail":"admin@epraksa.local"}]
+
+[][2026-01-11 19:10:59 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 18 ms
+  Response Body: [{"id":1,"name":"Test IT Kompanija","description":"IT firma za prakse","website":"www.testit.ba","cityId":1,"cityName":"Sarajevo","userId":1,"userEmail":"admin@epraksa.local"}]
+
+[][2026-01-11 19:11:07 INF] HTTP Request/Response Log:
+  Path: /api/auth/logout
+  Method: POST
+  Status: 401
+  Duration: 7 ms
+  Request Body: {"refreshToken":"LPDJxlpt58H76NlKJq5KoligJmr-w7R64sA8d3mEIaTr_gQB2TemRS3fMpCIQ80tzgqV8GR8E7F_dHeldWeW_g"}
+
+[][2026-01-11 19:11:26 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 123 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTU1MDg2LCJqdGkiOiI4MGY4YzY3M2VmNDE0YjA2OWQzN2M5MTJhNjBiMGEyMyIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE1NTA4NiwiZXhwIjoxNzY4MTU2Mjg2LCJpc3MiOiJlUHJha3NhLkFwaSJ9.OjAZYKGFS8H4z_AaV499t8EO-qleUvU7qqqHHamd22U","refreshToken":"hPo3WnOfqRHgGM1tQcNEivbtMMjrYN1g_IL_I2zRscdQNI9ysk0EGhwb12T1e02ToKIbrIZFml-pgA-hbe39tA","expiresAtUtc":"2026-01-25T18:11:26.7240781Z"}
+
+[][2026-01-11 19:11:40 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 113 ms
+  Request Body: {"email":"student@epraksa.local","password":"Student123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoic3R1ZGVudEBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJ0cnVlIiwiaWF0IjoxNzY4MTU1MTAwLCJqdGkiOiJjNzllMTg2MTU2M2U0YzFlOTU4ZDE1ZGYyNWQzNjhlZCIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE1NTEwMCwiZXhwIjoxNzY4MTU2MzAwLCJpc3MiOiJlUHJha3NhLkFwaSJ9.CTra4ctiXm2TcnM2pfnS3T0bYKgUW6TX8_1w3YC75l4","refreshToken":"EY1C52VmOuaCw7sA5qARy3MsUFwVITH7ddCAT3Yp2zYZLlvacI4yXLWqZuaIthvXhfQMrjfIkEIicA8ATkWgsA","expiresAtUtc":"2026-01-25T18:11:40.0991849Z"}
+
+[][2026-01-11 19:11:54 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 94 ms
+  Response Body: []
+
+[][2026-01-11 19:11:56 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 80 ms
+  Response Body: [{"id":1,"name":"Test IT Kompanija","description":"IT firma za prakse","website":"www.testit.ba","cityId":1,"cityName":"Sarajevo","userId":1,"userEmail":"admin@epraksa.local"}]
+
+[][2026-01-11 19:11:56 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 59 ms
+  Response Body: []
+
+[][2026-01-11 19:11:56 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-11 19:11:56 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-11 19:11:56 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 115 ms
+  Response Body: {"totalItems":1,"items":[{"id":7,"name":"Backend Junior","description":"C# .NET praksa","durationMonths":2,"location":"Sarajevo","datePosted":"2025-12-31T21:03:21.314732","dateEnd":"2026-02-15T00:00:00","isActive":true,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-11 19:11:58 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 248 ms
+  Request Body: {"internshipId":7}
+
+[][2026-01-11 19:11:58 ERR] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: Student profile not found for current user.
+   at ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommandHandler.Handle(CreateFavoriteInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\FavoriteInternships\Commands\Create\CreateFavoriteInternshipCommandHandler.cs:line 33
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.FavoriteInternshipsController.Create(CreateFavoriteInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\FavoriteInternshipsController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:11:58 ERR] Unhandled exception. Path: /api/FavoriteInternships, Method: POST, TraceId: 00-e7f40c9d937e7b7b20bcb9084ee33917-cea5ebe7c52b1235-00, User: anonymous
+System.Collections.Generic.KeyNotFoundException: Student profile not found for current user.
+   at ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommandHandler.Handle(CreateFavoriteInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\FavoriteInternships\Commands\Create\CreateFavoriteInternshipCommandHandler.cs:line 33
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.FavoriteInternshipsController.Create(CreateFavoriteInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\FavoriteInternshipsController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:11:59 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 46 ms
+  Response Body: []
+
+[][2026-01-11 19:12:01 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 34 ms
+  Response Body: [{"id":1,"name":"Test IT Kompanija","description":"IT firma za prakse","website":"www.testit.ba","cityId":1,"cityName":"Sarajevo","userId":1,"userEmail":"admin@epraksa.local"}]
+
+[][2026-01-11 19:12:01 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 45 ms
+  Response Body: []
+
+[][2026-01-11 19:12:01 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 46 ms
+  Response Body: {"totalItems":1,"items":[{"id":7,"name":"Backend Junior","description":"C# .NET praksa","durationMonths":2,"location":"Sarajevo","datePosted":"2025-12-31T21:03:21.314732","dateEnd":"2026-02-15T00:00:00","isActive":true,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-11 19:12:12 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 77 ms
+  Response Body: [{"id":1,"name":"Test IT Kompanija","description":"IT firma za prakse","website":"www.testit.ba","cityId":1,"cityName":"Sarajevo","userId":1,"userEmail":"admin@epraksa.local"}]
+
+[][2026-01-11 19:12:12 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 38 ms
+  Response Body: []
+
+[][2026-01-11 19:12:12 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 32 ms
+  Response Body: {"totalItems":1,"items":[{"id":7,"name":"Backend Junior","description":"C# .NET praksa","durationMonths":2,"location":"Sarajevo","datePosted":"2025-12-31T21:03:21.314732","dateEnd":"2026-02-15T00:00:00","isActive":true,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-11 19:12:42 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 46 ms
+  Response Body: []
+
+[][2026-01-11 19:12:46 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 68 ms
+  Response Body: []
+
+[][2026-01-11 19:12:46 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 71 ms
+  Response Body: [{"id":1,"name":"Test IT Kompanija","description":"IT firma za prakse","website":"www.testit.ba","cityId":1,"cityName":"Sarajevo","userId":1,"userEmail":"admin@epraksa.local"}]
+
+[][2026-01-11 19:12:46 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 71 ms
+  Response Body: {"totalItems":1,"items":[{"id":7,"name":"Backend Junior","description":"C# .NET praksa","durationMonths":2,"location":"Sarajevo","datePosted":"2025-12-31T21:03:21.314732","dateEnd":"2026-02-15T00:00:00","isActive":true,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-11 19:12:55 INF] HTTP Request/Response Log:
+  Path: /api/auth/logout
+  Method: POST
+  Status: 401
+  Duration: 0 ms
+  Request Body: {"refreshToken":"EY1C52VmOuaCw7sA5qARy3MsUFwVITH7ddCAT3Yp2zYZLlvacI4yXLWqZuaIthvXhfQMrjfIkEIicA8ATkWgsA"}
+
+[][2026-01-11 19:13:18 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 107 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTU1MTk4LCJqdGkiOiI5ZGE1MjZkZjdhODQ0YTdkYWJkY2RiMjQwOTk2ZmVkMyIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE1NTE5OCwiZXhwIjoxNzY4MTU2Mzk4LCJpc3MiOiJlUHJha3NhLkFwaSJ9.I6qj589x9XhHjNVhgdOb9y_oQ32VkNIDwNNfrz7I50k","refreshToken":"926iVOJmb04nsHDMmgZ7eZwgxfsPTtcfwPOZmtQOyvrQNEMPJgy5Tr4s0ds_XHh3p50iKaPonRZVr9qVYkUcfw","expiresAtUtc":"2026-01-25T18:13:18.7013115Z"}
+
+[][2026-01-11 19:13:28 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 118 ms
+  Request Body: {"email":"admin@epraksa.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoidHJ1ZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODE1NTIwOCwianRpIjoiMTUwOWEzYzQ1MzJiNDdiNThkYzYxZTE3NWZlYTE2NzkiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgxNTUyMDgsImV4cCI6MTc2ODE1NjQwOCwiaXNzIjoiZVByYWtzYS5BcGkifQ.g0KOlQxudJXIddoaNTSjjeCNXn3vL-9ibzi7MSel4Wg","refreshToken":"HH7eJAuXq3S5xFM8NB1NUvseUdGmfDgj2IX0VxDHM7ymGCFwWqcisWsfWUV4UHDOvC2Ls_HLsO4SI0i4tbx82g","expiresAtUtc":"2026-01-25T18:13:28.6992326Z"}
+
+[][2026-01-11 19:13:28 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: GET
+  Status: 200
+  Duration: 26 ms
+  Response Body: [{"id":1002,"email":"aisaredzic@edu.fit.ba","userType":"Student","isEnabled":true},{"id":4,"email":"test1@email.com","userType":"student","isEnabled":false},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2026-01-11 19:13:43 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 75 ms
+  Request Body: {"email":"student@epraksa.local","password":"Student123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoic3R1ZGVudEBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJ0cnVlIiwiaWF0IjoxNzY4MTU1MjIzLCJqdGkiOiJjNGFlMTkwN2Q4NDI0YjhmOGJiNTYxOTgxMWRkNzNmMSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE1NTIyMywiZXhwIjoxNzY4MTU2NDIzLCJpc3MiOiJlUHJha3NhLkFwaSJ9.dyaN2VIeSw9_pHX7HmL4TSo9ErPzIFnL5rGYTViV75w","refreshToken":"sRrRSk-_xQCVTixARm97tOWj4jjDIUdl1wu06qyccz4D6cMXRRoeDYxmrPlBeyk01Np5iI02WOpdyTaSoShtWQ","expiresAtUtc":"2026-01-25T18:13:43.5703407Z"}
+
+[][2026-01-11 19:21:26 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 309 ms
+  Request Body: {"email":"admin@epraksa.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoidHJ1ZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODE1NTY4NiwianRpIjoiYmQ2NjJiNjRlZDVlNDNlYzgzZTZlNGQ1Nzc0MTQ4OTEiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgxNTU2ODYsImV4cCI6MTc2ODE1Njg4NiwiaXNzIjoiZVByYWtzYS5BcGkifQ.CcKSUZm_t4CBmYYz11MW48eFcDCEHeDYo4EaKndkHec","refreshToken":"LfpSnIKZvYolvvghdlBcQbSgrcptCOAX4OQreqD2HUDBOBxJTcEQS7lsLvgPAcY-1RLpF3FEaRUZNRUm_Ews1g","expiresAtUtc":"2026-01-25T18:21:26.6021768Z"}
+
+[][2026-01-11 19:21:26 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: GET
+  Status: 200
+  Duration: 45 ms
+  Response Body: [{"id":1002,"email":"aisaredzic@edu.fit.ba","userType":"Student","isEnabled":true},{"id":4,"email":"test1@email.com","userType":"student","isEnabled":false},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2026-01-11 19:21:43 INF] HTTP Request/Response Log:
+  Path: /api/auth/logout
+  Method: POST
+  Status: 401
+  Duration: 36 ms
+  Request Body: {"refreshToken":"LfpSnIKZvYolvvghdlBcQbSgrcptCOAX4OQreqD2HUDBOBxJTcEQS7lsLvgPAcY-1RLpF3FEaRUZNRUm_Ews1g"}
+
+[][2026-01-11 19:22:03 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 129 ms
+  Request Body: {"email":"student@epraksa.local","password":"Student123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoic3R1ZGVudEBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJ0cnVlIiwiaWF0IjoxNzY4MTU1NzIzLCJqdGkiOiJlZWRhMTdjODQ2Mjk0OTA3ODU3NmJlN2VhY2VmMjYxMCIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE1NTcyMywiZXhwIjoxNzY4MTU2OTIzLCJpc3MiOiJlUHJha3NhLkFwaSJ9.93I48b5i8V1qdY9got8RWIcXZ5t9DfPdNH_hKydHBjw","refreshToken":"F2CDmu9aDwt7_WiX9sRQbr94W3u6k_3YULybmyjPKuWlcAFJMne0enidx2dVxLM85FAy-LKbYPaiCIeXYMKovw","expiresAtUtc":"2026-01-25T18:22:03.2443274Z"}
+
+[][2026-01-11 19:24:44 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 87 ms
+  Response Body: []
+
+[][2026-01-11 19:24:46 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 99 ms
+  Response Body: [{"id":1,"name":"Test IT Kompanija","description":"IT firma za prakse","website":"www.testit.ba","cityId":1,"cityName":"Sarajevo","userId":1,"userEmail":"admin@epraksa.local"}]
+
+[][2026-01-11 19:24:46 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 98 ms
+  Response Body: []
+
+[][2026-01-11 19:24:46 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 124 ms
+  Response Body: {"totalItems":1,"items":[{"id":7,"name":"Backend Junior","description":"C# .NET praksa","durationMonths":2,"location":"Sarajevo","datePosted":"2025-12-31T21:03:21.314732","dateEnd":"2026-02-15T00:00:00","isActive":true,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-11 19:24:47 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 231 ms
+  Request Body: {"internshipId":7}
+
+[][2026-01-11 19:24:48 ERR] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: Student profile not found for current user.
+   at ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommandHandler.Handle(CreateFavoriteInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\FavoriteInternships\Commands\Create\CreateFavoriteInternshipCommandHandler.cs:line 33
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.FavoriteInternshipsController.Create(CreateFavoriteInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\FavoriteInternshipsController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:24:48 ERR] Unhandled exception. Path: /api/FavoriteInternships, Method: POST, TraceId: 00-9b13bd2f2df8dcd3709856d6d990e6d9-4d4398db09815639-00, User: anonymous
+System.Collections.Generic.KeyNotFoundException: Student profile not found for current user.
+   at ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommandHandler.Handle(CreateFavoriteInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\FavoriteInternships\Commands\Create\CreateFavoriteInternshipCommandHandler.cs:line 33
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.FavoriteInternshipsController.Create(CreateFavoriteInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\FavoriteInternshipsController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:24:49 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 177 ms
+  Request Body: {"internshipId":7}
+
+[][2026-01-11 19:24:49 ERR] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: Student profile not found for current user.
+   at ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommandHandler.Handle(CreateFavoriteInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\FavoriteInternships\Commands\Create\CreateFavoriteInternshipCommandHandler.cs:line 33
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.FavoriteInternshipsController.Create(CreateFavoriteInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\FavoriteInternshipsController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:24:49 ERR] Unhandled exception. Path: /api/FavoriteInternships, Method: POST, TraceId: 00-2f29225333cfdf1f2b904a096681e35b-db73d51adeb421ce-00, User: anonymous
+System.Collections.Generic.KeyNotFoundException: Student profile not found for current user.
+   at ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommandHandler.Handle(CreateFavoriteInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\FavoriteInternships\Commands\Create\CreateFavoriteInternshipCommandHandler.cs:line 33
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.FavoriteInternshipsController.Create(CreateFavoriteInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\FavoriteInternshipsController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:25:05 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 157 ms
+  Request Body: {"internshipId":7}
+
+[][2026-01-11 19:25:05 ERR] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: Student profile not found for current user.
+   at ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommandHandler.Handle(CreateFavoriteInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\FavoriteInternships\Commands\Create\CreateFavoriteInternshipCommandHandler.cs:line 33
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.FavoriteInternshipsController.Create(CreateFavoriteInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\FavoriteInternshipsController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:25:05 ERR] Unhandled exception. Path: /api/FavoriteInternships, Method: POST, TraceId: 00-913e22ec50ba00920a68287499f36e5f-374b99abda01c0f8-00, User: anonymous
+System.Collections.Generic.KeyNotFoundException: Student profile not found for current user.
+   at ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommandHandler.Handle(CreateFavoriteInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\FavoriteInternships\Commands\Create\CreateFavoriteInternshipCommandHandler.cs:line 33
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.FavoriteInternshipsController.Create(CreateFavoriteInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\FavoriteInternshipsController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:25:07 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 223 ms
+  Request Body: {"internshipId":7}
+
+[][2026-01-11 19:25:07 ERR] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: Student profile not found for current user.
+   at ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommandHandler.Handle(CreateFavoriteInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\FavoriteInternships\Commands\Create\CreateFavoriteInternshipCommandHandler.cs:line 33
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.FavoriteInternshipsController.Create(CreateFavoriteInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\FavoriteInternshipsController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:25:07 ERR] Unhandled exception. Path: /api/FavoriteInternships, Method: POST, TraceId: 00-e948d72ef4353efe5c7aba6c758c7f86-86c9a4a2179eb02a-00, User: anonymous
+System.Collections.Generic.KeyNotFoundException: Student profile not found for current user.
+   at ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommandHandler.Handle(CreateFavoriteInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\FavoriteInternships\Commands\Create\CreateFavoriteInternshipCommandHandler.cs:line 33
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.FavoriteInternshipsController.Create(CreateFavoriteInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\FavoriteInternshipsController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:25:34 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 167 ms
+  Request Body: {"internshipId":7}
+
+[][2026-01-11 19:25:34 ERR] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: Student profile not found for current user.
+   at ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommandHandler.Handle(CreateFavoriteInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\FavoriteInternships\Commands\Create\CreateFavoriteInternshipCommandHandler.cs:line 33
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.FavoriteInternshipsController.Create(CreateFavoriteInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\FavoriteInternshipsController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:25:34 ERR] Unhandled exception. Path: /api/FavoriteInternships, Method: POST, TraceId: 00-cf8856ce070da065ce3944a361dc5327-46c87cc731d9cc33-00, User: anonymous
+System.Collections.Generic.KeyNotFoundException: Student profile not found for current user.
+   at ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommandHandler.Handle(CreateFavoriteInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\FavoriteInternships\Commands\Create\CreateFavoriteInternshipCommandHandler.cs:line 33
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.FavoriteInternshipsController.Create(CreateFavoriteInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\FavoriteInternshipsController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:25:44 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 39 ms
+  Response Body: []
+
+[][2026-01-11 19:25:45 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 71 ms
+  Response Body: []
+
+[][2026-01-11 19:25:45 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 47 ms
+  Response Body: [{"id":1,"name":"Test IT Kompanija","description":"IT firma za prakse","website":"www.testit.ba","cityId":1,"cityName":"Sarajevo","userId":1,"userEmail":"admin@epraksa.local"}]
+
+[][2026-01-11 19:25:45 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 69 ms
+  Response Body: {"totalItems":1,"items":[{"id":7,"name":"Backend Junior","description":"C# .NET praksa","durationMonths":2,"location":"Sarajevo","datePosted":"2025-12-31T21:03:21.314732","dateEnd":"2026-02-15T00:00:00","isActive":true,"companyId":1,"companyName":"Test IT Kompanija","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-11 19:25:47 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 206 ms
+  Request Body: {"internshipId":7}
+
+[][2026-01-11 19:25:47 ERR] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: Student profile not found for current user.
+   at ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommandHandler.Handle(CreateFavoriteInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\FavoriteInternships\Commands\Create\CreateFavoriteInternshipCommandHandler.cs:line 33
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.FavoriteInternshipsController.Create(CreateFavoriteInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\FavoriteInternshipsController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:25:47 ERR] Unhandled exception. Path: /api/FavoriteInternships, Method: POST, TraceId: 00-3abcc450297e4e059196ab53b6cc77cd-6361798f8795aa04-00, User: anonymous
+System.Collections.Generic.KeyNotFoundException: Student profile not found for current user.
+   at ePraksa.Application.Modules.FavoriteInternships.Commands.Create.CreateFavoriteInternshipCommandHandler.Handle(CreateFavoriteInternshipCommand request, CancellationToken cancellationToken) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Modules\FavoriteInternships\Commands\Create\CreateFavoriteInternshipCommandHandler.cs:line 33
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.FavoriteInternshipsController.Create(CreateFavoriteInternshipCommand command) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Controllers\FavoriteInternshipsController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-11 19:25:50 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 23 ms
+  Response Body: []
+
+[][2026-01-11 19:25:55 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 25 ms
+  Response Body: []
+
+[][2026-01-11 20:14:02 WRN] [SLOW REQUEST] /api/auth/login took 480 ms
+[][2026-01-11 20:14:02 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 480 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTU4ODQyLCJqdGkiOiI2ZTM4ZTYxMGQ0MDM0ZGZkODE2ZDAzOGQ3YmYxMTgwNyIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE1ODg0MiwiZXhwIjoxNzY4MTYwMDQyLCJpc3MiOiJlUHJha3NhLkFwaSJ9._iy4K7Z99ENafUjSnGf7HaPo4XRjed0HqX6hFN_4t5U","refreshToken":"NAiANG8qd9XxGLCAJzh3hnhjmldUDJXO3--KdE3gRHMd9NQZC90D63K9_DED2rgxWYZy5EwKBT8VvOCTqsNPEA","expiresAtUtc":"2026-01-25T19:14:02.3459013Z"}
+
+[][2026-01-11 20:14:11 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 107 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTU4ODUxLCJqdGkiOiJhYWIzMzlkODNhZTE0NTZhYmM1OTYzYTYwYTNjNmE0OCIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE1ODg1MSwiZXhwIjoxNzY4MTYwMDUxLCJpc3MiOiJlUHJha3NhLkFwaSJ9.GUzdtm60RQP3C0tu98i_bhTuNwLlG3_4Kj-X4hWtBXE","refreshToken":"PlWpufQI4ol8TynlPd6Ad_Y0wPVqMoXcbRordE0AXKCqbHJI8HBQvuZQJ3bmU-fv02PWNMI3M5QG8Gx1waCl1g","expiresAtUtc":"2026-01-25T19:14:11.4073427Z"}
+
+[][2026-01-11 20:17:42 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 138 ms
+  Request Body: {"email":"admin@epraksa.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoidHJ1ZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODE1OTA2MiwianRpIjoiNjRjMGYxMDRiNzE3NGZlMGFlODY0Y2JlMzU2ZTYzNDIiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgxNTkwNjIsImV4cCI6MTc2ODE2MDI2MiwiaXNzIjoiZVByYWtzYS5BcGkifQ.VauHXLNnjuZ8G_aaOitLgjwOEn-oLzv9g57x2RfrENo","refreshToken":"uTqIuuoBaWvi_AOojctoYmvT_L2MKVca8_yXKPimhxjCt5qh4YUq4VXkoxZ3oJqyi6z-qsgnbxQex0zADk23VA","expiresAtUtc":"2026-01-25T19:17:42.3378013Z"}
+
+[][2026-01-11 20:17:42 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: GET
+  Status: 200
+  Duration: 64 ms
+  Response Body: [{"id":1002,"email":"aisaredzic@edu.fit.ba","userType":"Student","isEnabled":true},{"id":4,"email":"test1@email.com","userType":"student","isEnabled":false},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2026-01-11 20:17:49 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 87 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTU5MDY5LCJqdGkiOiI0YWZlODA4NjQ3NTM0YWM2OWZlNjA0NTE2MGUxMDY4MiIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE1OTA2OSwiZXhwIjoxNzY4MTYwMjY5LCJpc3MiOiJlUHJha3NhLkFwaSJ9.sK8dOwDRqfz6lm7liJep1yqLTY60a3HwumHlvwtnCG4","refreshToken":"k4xTmi7yh55HBFCyIuygQlqHP_smtpfj5_Fe5KMdmkIuCu3g0bOAfKOYtandnP4uSFlRWnvxJM3q3WPaRlpSfg","expiresAtUtc":"2026-01-25T19:17:49.0537352Z"}
+
+[][2026-01-11 20:22:58 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 133 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTU5Mzc4LCJqdGkiOiJmN2M4Y2E2OWFjZjg0MGMwOWJlNTg0YzRiYTRiOTA2ZCIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE1OTM3OCwiZXhwIjoxNzY4MTYwNTc4LCJpc3MiOiJlUHJha3NhLkFwaSJ9.RMCTHZcXlU5k2skykeu-4oOvYW6FI5epOeVmRvnNjoE","refreshToken":"wmc0oJYlawh9wMGwj_c58FOS2vaQK5_ZbUoCDJZftBTfo9W82_1AcalYACFKgTsUznN35wJR4iRlz2bV2jc1dQ","expiresAtUtc":"2026-01-25T19:22:58.1563627Z"}
+
+[][2026-01-11 20:23:12 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 92 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTU5MzkyLCJqdGkiOiIxNDMxNzkzOTM4ZjY0YWYyODFmYmUxMTJlMjY5NTE5MSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE1OTM5MiwiZXhwIjoxNzY4MTYwNTkyLCJpc3MiOiJlUHJha3NhLkFwaSJ9.IF3Iu6RivuKmeMhzkSsBYPrKElqQsMiylJYqFCvBdhE","refreshToken":"C1Yxy8EizFqfbKSyBzeObDlLbO7tAJDQyzJfG_B_B1g1zAhvXi9hAr5JGFv7xta8zg1_Tr2_n4w1yHaGTluLqg","expiresAtUtc":"2026-01-25T19:23:12.5517069Z"}
+
+[][2026-01-11 20:27:05 WRN] [SLOW REQUEST] /api/auth/login took 435 ms
+[][2026-01-11 20:27:05 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 435 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTU5NjI1LCJqdGkiOiIwN2MzYmE3Mjg1OGU0ZGE5YWMwNjZlNTc2NThmNjA4OSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE1OTYyNSwiZXhwIjoxNzY4MTYwODI1LCJpc3MiOiJlUHJha3NhLkFwaSJ9.oiyM50oFsKjo222KPuIyzZQgN0Z8HWrYVIFc6Ksi1xs","refreshToken":"i1Tcac5a2WrPYdjjmUvORFPwAGW1gDRGUJr-_rXYmnVNdXtb9oLBGrngFw5w-XoXkBgfFY5gyvoQAxr7jbvW_Q","expiresAtUtc":"2026-01-25T19:27:05.0194124Z"}
+
+[][2026-01-11 20:48:07 WRN] [SLOW REQUEST] /api/auth/login took 487 ms
+[][2026-01-11 20:48:08 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 487 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTYwODg3LCJqdGkiOiJiYzk4NjYzYTE1MjI0NDMyYTFkMGQxMjlkOGIyMWEyNyIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2MDg4NywiZXhwIjoxNzY4MTYyMDg3LCJpc3MiOiJlUHJha3NhLkFwaSJ9.Gf0hl2P1kcxXCxLsNRNzRDiEdzRlgCHUe1oeQ7OVwa0","refreshToken":"kCvh1GEDDqO2HP6ITuXTzcM_Ai1tPA8bCUWNtueudzFVMmcZw8OXiGqNssYP2DU1oLGzD1ViR2GillCBJx0UVg","expiresAtUtc":"2026-01-25T19:48:07.9287153Z"}
+
+[][2026-01-11 20:49:33 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 142 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTYwOTczLCJqdGkiOiI4MmQxM2IxMjFjNTA0YmFlODYwMWNiYTg4ZTdkYzhjZiIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2MDk3MywiZXhwIjoxNzY4MTYyMTczLCJpc3MiOiJlUHJha3NhLkFwaSJ9.dK7XhDXO-8wuoHGuEs5biVE_B4wI6dbIvBQoBkKe5Z0","refreshToken":"v_07PjGVtvYUuKbkPlN_DTNFQ89FuTHVhkrxJgd0k8zoHxDF3pC6oTUZveFrPRy_dY3aF3VEvWfwj9wgTz-4_A","expiresAtUtc":"2026-01-25T19:49:33.0143658Z"}
+
+[][2026-01-11 20:52:32 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 328 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTYxMTUyLCJqdGkiOiI3N2M2NWQ1OGUxNDM0MTU2ODEzMjg3MzZhNzcxNDY1YiIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2MTE1MiwiZXhwIjoxNzY4MTYyMzUyLCJpc3MiOiJlUHJha3NhLkFwaSJ9.iyZOv_d0J-X9rhU4wt9LLKSXEVEsgeHlRUmMAXD6tHk","refreshToken":"wlANahyTJUShWxFAV50_QbbnJMPC6eoXI0ItcDJ8vCz5TfJCavFxWKvFBIhFL6HdrhV7Oee14ImkTLtdSAXKYw","expiresAtUtc":"2026-01-25T19:52:32.2827735Z"}
+
+[][2026-01-11 20:56:15 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 124 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTYxMzc1LCJqdGkiOiI5OGFiZjY4OGU5YTU0YjQwYWQ2ZDllNjJkZWY2NDlhZSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2MTM3NSwiZXhwIjoxNzY4MTYyNTc1LCJpc3MiOiJlUHJha3NhLkFwaSJ9._gzqs8dDxhsspib6DMEpCiWKXsuU69Op1YVyQFVlHMs","refreshToken":"gQA_RT3aPncspGQ-GAmxcFHRIcXxb006ktubmB1x91rykYG46JV3a8xO6omLJCNjbv0hS8jDpd5h2OcDNETIxg","expiresAtUtc":"2026-01-25T19:56:15.6670671Z"}
+
+[][2026-01-11 20:58:37 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 144 ms
+  Request Body: {"email":"student@epraksa.local","password":"Student123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoic3R1ZGVudEBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJ0cnVlIiwiaWF0IjoxNzY4MTYxNTE3LCJqdGkiOiJhMDQ5OGM3NmEwZjg0MzRmYjk2MWY3NDM4M2Y1MzVkNCIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2MTUxNywiZXhwIjoxNzY4MTYyNzE3LCJpc3MiOiJlUHJha3NhLkFwaSJ9.PUeWlcrpU7C_luVeIqclWGZ2X7QnwfKy1Qvk4pLogEY","refreshToken":"_KSznOdSwMmtOAvYuWTQS4aWxVTWpkCf3zItJ53uBCtKTuYiSCMrXHFh3HxNE-_ktRkYnhcMnoBPS87nVi4VOA","expiresAtUtc":"2026-01-25T19:58:37.3392865Z"}
+
+[][2026-01-11 21:13:30 WRN] [SLOW REQUEST] /api/auth/login took 609 ms
+[][2026-01-11 21:13:30 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 609 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTYyNDEwLCJqdGkiOiIzYWFiNDY3N2ZhNGY0ZTE4OWJiYjUxZjY0NTY4NWZmYiIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2MjQxMCwiZXhwIjoxNzY4MTYzNjEwLCJpc3MiOiJlUHJha3NhLkFwaSJ9.uEsBF_5fK0o2OjPRciSe3nal7Jtpxo2PNgvgSD7ceDc","refreshToken":"3dpGpTtto14rv-r18U5v_3mmiNVSNp4NxAm3rPJyNbBg3sH34Bom_viJ649flNzgDeWquYDjbP79zghSp5jgOQ","expiresAtUtc":"2026-01-25T20:13:30.3994272Z"}
+
+[][2026-01-11 21:19:43 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 303 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTYyNzgzLCJqdGkiOiI3YTZmM2E0NDEwYjk0YzhhOTFiYTU0MzA4MjZhNTkxMyIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2Mjc4MywiZXhwIjoxNzY4MTYzOTgzLCJpc3MiOiJlUHJha3NhLkFwaSJ9.KOwI9AZ9wvynWckKC_dFTOCPFqNTld0VMi94Eg405lY","refreshToken":"rJ_I39kQk7N4uoxlaN7WD6mdvkkWncglr2D_fqzUbujydUEsoFyUg-eLt3YZHkkDDNqyQzuM55nfMXYRMvlH_g","expiresAtUtc":"2026-01-25T20:19:43.7182665Z"}
+
+[][2026-01-11 21:38:15 WRN] [SLOW REQUEST] /api/auth/login took 575 ms
+[][2026-01-11 21:38:15 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 575 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTYzODk1LCJqdGkiOiJjYmNmY2U4MzA0OGQ0NmU0YmU2ZDZiNDIzMjdjYzllNiIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2Mzg5NSwiZXhwIjoxNzY4MTY1MDk1LCJpc3MiOiJlUHJha3NhLkFwaSJ9.78GuNT5sSAPTCGvjLqw8-PWEswO4YafXMV_kQH0nkiA","refreshToken":"itf1Ejn9qEDHZFw4NjSzBbGJBl1Qzy2U1dDtnYJNbMerOqHHDRVctWqvUllLgc7eL_odiKKTz1Z_aq67R9eVBw","expiresAtUtc":"2026-01-25T20:38:15.6185299Z"}
+
+[][2026-01-11 21:38:18 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 156 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTYzODk4LCJqdGkiOiIzM2UwMDdlMTcxMzk0NDM5ODQzYThkZmY2N2QyNWYyOSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2Mzg5OCwiZXhwIjoxNzY4MTY1MDk4LCJpc3MiOiJlUHJha3NhLkFwaSJ9.v8AjXG31m4_fUUHKy3QWzB_aw0QjC7iLSJPFR2nJI88","refreshToken":"ajUTBamoFU91idztCBUFh1UK8-IJCK4Q85h4PuDpozK0pUnOLykoGrQsUsJVHDArtO0bne-FvEuKOfJ0mnvaRw","expiresAtUtc":"2026-01-25T20:38:18.4240848Z"}
+
+[][2026-01-11 21:38:19 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 122 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTYzODk5LCJqdGkiOiI0NjZkMTdiNDdmMTE0OTdkYWU0ZGUyNzhhZWE4MjRiNiIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2Mzg5OSwiZXhwIjoxNzY4MTY1MDk5LCJpc3MiOiJlUHJha3NhLkFwaSJ9.HGTCf368NVV6ftZbPwDaDqMK2KMeq5X9lYZXHge4WUE","refreshToken":"DNFMP7VsPH4pF1DSvRhbEbhEdiIERwcnpM3D31ZRO_aFs-itgTvvslZDEsoU5-fpkvXaRmgmCE9Zmomx2PVoAA","expiresAtUtc":"2026-01-25T20:38:19.5837964Z"}
+
+[][2026-01-11 21:38:20 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 135 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTYzOTAwLCJqdGkiOiJiODc4MjJkNmQ1ODA0NjFjOTk3NTcyYzYwZGIwNzBhZCIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2MzkwMCwiZXhwIjoxNzY4MTY1MTAwLCJpc3MiOiJlUHJha3NhLkFwaSJ9.j59P7nsf85_0cUfOjgm6R-38e_fJLV7tK6Hs-qrytY0","refreshToken":"sOGFi5xggr57OQJBvv5g-PzkUlV-A9rYCIWdcLfSBMDDkkw2fKM8p6T-7TRDJR-iUt0BHK-0wLe-5Ur3yi4xrQ","expiresAtUtc":"2026-01-25T20:38:20.2756766Z"}
+
+[][2026-01-11 21:38:24 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 114 ms
+  Request Body: {"email":"admin@epraksa.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoidHJ1ZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODE2MzkwNCwianRpIjoiNWEwZDcyMzY3ZTRiNGQ0Yzk1OTcyNjA2NTQ3YTRiNTUiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgxNjM5MDQsImV4cCI6MTc2ODE2NTEwNCwiaXNzIjoiZVByYWtzYS5BcGkifQ.RxRN6R24MGVjdccX30ke18jrUV7WwAzw5BG8Zh1CtvM","refreshToken":"Rtn8_tp_j0esV2nw9IQ4HlVxlbFjRBRM4DJ6VHFt6S5MyWWqIghgU2ZxSGqTky9_uss-pWSDfe91fwJ2uF7FvQ","expiresAtUtc":"2026-01-25T20:38:24.8442532Z"}
+
+[][2026-01-11 21:38:25 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: GET
+  Status: 200
+  Duration: 75 ms
+  Response Body: [{"id":1002,"email":"aisaredzic@edu.fit.ba","userType":"Student","isEnabled":true},{"id":4,"email":"test1@email.com","userType":"student","isEnabled":false},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2026-01-11 21:38:32 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 101 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTYzOTEyLCJqdGkiOiI1NjFjNzI2ZTAzZDM0Y2ViYWQ0NmJhZjk5NTJlYjcyNSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2MzkxMiwiZXhwIjoxNzY4MTY1MTEyLCJpc3MiOiJlUHJha3NhLkFwaSJ9.-CnZnr5kcPvaondf7vYYzT6w32pjFTXAWISKiKJQcYA","refreshToken":"bSN4eODsS-cmSL5kLv9cHggNL8I1IMZAB57ZhgCXk_iClZKu9Ydkeos1bT78EZYntiGO9UsCxzOohU48112-6A","expiresAtUtc":"2026-01-25T20:38:32.1259604Z"}
+
+[][2026-01-11 21:39:00 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 128 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTYzOTQwLCJqdGkiOiIzOTU2ZjRhOTAxMjE0NTkwOGU0OTEwMmQ1NGNjNDMyYiIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2Mzk0MCwiZXhwIjoxNzY4MTY1MTQwLCJpc3MiOiJlUHJha3NhLkFwaSJ9.IZGVOqjSxwaQHX_qzZFpTZiZnW-4EdWlZ3X3uqCOWu8","refreshToken":"aOoANrbZ8SKok3fifGw1CcVe37nhpxZM0qx3s5WcNF_jwLBTumJYzWboLAe6NrQud0zNmkMwZ7Vti6lRRvK8Rw","expiresAtUtc":"2026-01-25T20:39:00.8362166Z"}
+
+[][2026-01-11 21:57:25 WRN] [SLOW REQUEST] /api/auth/login took 648 ms
+[][2026-01-11 21:57:25 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 648 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY1MDQ1LCJqdGkiOiI5NzgyMmI5YjhiODE0MGM2OWRhMTc4ODhmOGJlNDZkMiIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2NTA0NSwiZXhwIjoxNzY4MTY2MjQ1LCJpc3MiOiJlUHJha3NhLkFwaSJ9.ZpmjA1CS_P8hJFJilK1BFWlohwNTS3zMa4u5Ql1GSco","refreshToken":"ySbxeV2j_0-Na0QvSp6Nh19LoOtL7KEFDTEMKVB2229lr_4a8HNr4vsL6IOALCCSnSBJDyZZDk8dUZV7gG2Edw","expiresAtUtc":"2026-01-25T20:57:25.445203Z"}
+
+[][2026-01-11 22:03:30 WRN] [SLOW REQUEST] /api/auth/login took 401 ms
+[][2026-01-11 22:03:30 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 401 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY1NDEwLCJqdGkiOiI2NzM2YzUwZWVhMTk0ZDBjYjE4N2JkNTRlNWEwYmM4YiIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2NTQxMCwiZXhwIjoxNzY4MTY2NjEwLCJpc3MiOiJlUHJha3NhLkFwaSJ9.Tt1rrbfSLFdzL1IQzozIkgcZbwkn7h7vpiXmT4anf00","refreshToken":"quIgoqOtFJJqx16zbz2bZYzwB0SJkUmzq7yF9Dh-5sDohcVslKgknyGvSDcPQ54aOB9KMWW7leuDhSEQLb1t1A","expiresAtUtc":"2026-01-25T21:03:30.2347652Z"}
+
+[][2026-01-11 22:09:30 WRN] [SLOW REQUEST] /api/auth/login took 403 ms
+[][2026-01-11 22:09:30 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 403 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY1NzcwLCJqdGkiOiI4Y2IyNjVlMjkxZTc0N2M3ODRlNDIwYTg3YjVmN2U0NCIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2NTc3MCwiZXhwIjoxNzY4MTY2OTcwLCJpc3MiOiJlUHJha3NhLkFwaSJ9.UvBojhsMs5sDKli4mrvUNg0TwNATdIazm5wqrWf9UB4","refreshToken":"gw5I2ndSdqG-o0F1lLsJ32rg9quyK55z-g2lnheJrPVWy6M1lb27HgoOa0o5DKl-FVMoEK6HMtn1iH8Iejz8JA","expiresAtUtc":"2026-01-25T21:09:30.877087Z"}
+
+[][2026-01-11 22:09:58 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 135 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY1Nzk4LCJqdGkiOiIzOGJhNTllYjYzOTU0ZWMwYTkyMWUwMzRjNjRjZjI2ZSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2NTc5OCwiZXhwIjoxNzY4MTY2OTk4LCJpc3MiOiJlUHJha3NhLkFwaSJ9.hqecSkhdCk_mjlfkQmqdpiJK4TlDEOVbRv24BjGDKv8","refreshToken":"R_yiaz46u6IJm1IkEYhcCxoDQw23oDFtNxEmHn2vruGyLVIjaSK_BZw65vnH0M6GIMfZgwMX2BeiKbQAU_YmRg","expiresAtUtc":"2026-01-25T21:09:58.6178161Z"}
+
+[][2026-01-11 22:23:50 WRN] [SLOW REQUEST] /api/auth/login took 422 ms
+[][2026-01-11 22:23:50 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 422 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY2NjMwLCJqdGkiOiI4NmJiZjBjNGJmYjA0N2JmODVhYjc5ODM2MDA1OTI1ZSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2NjYzMCwiZXhwIjoxNzY4MTY3ODMwLCJpc3MiOiJlUHJha3NhLkFwaSJ9.ediKMclNv7Hz_yYKuCToS6ERAgYsXxhWhDs4pPHkq0k","refreshToken":"HRWmR2P6DkkvPnt2Fw_44N8RoStdB6iIkZKOFY37q0jblLBz5R37kVnnRKS8Nl3poaNaw0Sz8OosWehxfvyRhQ","expiresAtUtc":"2026-01-25T21:23:50.5882557Z"}
+
+[][2026-01-11 22:24:02 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 105 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY2NjQyLCJqdGkiOiJmYzdlZjhiMWFjZDI0NWNiYmEyM2RhNTViYmZiM2ZmYyIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2NjY0MiwiZXhwIjoxNzY4MTY3ODQyLCJpc3MiOiJlUHJha3NhLkFwaSJ9.cD8GTDb3EYwY-tLqh-ZVeYrS_fYKJi_TZnk3AeFa77Q","refreshToken":"dSAxE52h1Vr62qqm9zPilEXw0ITSe7gaboR5CxYTd-J55cp7T1eXKM_JZ0a9FDoFxHQsw12K3KW8UeZ0oMeTBg","expiresAtUtc":"2026-01-25T21:24:02.2458524Z"}
+
+[][2026-01-11 22:31:02 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 314 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY3MDYyLCJqdGkiOiI5ZjZmYjI0OTMyNzg0YTdhOTlhODQ5NTM5MmY1M2U4OCIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2NzA2MiwiZXhwIjoxNzY4MTY4MjYyLCJpc3MiOiJlUHJha3NhLkFwaSJ9.GUJHlyfAbl2ztokQqUAuX-Ml-iiMsEKFmg2pFgmt0R4","refreshToken":"65zQJfyrFuMda05Y8IWgJPGnSXJY4bjxO9GmjnR67QXaTqiyx_GHuf8qbWuTfHytwY5FJkMG66mjJ3gzp248Uw","expiresAtUtc":"2026-01-25T21:31:02.7695439Z"}
+
+[][2026-01-11 22:44:20 WRN] [SLOW REQUEST] /api/auth/login took 589 ms
+[][2026-01-11 22:44:20 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 589 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY3ODYwLCJqdGkiOiIzYzkzMTE5ODI4Zjk0OTQyOGMzMjQ2ODVkNTYxOWIwYSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2Nzg2MCwiZXhwIjoxNzY4MTY5MDYwLCJpc3MiOiJlUHJha3NhLkFwaSJ9.MPyJMvypnQxnFo8QE-KE0LGnCzVog4yy2NuhCrl9FxA","refreshToken":"07L7At90jfWZRxad4nYi1rBMyaZ-2EEzdbPcWPcQRAl1jQSENi0fDzXfdjKJixEWZn8jjiFKrHRKagZeBAxxSA","expiresAtUtc":"2026-01-25T21:44:20.8000816Z"}
+
+[][2026-01-11 22:52:31 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 385 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY4MzUxLCJqdGkiOiIzODBhODM5ZWQzZTI0MDJmYTdmMmYzZDkzZTY2MzJiOSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2ODM1MSwiZXhwIjoxNzY4MTY5NTUxLCJpc3MiOiJlUHJha3NhLkFwaSJ9.vxz_IjYkFdy_O_a3RF2aU21xcUEmLQjOqvLa866j3v4","refreshToken":"0RaU5-3Pav9LqW0ELj899hN4qbhai5-ipSJq8DvSn_ONxO1s3DkqPNTPLjmy1BAIm9czDwQOtXadIDHPjr8E8A","expiresAtUtc":"2026-01-25T21:52:31.7788992Z"}
+
+[][2026-01-11 22:52:55 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 183 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY4Mzc1LCJqdGkiOiJhNDQ1YjNjNmEzNjY0YjJiODI5ZmNlNGNkNzkyM2UyYiIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2ODM3NSwiZXhwIjoxNzY4MTY5NTc1LCJpc3MiOiJlUHJha3NhLkFwaSJ9.Gcw4ltIXzP4UFm5p0gtbKCF1hKegNKWQrRwwP_RaQQI","refreshToken":"YRS0BlSOHbfcudpmM95jlue0OPqTfjSjN4qVco1iN2C6dDAtSNuEHgeqKtlqBeVe_sR0VCN-hD725mEqt5U-Aw","expiresAtUtc":"2026-01-25T21:52:55.5614137Z"}
+
+[][2026-01-11 22:54:05 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 149 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY4NDQ1LCJqdGkiOiIyNTQzNGExMWM2YTA0ZmEwOGVhMTc4NWM1Y2UyMjdiNSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2ODQ0NSwiZXhwIjoxNzY4MTY5NjQ1LCJpc3MiOiJlUHJha3NhLkFwaSJ9._UsyxcD7VO2JC83B3rJSam3qclLFXq4DLimu_Foet8E","refreshToken":"yUR4bQgalkrAM-pKQJLSlUj3ddEiibmH_41qjgHJElmacUjvKRomNka4xge4dsRCLn1dS3GYcQii-rNke_Ppaw","expiresAtUtc":"2026-01-25T21:54:05.3976042Z"}
+
+[][2026-01-11 22:54:18 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 150 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY4NDU4LCJqdGkiOiIzNDY1MDFmMzkyYmE0NDc5YmIzZTNlM2VlOGE0MDYxZiIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2ODQ1OCwiZXhwIjoxNzY4MTY5NjU4LCJpc3MiOiJlUHJha3NhLkFwaSJ9.6KUudwGd7rQjy_ByJXlAzSR4_2dA5ztgVg5Pe1SwiIU","refreshToken":"BVoMJ027ZnjrcHK0tAFY0CtMZQULl022goHOnTreS_SA6HPOLppQCXK0MllmGWKsAuLFof74Zz0qMZfIAFr71A","expiresAtUtc":"2026-01-25T21:54:18.1308922Z"}
+
+[][2026-01-11 22:54:20 INF] HTTP Request/Response Log:
+  Path: /api/auth/logout
+  Method: POST
+  Status: 401
+  Duration: 11 ms
+  Request Body: {"refreshToken":"BVoMJ027ZnjrcHK0tAFY0CtMZQULl022goHOnTreS_SA6HPOLppQCXK0MllmGWKsAuLFof74Zz0qMZfIAFr71A"}
+
+[][2026-01-11 22:54:27 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 128 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY4NDY3LCJqdGkiOiI5OGFkYTYwMGNjNzU0ZTRkOTVjNjZlYzYyZDdkMDQ0OSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2ODQ2NywiZXhwIjoxNzY4MTY5NjY3LCJpc3MiOiJlUHJha3NhLkFwaSJ9.Y-rf10QtcPQAkqH2esWupLIpT3aOTV6eCXqbaANBvIs","refreshToken":"0l7fCaUwRFwWJq7gSbbnKjqIGvjxqSTm302uprhVGGUXz7WNrdVj8K2nVho_7PeHzdvPTYVUKrH2NCf7_OJy4Q","expiresAtUtc":"2026-01-25T21:54:27.5619988Z"}
+
+[][2026-01-11 22:57:16 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 105 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY4NjM2LCJqdGkiOiJkMjE2MjUxODgwZTM0N2M4YWM5NWFlMjUxOTMzYTcwZCIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2ODYzNiwiZXhwIjoxNzY4MTY5ODM2LCJpc3MiOiJlUHJha3NhLkFwaSJ9.ZGKBp5hAibSh8R0ovc3lQcTEm0SBZVy_CiRL0NmyHtY","refreshToken":"DSd3gOltsoDS2GatgK9R--DwY9aEa8fpNVZCQxyGUMDW4i1MHhr_9zo2AOoIxVUDrZGogNciSStsp_p00dXl5g","expiresAtUtc":"2026-01-25T21:57:16.5415836Z"}
+

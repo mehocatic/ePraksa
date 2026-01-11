@@ -1,0 +1,173 @@
+<div class="company-dashboard">
+  <div class="dashboard-topbar">
+    <div class="title">
+      <h1>{{ 'COMPANY_DASHBOARD.TITLE' | translate }}</h1>
+      <p>{{ 'COMPANY_DASHBOARD.SUBTITLE' | translate }}</p>
+    </div>
+
+    <div class="actions">
+      <button mat-stroked-button (click)="toggleEditMode()">
+        <mat-icon>{{ editMode ? 'check' : 'tune' }}</mat-icon>
+        {{ (editMode ? 'COMPANY_DASHBOARD.SAVE_LAYOUT' : 'COMPANY_DASHBOARD.EDIT_DASHBOARD') | translate }}
+      </button>
+
+      <button mat-stroked-button *ngIf="editMode" [matMenuTriggerFor]="addMenu">
+        <mat-icon>add</mat-icon>
+        {{ 'COMPANY_DASHBOARD.ADD_WIDGET' | translate }}
+      </button>
+
+      <mat-menu #addMenu="matMenu">
+        <button
+          mat-menu-item
+          *ngFor="let w of availableWidgetsToAdd()"
+          (click)="addWidget(w.key)">
+          <mat-icon>add_circle</mat-icon>
+          {{ w.labelKey | translate }}
+        </button>
+      </mat-menu>
+
+      <button mat-button *ngIf="editMode" (click)="resetLayout()">
+        {{ 'COMMON.RESET' | translate }}
+      </button>
+    </div>
+  </div>
+<section class="widget" *ngIf="editMode">
+  <div class="widget-header">
+    <h2 class="widget-title">{{ 'COMPANY_DASHBOARD.WIDGETS.APPEARANCE_TITLE' | translate }}</h2>
+  </div>
+
+  <div class="appearance">
+    <div class="row">
+      <span>{{ 'COMPANY_DASHBOARD.APPEARANCE.ACCENT_COLOR' | translate }}</span>
+
+      <mat-button-toggle-group
+        [value]="selectedTheme"
+        (change)="setTheme($event.value)"
+        aria-label="Accent color">
+        <mat-button-toggle *ngFor="let t of themes" [value]="t.key">
+         <span class="swatch" [style.background]="t.accent"></span>
+
+        </mat-button-toggle>
+      </mat-button-toggle-group>
+    </div>
+
+    <div class="row">
+      <span>{{ 'COMPANY_DASHBOARD.APPEARANCE.BIG_TITLES' | translate }}</span>
+      <mat-slide-toggle
+        [checked]="prefs.bigTitles"
+        (change)="setBigTitles($event.checked)">
+      </mat-slide-toggle>
+    </div>
+  </div>
+</section>
+
+  <div
+    class="widgets-grid"
+    cdkDropList
+    (cdkDropListDropped)="drop($event)"
+    [cdkDropListDisabled]="!editMode">
+
+    <ng-container *ngFor="let w of widgets">
+      <section
+        class="widget"
+        [class.editable]="editMode"
+        cdkDrag
+        [cdkDragDisabled]="!editMode">
+
+        <div class="widget-header" cdkDragHandle>
+  <h2 class="widget-title">{{ w.titleKey | translate }}</h2>
+
+  <button
+    mat-icon-button
+    *ngIf="editMode"
+    (click)="removeWidget(w.key)"
+    [attr.aria-label]="'COMMON.REMOVE' | translate">
+    <mat-icon>close</mat-icon>
+  </button>
+</div>
+
+
+        <!-- WIDGET: Stats -->
+        <ng-container *ngIf="w.key === 'stats'">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon blue"><mat-icon>work</mat-icon></div>
+              <div class="stat-body">
+                <div class="stat-value">5</div>
+                <div class="stat-label">{{ 'COMPANY_DASHBOARD.STATS.TOTAL_INTERNSHIPS' | translate }}</div>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon green"><mat-icon>description</mat-icon></div>
+              <div class="stat-body">
+                <div class="stat-value">0</div>
+                <div class="stat-label">{{ 'COMPANY_DASHBOARD.STATS.ACTIVE_APPLICATIONS' | translate }}</div>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon amber"><mat-icon>schedule</mat-icon></div>
+              <div class="stat-body">
+                <div class="stat-value">0</div>
+                <div class="stat-label">{{ 'COMPANY_DASHBOARD.STATS.PENDING_APPLICATIONS' | translate }}</div>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon cyan"><mat-icon>group</mat-icon></div>
+              <div class="stat-body">
+                <div class="stat-value">0</div>
+                <div class="stat-label">{{ 'COMPANY_DASHBOARD.STATS.HIRED_CANDIDATES' | translate }}</div>
+              </div>
+            </div>
+          </div>
+        </ng-container>
+
+        <!-- WIDGET: Active internships -->
+        <ng-container *ngIf="w.key === 'activeInternships'">
+          <div class="panel-header">
+            <a class="panel-link" routerLink="/company/internships">
+              {{ 'COMPANY_DASHBOARD.VIEW_ALL_INTERNSHIPS' | translate }}
+            </a>
+          </div>
+
+          <div class="internships-grid">
+            <article class="internship-card" *ngFor="let item of demoInternships">
+              <div class="internship-icon"><mat-icon>work_outline</mat-icon></div>
+
+              <div class="internship-main">
+                <div class="internship-title">{{ item.title }}</div>
+
+                <div class="internship-meta">
+                  <mat-icon>location_on</mat-icon>
+                  <span>{{ item.location }}</span>
+                </div>
+
+                <div class="internship-footer">
+                  <mat-icon>people</mat-icon>
+                  <span>
+                    {{ 'COMPANY_DASHBOARD.APPLICATIONS_COUNT' | translate:{ count: item.applications } }}
+                  </span>
+                </div>
+              </div>
+
+              <div class="internship-actions">
+                <button mat-icon-button [attr.aria-label]="'COMMON.EDIT' | translate">
+                  <mat-icon>edit</mat-icon>
+                </button>
+                <button mat-icon-button [attr.aria-label]="'COMMON.VIEW' | translate">
+                  <mat-icon>visibility</mat-icon>
+                </button>
+              </div>
+            </article>
+          </div>
+        </ng-container>
+
+        <!-- WIDGET: Theme -->
+       
+
+      </section>
+    </ng-container>
+  </div>
+</div>

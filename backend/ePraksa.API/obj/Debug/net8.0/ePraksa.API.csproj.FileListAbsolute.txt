@@ -3808,3 +3808,4 @@ C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.API\obj\Debug\ne
 C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.pdb
 C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.genruntimeconfig.cache
 C:\Users\meho\studentDashFilter_EPRAKSA\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ref\ePraksa.API.dll
+C:\Users\Aisa Redzic\Desktop\epraksav2\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.MvcApplicationPartsAssemblyInfo.cs
