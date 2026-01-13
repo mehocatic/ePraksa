@@ -21,6 +21,8 @@ public sealed class GetAllStudentProfilesQueryHandler
      .Where(x => !x.IsDeleted)       // <- important
      .Include(x => x.User)
      .Include(x => x.City)
+     .Include(x => x.StudentTechnologies)
+     .ThenInclude(st => st.Technology)
      .AsNoTracking()
      .Select(x => new StudentProfileDto
      {
@@ -31,6 +33,8 @@ public sealed class GetAllStudentProfilesQueryHandler
          BirthDate = x.BirthDate,
          Faculty = x.Faculty,
          CityId = x.CityId,
+         Technologies = x.StudentTechnologies.Select(st => st.Technology.Name).ToList(),
+         CvFilePath = x.CvFilePath
      })
      .ToListAsync(ct);
     }

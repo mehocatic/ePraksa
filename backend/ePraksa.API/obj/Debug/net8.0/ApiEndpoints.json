@@ -74,6 +74,16 @@
     ]
   },
   {
+    "ContainingType": "ePraksa.API.Controllers.CitiesController",
+    "Method": "GetAll",
+    "RelativePath": "api/Cities",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "ePraksa.API.Controllers.CompanyProfilesController",
     "Method": "GetAll",
     "RelativePath": "api/CompanyProfiles",
@@ -447,6 +457,62 @@
         "IsRequired": true
       }
     ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.StudentProfilesController",
+    "Method": "GetCurrent",
+    "RelativePath": "api/StudentProfiles/current",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "ePraksa.Application.Modules.StudentProfile.Dtos.StudentProfileDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.StudentProfilesController",
+    "Method": "UploadCv",
+    "RelativePath": "api/StudentProfiles/current/cv",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "File",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ePraksa.Application.Modules.StudentProfile.Dtos.StudentProfileDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ePraksa.API.Controllers.StudentProfilesController",
+    "Method": "DownloadCv",
+    "RelativePath": "api/StudentProfiles/current/cv",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
     "ReturnTypes": []
   },
   {

@@ -9,5 +9,6 @@ public sealed record UpdateStudentProfileCommand(
     string LastName,
     DateTime? BirthDate,
     string? Faculty,
-    int? CityId
+    int? CityId,
+    string? Technologies
 ) : IRequest<StudentProfileDto>;

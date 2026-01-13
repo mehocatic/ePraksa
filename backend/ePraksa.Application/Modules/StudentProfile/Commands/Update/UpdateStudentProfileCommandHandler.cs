@@ -19,20 +19,60 @@ public sealed class UpdateStudentProfileCommandHandler
     public async Task<StudentProfileDto> Handle(UpdateStudentProfileCommand request, CancellationToken ct)
     {
         var entity = await _ctx.StudentProfiles
+            .Include(x => x.StudentTechnologies)
+            .ThenInclude(st => st.Technology)
             .FirstOrDefaultAsync(x => x.Id == request.Id, ct);
 
         if (entity is null)
             throw new ePraksaNotFoundException(
                 "Student profile not found.");
 
-        
+
         entity.FirstName = request.FirstName;
         entity.LastName = request.LastName;
         entity.BirthDate = request.BirthDate;
         entity.Faculty = request.Faculty;
         entity.CityId = request.CityId;
 
-   
+        // Handle technologies if provided
+        if (!string.IsNullOrWhiteSpace(request.Technologies))
+        {
+            // Parse comma-separated technology names
+            var technologyNames = request.Technologies
+                .Split(',')
+                .Select(t => t.Trim())
+                .Where(t => !string.IsNullOrWhiteSpace(t))
+                .Distinct(StringComparer.OrdinalIgnoreCase)
+                .ToList();
+
+            // Remove existing student technologies
+            entity.StudentTechnologies.Clear();
+
+            // Process each technology
+            foreach (var techName in technologyNames)
+            {
+                // Check if technology exists (case-insensitive)
+                var existingTech = await _ctx.Technologies
+                    .FirstOrDefaultAsync(t => t.Name.ToLower() == techName.ToLower(), ct);
+
+                if (existingTech == null)
+                {
+                    // Create new technology
+                    existingTech = new Domain.Entities.Shared.Technology { Name = techName };
+                    _ctx.Technologies.Add(existingTech);
+                    await _ctx.SaveChangesAsync(ct);
+                }
+
+                // Add student technology link
+                entity.StudentTechnologies.Add(new Domain.Entities.Students.StudentTechnology
+                {
+                    ProfileId = entity.Id,
+                    TechnologyId = existingTech.Id
+                });
+            }
+        }
+
+
         await _ctx.SaveChangesAsync(ct);
 
 
@@ -44,7 +84,9 @@ public sealed class UpdateStudentProfileCommandHandler
             LastName = entity.LastName,
             BirthDate = entity.BirthDate,
             Faculty = entity.Faculty,
-            CityId = entity.CityId
+            CityId = entity.CityId,
+            Technologies = entity.StudentTechnologies.Select(st => st.Technology.Name).ToList(),
+            CvFilePath = entity.CvFilePath
         };
     }
 }

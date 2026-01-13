@@ -21,6 +21,8 @@ public sealed class GetStudentProfileByIdQueryHandler
         var entity = await _ctx.StudentProfiles
                 .Include(x => x.User)
                 .Include(x => x.City)
+                .Include(x => x.StudentTechnologies)
+                .ThenInclude(st => st.Technology)
                 .FirstOrDefaultAsync(x => x.Id == request.Id && !x.IsDeleted, ct);
 
         if (entity == null)
@@ -35,7 +37,9 @@ public sealed class GetStudentProfileByIdQueryHandler
             LastName = entity.LastName,
             BirthDate = entity.BirthDate,
             Faculty = entity.Faculty,
-            CityId = entity.CityId
+            CityId = entity.CityId,
+            Technologies = entity.StudentTechnologies.Select(st => st.Technology.Name).ToList(),
+            CvFilePath = entity.CvFilePath
         };
     }
 }
