@@ -49,6 +49,9 @@ public partial class Program
                 .AddInfrastructure(builder.Configuration, builder.Environment)
                 .AddApplication();
 
+            builder.Services.AddHttpContextAccessor();
+
+
             builder.Services.AddCors(options =>
             {
                 options.AddPolicy("FrontendCors", policy =>

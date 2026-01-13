@@ -141,7 +141,8 @@
     "UNKNOWN": "Unknown",
     "N_A": "N/A",
     "OPTIONAL": "Optional",
-    "REQUIRED": "Required"
+    "REQUIRED": "Required",
+    "NO_DATA": "No data"
   },
   "DIALOGS": {
     "TYPES": {
@@ -266,47 +267,41 @@
     "NO_RESULTS": "No internships found",
     "NO_RESULTS_HINT": "Try adjusting your search filters"
   },
-  "STUDENT_FAVORITES": {
+    "STUDENT_FAVORITES": {
     "NO_RESULTS": "No favorites yet",
     "NO_RESULTS_HINT": "Mark internships as favorite to see them here",
     "BROWSE_INTERNSHIPS": "Browse Internships"
   },
-    "COMPANY_PANEL": {
+  "COMPANY_PANEL": {
     "TITLE": "Company Panel",
     "MENU": {
       "DASHBOARD": "Dashboard",
-      "INTERNSHIPS": " My Internships",
+      "INTERNSHIPS": "My Internships",
       "APPLICATIONS": "Applications",
-     "ANALYTICS":"Analytics",
+      "ANALYTICS": "Analytics",
       "PROFILE": "Profile",
       "LOGOUT": "Logout"
     }
-  }
-,
+  },
   "COMPANY_DASHBOARD": {
     "TITLE": "Welcome to your company portal",
     "SUBTITLE": "Manage internships, review applications, and grow your team",
-
+    "ONLY_ACTIVE": "Only Active",
     "EDIT_DASHBOARD": "Edit dashboard",
     "SAVE_LAYOUT": "Save layout",
     "ADD_WIDGET": "Add widget",
-
     "STATS": {
       "TOTAL_INTERNSHIPS": "Total internships",
       "ACTIVE_APPLICATIONS": "Active applications",
       "PENDING_APPLICATIONS": "Pending applications",
       "HIRED_CANDIDATES": "Hired candidates"
     },
-
     "VIEW_ALL_INTERNSHIPS": "View all internships",
-
     "APPLICATIONS_COUNT": "{{count}} applications",
-
     "APPEARANCE": {
       "ACCENT_COLOR": "Accent color",
       "BIG_TITLES": "Large titles"
     },
-
     "WIDGETS": {
       "STATS_TITLE": "Stats",
       "ACTIVE_INTERNSHIPS_TITLE": "Active internships",
@@ -314,4 +309,3 @@
     }
   }
 }
-

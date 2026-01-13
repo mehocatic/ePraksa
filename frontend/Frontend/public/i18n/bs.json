@@ -141,7 +141,8 @@
     "UNKNOWN": "Nepoznato",
     "N_A": "N/D",
     "OPTIONAL": "Opciono",
-    "REQUIRED": "Obavezno"
+    "REQUIRED": "Obavezno",
+    "NO_DATA": "Nema podataka"
   },
   "DIALOGS": {
     "TYPES": {
@@ -271,9 +272,7 @@
     "NO_RESULTS_HINT": "Označite prakse kao omiljene da biste ih vidjeli ovdje",
     "BROWSE_INTERNSHIPS": "Pregledaj Prakse"
   },
-    "COMPANY_PANEL":
-    
-{
+    "COMPANY_PANEL":{
     "TITLE": "Company Panel",
     "MENU": {
       "DASHBOARD": "Dashboard",
@@ -283,10 +282,9 @@
       "PROFILE": "Profil",
       "LOGOUT": "Odjava"
     }
-  }
-  ,
-  
+  } ,
   "COMPANY_DASHBOARD": {
+    "ONLY_ACTIVE":"Samo Aktivne",
     "TITLE": "Dobrodošli na portal vaše kompanije",
     "SUBTITLE": "Upravljajte praksama, pregledajte prijave i proširite svoj tim",
 
@@ -314,6 +312,7 @@
       "ACTIVE_INTERNSHIPS_TITLE": "Aktivne prakse",
       "APPEARANCE_TITLE": "Izgled"
     }
+   
   }
 }
 

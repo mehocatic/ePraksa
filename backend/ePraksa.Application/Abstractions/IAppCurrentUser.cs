@@ -34,4 +34,6 @@ public interface IAppCurrentUser
     /// Indicates whether the user is a regular employee.
     /// </summary>
     bool IsEmployee { get; }
+    bool IsCompany { get; }
+
 }

@@ -1203,3 +1203,69 @@ System.Collections.Generic.KeyNotFoundException: Student profile not found for c
   Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
   Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTY4NjM2LCJqdGkiOiJkMjE2MjUxODgwZTM0N2M4YWM5NWFlMjUxOTMzYTcwZCIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE2ODYzNiwiZXhwIjoxNzY4MTY5ODM2LCJpc3MiOiJlUHJha3NhLkFwaSJ9.ZGKBp5hAibSh8R0ovc3lQcTEm0SBZVy_CiRL0NmyHtY","refreshToken":"DSd3gOltsoDS2GatgK9R--DwY9aEa8fpNVZCQxyGUMDW4i1MHhr_9zo2AOoIxVUDrZGogNciSStsp_p00dXl5g","expiresAtUtc":"2026-01-25T21:57:16.5415836Z"}
 
+[][2026-01-11 23:24:11 INF] ePraksa API started successfully.
+[][2026-01-11 23:24:12 INF] Now listening on: https://localhost:7260
+[][2026-01-11 23:24:12 INF] Now listening on: http://localhost:5177
+[][2026-01-11 23:24:12 INF] Application started. Press Ctrl+C to shut down.
+[][2026-01-11 23:24:12 INF] Hosting environment: Development
+[][2026-01-11 23:24:12 INF] Content root path: C:\Users\Aisa Redzic\Desktop\1.11.2026\ePraksa\backend\ePraksa.API
+[][2026-01-11 23:24:33 WRN] [SLOW REQUEST] /api/auth/login took 797 ms
+[][2026-01-11 23:24:33 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 797 ms
+  Request Body: {
+  "email": "admin@epraksa.local",
+  "password": "Admin123!",
+  "fingerprint": "string"
+}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoidHJ1ZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODE3MDI3MywianRpIjoiYmQxZDlhNGNmNjNmNDAyMjg1NjY0MGRhYzc0OWE2MjAiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgxNzAyNzMsImV4cCI6MTc2ODE3MTQ3MywiaXNzIjoiZVByYWtzYS5BcGkifQ.YeQxpECsMtCnIvVZfAUL_n2wQuJxa6zA_W6beFYwK9E","refreshToken":"NufdeauyqEb6sgT8OtoYmNyO1FMDRNz90OSrS5Vt5LYJTZhIYgA4nbqUzp04qFqiu0aNSjZmWdwwU42xoluO1A","expiresAtUtc":"2026-01-25T22:24:33.4294894Z"}
+
+[][2026-01-11 23:28:44 WRN] [SLOW REQUEST] /api/auth/login took 450 ms
+[][2026-01-11 23:28:44 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 450 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTcwNTI0LCJqdGkiOiI4OTA0NWFmM2ViZGY0ZDRhODQwNDBiNTM1NjRkYjljNyIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE3MDUyNCwiZXhwIjoxNzY4MTcxNzI0LCJpc3MiOiJlUHJha3NhLkFwaSJ9.Ga8UqiV3dXEPiPeSHqKmTbDxl0Nd42zvz3XtiiVXZrc","refreshToken":"j9JtF9l1kIdNNGK46UhukY05I-RdCShqcVNtVihFk6N5fpToCvK2LPr_lQ7W060-Ro8YZCx8hFcfg-zYbGCIiQ","expiresAtUtc":"2026-01-25T22:28:44.5862752Z"}
+
+[][2026-01-11 23:30:03 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 196 ms
+  Request Body: {"email":"admin@epraksa.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoidHJ1ZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODE3MDYwMywianRpIjoiODA1N2YxNDczYWNmNGMxNDhkZGNhYjY3ZjVlZTRmY2YiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgxNzA2MDMsImV4cCI6MTc2ODE3MTgwMywiaXNzIjoiZVByYWtzYS5BcGkifQ.I9kn1WgA1YYn7OnZ1sbJhw3savbbf2WBhrU9Z75fqgA","refreshToken":"XHlcoi9uDBw2y5AZFC_NkqmzEYMOwQTb1k6WE6k5mJnFAOJHbHs3cXiR3BaX4HCWxuJbzC0T3ubEl_iFJkRPQw","expiresAtUtc":"2026-01-25T22:30:03.7875192Z"}
+
+[][2026-01-11 23:30:04 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: GET
+  Status: 200
+  Duration: 172 ms
+  Response Body: [{"id":1002,"email":"aisaredzic@edu.fit.ba","userType":"Student","isEnabled":true},{"id":4,"email":"test1@email.com","userType":"student","isEnabled":false},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2026-01-11 23:30:11 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 100 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTcwNjExLCJqdGkiOiJmOTgwMTU5YWE1YTg0OGI2YjQ5ODE3NDEyMDE1OGI4YSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE3MDYxMSwiZXhwIjoxNzY4MTcxODExLCJpc3MiOiJlUHJha3NhLkFwaSJ9.rVb2ypj5I6tljxaukGdSbv1PbgBt1Zeo4V_b8eQ3ImU","refreshToken":"VhLuZCmF4oH2HxWqSMlNhoTaoP-o_Q_gHGMZA3lXRva9ud7f7DaaBK3iVIy52WM5MGtrzvjILLamMDx3F1snUg","expiresAtUtc":"2026-01-25T22:30:11.1173302Z"}
+
+[][2026-01-11 23:33:40 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 115 ms
+  Request Body: {"email":"company@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIyIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiY29tcGFueUBlcHJha3NhLmxvY2FsIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJ0cnVlIiwiaXNfc3R1ZGVudCI6ImZhbHNlIiwiaWF0IjoxNzY4MTcwODIwLCJqdGkiOiI2NTkwNWFkZDk4Zjk0NWI4OWI3Y2MwNGUxNjdmODFhZiIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODE3MDgyMCwiZXhwIjoxNzY4MTcyMDIwLCJpc3MiOiJlUHJha3NhLkFwaSJ9.FkNMdFfnzmnxDwOdyDzy3IKMBSYeTL_9dZQz97qw2Tk","refreshToken":"DvTHFbll4dlPGUQFmRj0g-8ECmyeYQXyVCF5ffWMH7HwljeuSm2gIlnUX5uoLPzC8VygRGmsLm3X0s20LGnzMg","expiresAtUtc":"2026-01-25T22:33:40.7180726Z"}
+
+[][2026-01-11 23:34:51 INF] HTTP Request/Response Log:
+  Path: /api/auth/logout
+  Method: POST
+  Status: 401
+  Duration: 13 ms
+  Request Body: {"refreshToken":"DvTHFbll4dlPGUQFmRj0g-8ECmyeYQXyVCF5ffWMH7HwljeuSm2gIlnUX5uoLPzC8VygRGmsLm3X0s20LGnzMg"}
+

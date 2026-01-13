@@ -36,9 +36,9 @@ export class AppComponent implements OnInit {
 
   ngOnInit(): void {
     // Test translation
-    this.translate.get('PRODUCTS.TITLE').subscribe((res: string) => {
-      console.log('Translation for PRODUCTS.TITLE:', res);
-      if (res === 'PRODUCTS.TITLE') {
+    this.translate.get('INTERNSHIPS.TITLE').subscribe((res: string) => {
+      console.log('Translation for INTERNSHIPS.TITLE:', res);
+      if (res === 'INTERNSHIPS.TITLE') {
         console.error('⚠️ Translation not working! Key returned instead of value.');
         console.error('Possible causes:');
         console.error('1. Translation files not in /i18n/ folder');
