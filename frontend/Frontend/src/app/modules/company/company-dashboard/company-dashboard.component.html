@@ -31,35 +31,36 @@
       </button>
     </div>
   </div>
-<section class="widget" *ngIf="editMode">
-  <div class="widget-header">
-    <h2 class="widget-title">{{ 'COMPANY_DASHBOARD.WIDGETS.APPEARANCE_TITLE' | translate }}</h2>
-  </div>
 
-  <div class="appearance">
-    <div class="row">
-      <span>{{ 'COMPANY_DASHBOARD.APPEARANCE.ACCENT_COLOR' | translate }}</span>
-
-      <mat-button-toggle-group
-        [value]="selectedTheme"
-        (change)="setTheme($event.value)"
-        aria-label="Accent color">
-        <mat-button-toggle *ngFor="let t of themes" [value]="t.key">
-         <span class="swatch" [style.background]="t.accent"></span>
-
-        </mat-button-toggle>
-      </mat-button-toggle-group>
+  <!-- Appearance settings (only in edit mode) -->
+  <section class="widget" *ngIf="editMode">
+    <div class="widget-header">
+      <h2 class="widget-title">{{ 'COMPANY_DASHBOARD.WIDGETS.APPEARANCE_TITLE' | translate }}</h2>
     </div>
 
-    <div class="row">
-      <span>{{ 'COMPANY_DASHBOARD.APPEARANCE.BIG_TITLES' | translate }}</span>
-      <mat-slide-toggle
-        [checked]="prefs.bigTitles"
-        (change)="setBigTitles($event.checked)">
-      </mat-slide-toggle>
+    <div class="appearance">
+      <div class="row">
+        <span>{{ 'COMPANY_DASHBOARD.APPEARANCE.ACCENT_COLOR' | translate }}</span>
+
+        <mat-button-toggle-group
+          [value]="selectedTheme"
+          (change)="setTheme($event.value)"
+          aria-label="Accent color">
+          <mat-button-toggle *ngFor="let t of themes" [value]="t.key">
+            <span class="swatch" [style.background]="t.accent"></span>
+          </mat-button-toggle>
+        </mat-button-toggle-group>
+      </div>
+
+      <div class="row">
+        <span>{{ 'COMPANY_DASHBOARD.APPEARANCE.BIG_TITLES' | translate }}</span>
+        <mat-slide-toggle
+          [checked]="prefs.bigTitles"
+          (change)="setBigTitles($event.checked)">
+        </mat-slide-toggle>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
   <div
     class="widgets-grid"
@@ -75,17 +76,16 @@
         [cdkDragDisabled]="!editMode">
 
         <div class="widget-header" cdkDragHandle>
-  <h2 class="widget-title">{{ w.titleKey | translate }}</h2>
+          <h2 class="widget-title">{{ w.titleKey | translate }}</h2>
 
-  <button
-    mat-icon-button
-    *ngIf="editMode"
-    (click)="removeWidget(w.key)"
-    [attr.aria-label]="'COMMON.REMOVE' | translate">
-    <mat-icon>close</mat-icon>
-  </button>
-</div>
-
+          <button
+            mat-icon-button
+            *ngIf="editMode"
+            (click)="removeWidget(w.key)"
+            [attr.aria-label]="'COMMON.REMOVE' | translate">
+            <mat-icon>close</mat-icon>
+          </button>
+        </div>
 
         <!-- WIDGET: Stats -->
         <ng-container *ngIf="w.key === 'stats'">
@@ -93,7 +93,7 @@
             <div class="stat-card">
               <div class="stat-icon blue"><mat-icon>work</mat-icon></div>
               <div class="stat-body">
-                <div class="stat-value">5</div>
+                <div class="stat-value">{{ totalInternships }}</div>
                 <div class="stat-label">{{ 'COMPANY_DASHBOARD.STATS.TOTAL_INTERNSHIPS' | translate }}</div>
               </div>
             </div>
@@ -124,16 +124,26 @@
           </div>
         </ng-container>
 
-        <!-- WIDGET: Active internships -->
+        <!-- WIDGET: Internships list -->
         <ng-container *ngIf="w.key === 'activeInternships'">
           <div class="panel-header">
-            <a class="panel-link" routerLink="/company/internships">
+            <!-- Toggle: show all vs only active -->
+          <mat-slide-toggle
+  class="only-active-toggle"
+  [checked]="onlyActive"
+  (change)="setOnlyActive($event)">
+  {{ 'COMPANY_DASHBOARD.ONLY_ACTIVE' | translate }}
+</mat-slide-toggle>
+
+
+            <!-- Link disabled for now (route not added yet) -->
+            <a class="panel-link" (click)="$event.preventDefault()">
               {{ 'COMPANY_DASHBOARD.VIEW_ALL_INTERNSHIPS' | translate }}
             </a>
           </div>
 
           <div class="internships-grid">
-            <article class="internship-card" *ngFor="let item of demoInternships">
+            <article class="internship-card" *ngFor="let item of internships">
               <div class="internship-icon"><mat-icon>work_outline</mat-icon></div>
 
               <div class="internship-main">
@@ -161,11 +171,13 @@
                 </button>
               </div>
             </article>
+
+            <div *ngIf="internships.length === 0" class="no-data">
+              <mat-icon>info</mat-icon>
+              <p>{{ 'COMMON.NO_DATA' | translate }}</p>
+            </div>
           </div>
         </ng-container>
-
-        <!-- WIDGET: Theme -->
-       
 
       </section>
     </ng-container>

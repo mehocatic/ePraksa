@@ -7,16 +7,19 @@ import { CompanyLayoutComponent } from './company-layout/company-layout.componen
 import { CompanyDashboardComponent } from './company-dashboard/company-dashboard.component';
 import { DragDropModule } from '@angular/cdk/drag-drop';
 
+
 @NgModule({
   declarations: [
     CompanyLayoutComponent,
-    CompanyDashboardComponent
+    CompanyDashboardComponent,
+    
   ],
   imports: [
     CommonModule,
     SharedModule,
     CompanyRoutingModule,
     DragDropModule
+   
   ]
 })
 export class CompanyModule { }

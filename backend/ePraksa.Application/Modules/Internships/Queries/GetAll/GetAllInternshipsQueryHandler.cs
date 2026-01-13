@@ -4,19 +4,36 @@ using ePraksa.Application.Abstractions;
 using ePraksa.Application.Common;
 using ePraksa.Application.Internships.DTOs;
 
+
 namespace ePraksa.Application.Internships.Queries.GetAll
 {
     public class GetAllInternshipsQueryHandler : IRequestHandler<GetAllInternshipsQuery, PageResult<InternshipDto>>
     {
         private readonly IAppDbContext _context;
+       
+        private readonly IAppCurrentUser _currentUser;
 
-        public GetAllInternshipsQueryHandler(IAppDbContext context)
+        public GetAllInternshipsQueryHandler(IAppDbContext context, IAppCurrentUser currentUser)
         {
             _context = context;
+            _currentUser = currentUser;
         }
+
 
         public async Task<PageResult<InternshipDto>> Handle(GetAllInternshipsQuery request, CancellationToken cancellationToken)
         {
+            if (_currentUser.IsCompany && !_currentUser.IsAdmin)
+            {
+                var userId = _currentUser.UserId ?? throw new UnauthorizedAccessException();
+
+                var companyId = await _context.CompanyProfiles
+                    .Where(c => c.UserId == userId)
+                    .Select(c => c.Id)
+                    .SingleAsync(cancellationToken);
+
+                request.CompanyId = companyId;
+            }
+
             var query = _context.Internships
                 .Include(x => x.Company)
                 .AsNoTracking()

@@ -1,7 +1,11 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, inject } from '@angular/core';
 import { CdkDragDrop, moveItemInArray } from '@angular/cdk/drag-drop';
+import { MatSlideToggleChange } from '@angular/material/slide-toggle';
 
-type WidgetKey = 'stats' | 'activeInternships' ;
+import { InternshipsApiService } from '../../../api-services/internships/internships-api.service';
+import { GetAllInternshipsQuery } from '../../../api-services/internships/internships-api.model';
+
+type WidgetKey = 'stats' | 'activeInternships';
 
 type Widget = {
   key: WidgetKey;
@@ -12,7 +16,6 @@ type DashboardPrefs = {
   accent: string;
   bigTitles: boolean;
 };
-
 
 type DashThemeKey = 'sand' | 'blue' | 'green' | 'purple' | 'red';
 
@@ -27,50 +30,88 @@ const LS_THEME_KEY = 'company.dashboard.theme.v1';
   styleUrls: ['./company-dashboard.component.scss'],
 })
 export class CompanyDashboardComponent implements OnInit {
+  private internshipsApi = inject(InternshipsApiService);
+
   editMode = false;
 
-  demoInternships = [
-    { title: 'Backend Developer Intern', location: 'Mostar', applications: 0 },
-    { title: 'Backend Developer Intern', location: 'Sarajevo', applications: 0 },
-    { title: 'Software Test Intern', location: 'Remote', applications: 0 },
-    { title: 'Frontend Developer Intern', location: 'Mostar', applications: 0 },
-  ];
+  // Toggle state (false = show all, true = only active)
+  onlyActive = false;
 
+  // Data for the cards in the dashboard list (same shape as your demo)
+  internships: { title: string; location: string; applications: number }[] = [];
+
+  // Widgets config
   allWidgets: Widget[] = [
     { key: 'stats', titleKey: 'COMPANY_DASHBOARD.WIDGETS.STATS_TITLE' },
-    { key: 'activeInternships', titleKey: 'COMPANY_DASHBOARD.WIDGETS.ACTIVE_INTERNSHIPS_TITLE' }
-    
+    { key: 'activeInternships', titleKey: 'COMPANY_DASHBOARD.WIDGETS.ACTIVE_INTERNSHIPS_TITLE' },
   ];
 
-widgets: Widget[] = [
-  { key: 'stats', titleKey: 'COMPANY_DASHBOARD.WIDGETS.STATS_TITLE' },
-  { key: 'activeInternships', titleKey: 'COMPANY_DASHBOARD.WIDGETS.ACTIVE_INTERNSHIPS_TITLE' },
- 
-];
+  widgets: Widget[] = [
+    { key: 'stats', titleKey: 'COMPANY_DASHBOARD.WIDGETS.STATS_TITLE' },
+    { key: 'activeInternships', titleKey: 'COMPANY_DASHBOARD.WIDGETS.ACTIVE_INTERNSHIPS_TITLE' },
+  ];
 
-
+  // Preferences
   prefs: DashboardPrefs = {
     accent: '#f5d28a',
     bigTitles: true,
   };
 
-themes: { key: DashThemeKey; accent: string; surface: string }[] = [
-  { key: 'sand',   accent: '#f5d28a', surface: 'rgba(255,255,255,0.04)' },
-  { key: 'blue',   accent: '#4f8cff', surface: 'rgba(79,140,255,0.10)' },
-  { key: 'green',  accent: '#45d08a', surface: 'rgba(69,208,138,0.10)' },
-  { key: 'purple', accent: '#a78bfa', surface: 'rgba(167,139,250,0.10)' },
-  { key: 'red',    accent: '#fb7185', surface: 'rgba(251,113,133,0.10)' }
-];
+  themes: { key: DashThemeKey; accent: string; surface: string }[] = [
+    { key: 'sand', accent: '#f5d28a', surface: 'rgba(255,255,255,0.04)' },
+    { key: 'blue', accent: '#4f8cff', surface: 'rgba(79,140,255,0.10)' },
+    { key: 'green', accent: '#45d08a', surface: 'rgba(69,208,138,0.10)' },
+    { key: 'purple', accent: '#a78bfa', surface: 'rgba(167,139,250,0.10)' },
+    { key: 'red', accent: '#fb7185', surface: 'rgba(251,113,133,0.10)' },
+  ];
 
   selectedTheme: DashThemeKey = 'sand';
+totalInternships = 0;
 
   ngOnInit(): void {
-   
     this.loadState();
     this.loadTheme();
     this.applyPrefs();
+
+    this.loadInternships();
   }
 
+  // ---- Data loading (from DB via API) ----
+  private loadInternships(): void {
+    const req = new GetAllInternshipsQuery();
+    req.paging.page = 1;
+    req.paging.pageSize = 6;
+    req.onlyActive = this.onlyActive;
+
+    
+    // IMPORTANT: do NOT set req.companyId here.
+    // Backend will set CompanyId automatically based on logged-in company user.
+    this.internshipsApi.list(req).subscribe({
+      next: (res) => {
+        const items = (res?.items ?? []);
+          this.totalInternships = res?.totalItems ?? items.length; 
+
+        // Map InternshipDto -> your dashboard card model
+        this.internships = items.map(x => ({
+          title: x.name,
+          location: x.location ?? '',
+          applications: 0, // keep 0 until you add ApplicationsCount to DTO
+
+          
+        }));
+      },
+      error: () => {
+        this.internships = [];
+      },
+    });
+  }
+
+  setOnlyActive(event: MatSlideToggleChange): void {
+    this.onlyActive = event.checked;
+    this.loadInternships();
+  }
+
+  // ---- Layout editing ----
   toggleEditMode(): void {
     this.editMode = !this.editMode;
     if (!this.editMode) this.saveState();
@@ -107,50 +148,49 @@ themes: { key: DashThemeKey; accent: string; surface: string }[] = [
       { key: 'activeInternships', titleKey: 'COMPANY_DASHBOARD.WIDGETS.ACTIVE_INTERNSHIPS_TITLE' },
     ];
 
-   
     this.prefs = { accent: '#f5d28a', bigTitles: true };
     this.setTheme('sand');
 
     this.applyPrefs();
     this.saveState();
+
+    // reload data too (optional)
+    this.loadInternships();
   }
 
+  // ---- Appearance ----
   setBigTitles(value: boolean): void {
     this.prefs.bigTitles = value;
     this.applyPrefs();
     this.saveState();
   }
 
-setTheme(key: DashThemeKey): void {
-  this.selectedTheme = key;
+  setTheme(key: DashThemeKey): void {
+    this.selectedTheme = key;
 
-  const theme = this.themes.find(t => t.key === key);
-  if (!theme) return;
+    const theme = this.themes.find(t => t.key === key);
+    if (!theme) return;
 
- 
-  this.prefs.accent = theme.accent;
+    this.prefs.accent = theme.accent;
 
-  
-  document.documentElement.style.setProperty('--dash-accent', theme.accent);   // [web:143]
-  document.documentElement.style.setProperty('--dash-surface', theme.surface); // [web:143]
+    document.documentElement.style.setProperty('--dash-accent', theme.accent);
+    document.documentElement.style.setProperty('--dash-surface', theme.surface);
 
-  localStorage.setItem(LS_THEME_KEY, key);
-  this.saveState();
-}
-
+    localStorage.setItem(LS_THEME_KEY, key);
+    this.saveState();
+  }
 
   private loadTheme(): void {
     const saved = localStorage.getItem(LS_THEME_KEY) as DashThemeKey | null;
     const key = saved && this.themes.some(t => t.key === saved) ? saved : 'sand';
     this.selectedTheme = key;
 
-  const theme = this.themes.find(t => t.key === key);
-if (theme) {
-  this.prefs.accent = theme.accent;
-  document.documentElement.style.setProperty('--dash-accent', theme.accent);
-  document.documentElement.style.setProperty('--dash-surface', theme.surface);
-}
-
+    const theme = this.themes.find(t => t.key === key);
+    if (theme) {
+      this.prefs.accent = theme.accent;
+      document.documentElement.style.setProperty('--dash-accent', theme.accent);
+      document.documentElement.style.setProperty('--dash-surface', theme.surface);
+    }
   }
 
   private applyPrefs(): void {
@@ -159,6 +199,7 @@ if (theme) {
     root.style.setProperty('--dash-title-size', this.prefs.bigTitles ? '28px' : '22px');
   }
 
+  // ---- Persistence ----
   private saveState(): void {
     localStorage.setItem(LS_WIDGETS_KEY, JSON.stringify(this.widgets.map(w => w.key)));
     localStorage.setItem(LS_PREFS_KEY, JSON.stringify(this.prefs));

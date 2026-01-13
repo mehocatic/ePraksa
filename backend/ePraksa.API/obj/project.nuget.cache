@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "9aCxI2T94b0=",
+  "dgSpecHash": "+1G62vH33KE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.API\\ePraksa.API.csproj",
+  "projectFilePath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\ePraksa.API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Aisa Redzic\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\Aisa Redzic\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

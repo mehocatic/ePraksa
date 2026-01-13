@@ -1,13 +1,81 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\",
+  "WorkspaceRootPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.infrastructure\\database\\seeders\\dynamicdataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.infrastructure\\common\\epraksaexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|solutionrelative:epraksa.infrastructure\\common\\epraksaexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.application\\modules\\internships\\queries\\getall\\getallinternshipsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\internships\\queries\\getall\\getallinternshipsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.infrastructure\\database\\seeders\\dynamicdataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|solutionrelative:epraksa.infrastructure\\database\\seeders\\dynamicdataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\epraksav2\\epraksa\\backend\\epraksa.application\\modules\\favoriteinternships\\commands\\create\\createfavoriteinternshipcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.infrastructure\\common\\appcurrentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|solutionrelative:epraksa.infrastructure\\common\\appcurrentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.application\\abstractions\\iappcurrentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\abstractions\\iappcurrentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|solutionrelative:epraksa.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\obj\\Debug\\net8.0\\ePraksa.Infrastructure.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ePraksa.Infrastructure\\obj\\Debug\\net8.0\\ePraksa.Infrastructure.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\obj\\Debug\\net8.0\\ePraksa.Infrastructure.GlobalUsings.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ePraksa.Infrastructure\\obj\\Debug\\net8.0\\ePraksa.Infrastructure.GlobalUsings.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.infrastructure\\epraksa.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|solutionrelative:epraksa.infrastructure\\epraksa.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|solutionrelative:epraksa.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.application\\abstractions\\iappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\abstractions\\iappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.infrastructure\\common\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|solutionrelative:epraksa.infrastructure\\common\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.application\\abstractions\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\abstractions\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.domain\\entities\\internships\\internship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|solutionrelative:epraksa.domain\\entities\\internships\\internship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.application\\modules\\internships\\queries\\getall\\getallinternshipsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\internships\\queries\\getall\\getallinternshipsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.domain\\entities\\internships\\companyprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|solutionrelative:epraksa.domain\\entities\\internships\\companyprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.domain\\entities\\identity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|solutionrelative:epraksa.domain\\entities\\identity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.api\\controllers\\internshipcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|solutionrelative:epraksa.api\\controllers\\internshipcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.application\\modules\\favoriteinternships\\commands\\create\\createfavoriteinternshipcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\favoriteinternships\\commands\\create\\createfavoriteinternshipcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -23,28 +91,248 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "ePraksaExceptionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\Common\\ePraksaExceptionHandler.cs",
+              "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Common\\ePraksaExceptionHandler.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\Common\\ePraksaExceptionHandler.cs",
+              "RelativeToolTip": "ePraksa.Infrastructure\\Common\\ePraksaExceptionHandler.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAmwEIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T22:03:59.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "ePraksa.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "ePraksa.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T21:07:52.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ePraksa.Infrastructure.AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\obj\\Debug\\net8.0\\ePraksa.Infrastructure.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "ePraksa.Infrastructure\\obj\\Debug\\net8.0\\ePraksa.Infrastructure.AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\obj\\Debug\\net8.0\\ePraksa.Infrastructure.AssemblyInfo.cs",
+              "RelativeToolTip": "ePraksa.Infrastructure\\obj\\Debug\\net8.0\\ePraksa.Infrastructure.AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T21:04:16.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetAllInternshipsQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Modules\\Internships\\Queries\\GetAll\\GetAllInternshipsQueryHandler.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Internships\\Queries\\GetAll\\GetAllInternshipsQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Modules\\Internships\\Queries\\GetAll\\GetAllInternshipsQueryHandler.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Internships\\Queries\\GetAll\\GetAllInternshipsQueryHandler.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAkwFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:45:20.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IAppCurrentUser.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Abstractions\\IAppCurrentUser.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Abstractions\\IAppCurrentUser.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Abstractions\\IAppCurrentUser.cs",
+              "RelativeToolTip": "ePraksa.Application\\Abstractions\\IAppCurrentUser.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:51:15.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppCurrentUser.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\Common\\AppCurrentUser.cs",
+              "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Common\\AppCurrentUser.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\Common\\AppCurrentUser.cs",
+              "RelativeToolTip": "ePraksa.Infrastructure\\Common\\AppCurrentUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:59:40.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "DynamicDataSeeder.cs",
-              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Infrastructure\\Database\\Seeders\\DynamicDataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\Database\\Seeders\\DynamicDataSeeder.cs",
               "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Database\\Seeders\\DynamicDataSeeder.cs",
-              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Infrastructure\\Database\\Seeders\\DynamicDataSeeder.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\Database\\Seeders\\DynamicDataSeeder.cs",
               "RelativeToolTip": "ePraksa.Infrastructure\\Database\\Seeders\\DynamicDataSeeder.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAYwCEAAABCAAAAAAAAAA==",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwDsAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-11T18:07:07.549Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
+              "Title": "ePraksa.Infrastructure.GlobalUsings.g.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\obj\\Debug\\net8.0\\ePraksa.Infrastructure.GlobalUsings.g.cs",
+              "RelativeDocumentMoniker": "ePraksa.Infrastructure\\obj\\Debug\\net8.0\\ePraksa.Infrastructure.GlobalUsings.g.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\obj\\Debug\\net8.0\\ePraksa.Infrastructure.GlobalUsings.g.cs",
+              "RelativeToolTip": "ePraksa.Infrastructure\\obj\\Debug\\net8.0\\ePraksa.Infrastructure.GlobalUsings.g.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T21:04:14.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ePraksa.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
+              "RelativeToolTip": "ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-12T21:06:14.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\Program.cs",
+              "RelativeDocumentMoniker": "ePraksa.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\Program.cs",
+              "RelativeToolTip": "ePraksa.API\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAkwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T21:04:26.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\Common\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Common\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\Common\\JwtTokenService.cs",
+              "RelativeToolTip": "ePraksa.Infrastructure\\Common\\JwtTokenService.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAQwF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:56:41.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IJwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Abstractions\\IJwtTokenService.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Abstractions\\IJwtTokenService.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Abstractions\\IJwtTokenService.cs",
+              "RelativeToolTip": "ePraksa.Application\\Abstractions\\IJwtTokenService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:56:26.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Abstractions\\IAppDbContext.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Abstractions\\IAppDbContext.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Abstractions\\IAppDbContext.cs",
+              "RelativeToolTip": "ePraksa.Application\\Abstractions\\IAppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:42:11.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Internship.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Internships\\Internship.cs",
+              "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Internships\\Internship.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Internships\\Internship.cs",
+              "RelativeToolTip": "ePraksa.Domain\\Entities\\Internships\\Internship.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:40:12.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GetAllInternshipsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Modules\\Internships\\Queries\\GetAll\\GetAllInternshipsQuery.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Internships\\Queries\\GetAll\\GetAllInternshipsQuery.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Modules\\Internships\\Queries\\GetAll\\GetAllInternshipsQuery.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Internships\\Queries\\GetAll\\GetAllInternshipsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:40:05.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CompanyProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Internships\\CompanyProfile.cs",
+              "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Internships\\CompanyProfile.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Internships\\CompanyProfile.cs",
+              "RelativeToolTip": "ePraksa.Domain\\Entities\\Internships\\CompanyProfile.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:38:42.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Identity\\User.cs",
+              "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Identity\\User.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Identity\\User.cs",
+              "RelativeToolTip": "ePraksa.Domain\\Entities\\Identity\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:38:28.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InternshipController.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\Controllers\\InternshipController.cs",
+              "RelativeDocumentMoniker": "ePraksa.API\\Controllers\\InternshipController.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\Controllers\\InternshipController.cs",
+              "RelativeToolTip": "ePraksa.API\\Controllers\\InternshipController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAYwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:23:28.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "CreateFavoriteInternshipCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\FavoriteInternships\\Commands\\Create\\CreateFavoriteInternshipCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Modules\\FavoriteInternships\\Commands\\Create\\CreateFavoriteInternshipCommandHandler.cs",
               "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\FavoriteInternships\\Commands\\Create\\CreateFavoriteInternshipCommandHandler.cs",
-              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Application\\Modules\\FavoriteInternships\\Commands\\Create\\CreateFavoriteInternshipCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Modules\\FavoriteInternships\\Commands\\Create\\CreateFavoriteInternshipCommandHandler.cs",
               "RelativeToolTip": "ePraksa.Application\\Modules\\FavoriteInternships\\Commands\\Create\\CreateFavoriteInternshipCommandHandler.cs",
               "ViewState": "AgIAACYAAAAAAAAAAAAgwD4AAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-10T11:04:11.9Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-10T11:04:11.9Z"
             }
           ]
         }

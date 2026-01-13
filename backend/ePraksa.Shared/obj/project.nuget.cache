@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "NuZjpUNi660=",
+  "dgSpecHash": "zO1wTM0xMhw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Aisa Redzic\\Desktop\\epraksav2\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj",
+  "projectFilePath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Aisa Redzic\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.9\\microsoft.extensions.configuration.abstractions.9.0.9.nupkg.sha512",
     "C:\\Users\\Aisa Redzic\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512",
