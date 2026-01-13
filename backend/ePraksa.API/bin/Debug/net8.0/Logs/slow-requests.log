@@ -85,3 +85,8 @@
 2026-01-13 00:01:34Z | /api/auth/login | 983 ms
 2026-01-13 00:02:06Z | /api/auth/login | 474 ms
 2026-01-13 00:02:07Z | /api/Internships | 831 ms
+2026-01-13 18:47:46Z | /api/auth/login | 506 ms
+2026-01-13 18:48:23Z | /api/auth/login | 406 ms
+2026-01-13 18:49:15Z | /api/StudentProfiles/current/cv | 1915 ms
+2026-01-13 18:50:08Z | /api/auth/login | 743 ms
+2026-01-13 18:50:47Z | /api/StudentProfiles/current/cv | 543 ms

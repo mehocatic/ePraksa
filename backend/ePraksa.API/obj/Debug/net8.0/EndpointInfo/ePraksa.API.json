@@ -132,6 +132,18 @@
         }
       }
     },
+    "/api/Cities": {
+      "get": {
+        "tags": [
+          "Cities"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/CompanyProfiles": {
       "get": {
         "tags": [
@@ -614,6 +626,35 @@
         }
       }
     },
+    "/api/StudentProfiles/current": {
+      "get": {
+        "tags": [
+          "StudentProfiles"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudentProfileDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudentProfileDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudentProfileDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/StudentProfiles/{id}": {
       "get": {
         "tags": [
@@ -724,6 +765,65 @@
               "format": "int32"
             }
           }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/StudentProfiles/current/cv": {
+      "post": {
+        "tags": [
+          "StudentProfiles"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "File": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "File": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudentProfileDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudentProfileDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudentProfileDto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "StudentProfiles"
         ],
         "responses": {
           "200": {
@@ -1423,6 +1523,22 @@
             "type": "integer",
             "format": "int32",
             "nullable": true
+          },
+          "technologies": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          },
+          "cvFilePath": {
+            "type": "string",
+            "nullable": true
+          },
+          "cvUploadDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -1541,6 +1657,10 @@
           "cityId": {
             "type": "integer",
             "format": "int32",
+            "nullable": true
+          },
+          "technologies": {
+            "type": "string",
             "nullable": true
           }
         },

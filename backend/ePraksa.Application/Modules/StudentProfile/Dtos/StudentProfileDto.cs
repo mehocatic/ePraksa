@@ -9,4 +9,7 @@ public sealed class StudentProfileDto
     public DateTime? BirthDate { get; set; }
     public string? Faculty { get; set; }
     public int? CityId { get; set; }
+    public List<string> Technologies { get; set; } = new();
+    public string? CvFilePath { get; set; }
+    public DateTime? CvUploadDate { get; set; }
 }

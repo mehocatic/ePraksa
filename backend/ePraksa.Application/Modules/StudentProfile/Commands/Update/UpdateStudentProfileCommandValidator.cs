@@ -14,5 +14,8 @@ public sealed class UpdateStudentProfileCommandValidator : AbstractValidator<Upd
 
         RuleFor(x => x.LastName)
             .NotEmpty().WithMessage("Last name is required.");
+
+        RuleFor(x => x.Technologies)
+            .MaximumLength(500).WithMessage("Technologies list is too long.");
     }
 }
