@@ -1,0 +1,57 @@
+<div class="company-internships">
+  <div class="topbar">
+    <div class="title">
+      <h1>{{ 'COMPANY_INTERNSHIPS.TITLE' | translate }}</h1>
+      <p>{{ 'COMPANY_INTERNSHIPS.SUBTITLE' | translate }}</p>
+    </div>
+
+    <div class="actions">
+      <button
+        mat-raised-button
+        color="primary"
+        class="create-btn"
+        (click)="onCreateClick()">
+        <mat-icon>add</mat-icon>
+        {{ 'COMPANY_INTERNSHIPS.CREATE_NEW' | translate }}
+      </button>
+    </div>
+  </div>
+  
+
+  <div class="filters">
+    <mat-slide-toggle
+      [checked]="onlyActive"
+      (change)="setOnlyActive($event)">
+      {{ 'COMPANY_INTERNSHIPS.ONLY_ACTIVE' | translate }}
+    </mat-slide-toggle>
+  </div>
+
+  <div class="grid">
+    <article class="card" *ngFor="let item of internships">
+      <div class="icon"><mat-icon>work_outline</mat-icon></div>
+
+      <div class="main">
+        <div class="name">{{ item.title }}</div>
+        
+       <div class="meta">
+          <mat-icon>location_on</mat-icon>
+          <span>{{ item.location }}</span>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button mat-icon-button [attr.aria-label]="'COMMON.EDIT' | translate">
+          <mat-icon>edit</mat-icon>
+        </button>
+       <button mat-icon-button (click)="onViewClick(item.id)">
+          <mat-icon>visibility</mat-icon>
+        </button>
+      </div>
+    </article>
+
+    <div *ngIf="internships.length === 0" class="no-data">
+      <mat-icon>info</mat-icon>
+      <p>{{ 'COMMON.NO_DATA' | translate }}</p>
+    </div>
+  </div>
+</div>

@@ -1951,3 +1951,220 @@ startxref
 </html>
 
 
+[][2026-01-13 23:03:38 INF] ePraksa API started successfully.
+[][2026-01-13 23:03:39 INF] Now listening on: https://localhost:7260
+[][2026-01-13 23:03:39 INF] Now listening on: http://localhost:5177
+[][2026-01-13 23:03:39 INF] Application started. Press Ctrl+C to shut down.
+[][2026-01-13 23:03:39 INF] Hosting environment: Development
+[][2026-01-13 23:03:39 INF] Content root path: C:\Users\Aisa Redzic\Desktop\1.11.2026\ePraksa\backend\ePraksa.API
+[][2026-01-13 23:04:02 WRN] [SLOW REQUEST] /api/auth/login took 788 ms
+[][2026-01-13 23:04:02 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 788 ms
+  Request Body: {
+  "email": "admin@epraksa.local",
+  "password": "Admin123!",
+  "fingerprint": "string"
+}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoidHJ1ZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODM0MTg0MSwianRpIjoiNGNjMTRhZDAyNDhlNGNhY2E0ODQ3NmU2NmMwNmU5ZWIiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgzNDE4NDEsImV4cCI6MTc2ODM0MzA0MSwiaXNzIjoiZVByYWtzYS5BcGkifQ.v_YXP22bQpkYzaHZ8Yik_T_F64BQc3PCS6ezY5fV8L4","refreshToken":"9Pn3ZpL19ec4dYWyQYKARuYPneplnwFgDM6yUpqGb8BorM47cxb8QZHm0f5vd4dlr95eVpGTMDOpzdCmBWcbcg","expiresAtUtc":"2026-01-27T22:04:01.8019358Z"}
+
+[][2026-01-13 23:09:38 WRN] [SLOW REQUEST] /api/auth/login took 967 ms
+[][2026-01-13 23:09:38 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 967 ms
+  Request Body: {"email":"testcompany@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdGNvbXBhbnlAZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoiZmFsc2UiLCJpc19jb21wYW55IjoidHJ1ZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODM0MjE3OCwianRpIjoiYmFjZDZlZjA0NWY2NDZkOThkNTQ5MDJjZGRmMWJkNjciLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgzNDIxNzgsImV4cCI6MTc2ODM0MzM3OCwiaXNzIjoiZVByYWtzYS5BcGkifQ.3WVpGQIfLd-5OJQAHz9KuZ6daiSWxGNyBslZERd6h7I","refreshToken":"2AgvxVhxII83RxgLEe_hj20bmKiqEQc9B605e2UPndD-D2UI_W82PCGgZKbyQcnhQymCYyHXSR6lzcNoS1jFbA","expiresAtUtc":"2026-01-27T22:09:38.8261344Z"}
+
+[][2026-01-13 23:09:39 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-13 23:09:39 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-13 23:09:39 WRN] [SLOW REQUEST] /api/Internships took 694 ms
+[][2026-01-13 23:09:39 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 694 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-13 23:20:26 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 339 ms
+  Request Body: {"email":"testcompany@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdGNvbXBhbnlAZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoiZmFsc2UiLCJpc19jb21wYW55IjoidHJ1ZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODM0MjgyNiwianRpIjoiYTQ1OGFmNTZhNzZkNGQyNDk2NTU2M2ZhMWFhNWI2YWQiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgzNDI4MjYsImV4cCI6MTc2ODM0NDAyNiwiaXNzIjoiZVByYWtzYS5BcGkifQ.JXl2SX2JgPNNZ8bEjpQZIRNPRb0UMJaznec2_LqLMJg","refreshToken":"v7tVrT11JDHSl572ODiX_3ceAYdwye6ZO5H5LIMc9wMblDMC0HxFJWQ4p37R-zZtLi6hVTMjEQkx39ozzZqxyA","expiresAtUtc":"2026-01-27T22:20:26.3949667Z"}
+
+[][2026-01-13 23:20:26 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 132 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-13 23:20:33 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 124 ms
+  Request Body: {"email":"testcompany@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdGNvbXBhbnlAZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoiZmFsc2UiLCJpc19jb21wYW55IjoidHJ1ZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODM0MjgzMywianRpIjoiZWJjNzE4MGEyNzMxNGY4MDk0ZGE0YWVmOWJjOGZlZDQiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgzNDI4MzMsImV4cCI6MTc2ODM0NDAzMywiaXNzIjoiZVByYWtzYS5BcGkifQ.-jXq6H-s554M03nIgbZ85c8UCFPAw4QTK3XV8DAcv5o","refreshToken":"sefwJUdy1hRrsESOeP68BKSLpIR2f7YYf0G-2R0Dgi5FV_34oHXBAjwK-Uk3yt45fQ71wl6OQ95B2lT25vNnRQ","expiresAtUtc":"2026-01-27T22:20:33.5050442Z"}
+
+[][2026-01-13 23:20:33 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 57 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-13 23:27:57 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 147 ms
+  Request Body: {"email":"testcompany@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdGNvbXBhbnlAZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoiZmFsc2UiLCJpc19jb21wYW55IjoidHJ1ZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODM0MzI3NywianRpIjoiNmE4YTU2NTBiMGFmNDUyYmE4NGVjZjMxYzk3OTc5YmEiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgzNDMyNzcsImV4cCI6MTc2ODM0NDQ3NywiaXNzIjoiZVByYWtzYS5BcGkifQ.rRvfi7vhg1QZNRiYOea_gmbX8JzELMEw38njjON-Na4","refreshToken":"BqiynuxNE9ZkzM3iNBPZK5mSRgu_WegK4Xhi10A4tPGw017A2Rwf4aYIKjOIMloMvzD5thkQSzq7RuHIPsenXA","expiresAtUtc":"2026-01-27T22:27:57.6508206Z"}
+
+[][2026-01-13 23:27:57 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 57 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-13 23:34:48 WRN] [SLOW REQUEST] /api/auth/login took 514 ms
+[][2026-01-13 23:34:48 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 514 ms
+  Request Body: {"email":"testcompany@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdGNvbXBhbnlAZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoiZmFsc2UiLCJpc19jb21wYW55IjoidHJ1ZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODM0MzY4OCwianRpIjoiMjA2YWE0Y2MxZDQ5NGJkN2JlYjhkZDc3ZGMzOGI4MDEiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgzNDM2ODgsImV4cCI6MTc2ODM0NDg4OCwiaXNzIjoiZVByYWtzYS5BcGkifQ.pi9bzzouh4xAljjWbN_dxXC6UsUOhQUkiL9SISltgjw","refreshToken":"dZfO_sTOkOTWO5XRWlZGOL45-0CeYga0v-INWlZueezgmngN9w5EtdgwCCsp0A-_oKlqqe-z4zUGdhPR0ZQtRg","expiresAtUtc":"2026-01-27T22:34:48.5841063Z"}
+
+[][2026-01-13 23:34:48 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 145 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-13 23:43:54 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 210 ms
+  Request Body: {"email":"testcompany@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdGNvbXBhbnlAZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoiZmFsc2UiLCJpc19jb21wYW55IjoidHJ1ZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODM0NDIzNCwianRpIjoiMjY1ODFmZjkyYjdiNDFiODlmZDcxOTRlNmMzNDU3YzEiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgzNDQyMzQsImV4cCI6MTc2ODM0NTQzNCwiaXNzIjoiZVByYWtzYS5BcGkifQ.0zpwGM6f-CQqXzDKdOCAfRiD2mlUfNlcAPl5EoWZ_Oc","refreshToken":"SQNRL4gkEoe-tfU-suJB6oovqKDcRq73utcMzUhOxrZggK4LGaj0p3y8pd80BCtdoNXlyV1phodi4oFCKMB-HA","expiresAtUtc":"2026-01-27T22:43:54.0390785Z"}
+
+[][2026-01-13 23:43:54 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 72 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-13 23:46:10 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 113 ms
+  Request Body: {"email":"testcompany@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdGNvbXBhbnlAZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoiZmFsc2UiLCJpc19jb21wYW55IjoidHJ1ZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODM0NDM3MCwianRpIjoiYmIyMmZiNDlhMDY1NGFjYTg3NWU5NzRhMjc5Njk5NTIiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgzNDQzNzAsImV4cCI6MTc2ODM0NTU3MCwiaXNzIjoiZVByYWtzYS5BcGkifQ.jHWRqjWFcxPclAiQ9OXGo0U0Ddgnfm3JgqZ7etECaNM","refreshToken":"GXW8c5cvtz17JUOxAqKWOzKASj4bMPIhnohP22OBHvkv8Yigk2kUbkgb4bpTHS13s1GhBOqPNDANh2BzbQgbFA","expiresAtUtc":"2026-01-27T22:46:10.9708876Z"}
+
+[][2026-01-13 23:46:11 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 50 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-13 23:46:23 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 80 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-13 23:53:30 WRN] [SLOW REQUEST] /api/auth/login took 614 ms
+[][2026-01-13 23:53:30 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 614 ms
+  Request Body: {"email":"testcompany@epraksa.local","password":"Company123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxMDAzIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdGNvbXBhbnlAZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoiZmFsc2UiLCJpc19jb21wYW55IjoidHJ1ZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODM0NDgwOSwianRpIjoiNDY0Y2ZhNDhiODFlNDNjNjhiNjAyNTNmNWVmMTFjYmYiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3NjgzNDQ4MDksImV4cCI6MTc2ODM0NjAwOSwiaXNzIjoiZVByYWtzYS5BcGkifQ.ZONLxS3CsJaWism-cgoH4UodAXfc7oPDV5LRYrAW44c","refreshToken":"SXvtfdxqjVYiVFE6i9e9nkLQUOD6PluROS8V1ZQnnBx_ykT9QLiDBZF1xN7Ua-wvLldSLkwC79DsQRgfQuon3Q","expiresAtUtc":"2026-01-27T22:53:29.939824Z"}
+
+[][2026-01-13 23:53:30 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 173 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-13 23:53:31 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 99 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":12,"currentPage":1}
+
+[][2026-01-13 23:53:34 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-13 23:53:34 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-13 23:53:34 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 119 ms
+  Response Body: {"totalItems":2,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":12,"currentPage":1}
+
+[][2026-01-13 23:53:35 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 38 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":12,"currentPage":1}
+
+[][2026-01-13 23:54:11 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 78 ms
+  Response Body: {"totalItems":2,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":12,"currentPage":1}
+
+[][2026-01-13 23:54:12 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 47 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":12,"currentPage":1}
+
+[][2026-01-13 23:54:14 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 40 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-13 23:54:17 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 51 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":12,"currentPage":1}
+
+[][2026-01-13 23:54:23 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 65 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-13 23:54:25 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 49 ms
+  Response Body: {"totalItems":3,"items":[{"id":1003,"name":"Frontend Junior","description":"Angular ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:48:09.3548735","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1004,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Sarajevo","datePosted":"2026-01-12T22:50:29.7651419","dateEnd":"2026-04-12T21:52:57.195","isActive":true,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]},{"id":1005,"name":"Backend Junior","description":"C# , .NET Core ","durationMonths":2,"location":"Mostar","datePosted":"2026-01-12T22:51:07.4779388","dateEnd":"2026-04-12T21:52:57.195","isActive":false,"companyId":2,"companyName":"Test Company","technologyNames":["Test"]}],"totalPages":1,"pageSize":12,"currentPage":1}
+

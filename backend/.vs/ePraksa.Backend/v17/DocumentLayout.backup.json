@@ -1,74 +1,58 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\",
+  "WorkspaceRootPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.api\\controllers\\citiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|solutionrelative:epraksa.api\\controllers\\citiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.application\\modules\\internships\\commands\\create\\createinternshipcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\internships\\commands\\create\\createinternshipcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.application\\modules\\cities\\queries\\getall\\getallcitiesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\cities\\queries\\getall\\getallcitiesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.application\\modules\\internships\\commands\\create\\createinternshipcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\internships\\commands\\create\\createinternshipcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.application\\modules\\cities\\queries\\getall\\getallcitiesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.application\\epraksa.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\epraksa.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.infrastructure\\common\\epraksaexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D66E507-3657-40DB-BF88-D246F14ACA25}|ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj|solutionrelative:epraksa.infrastructure\\common\\epraksaexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.application\\common\\behaviors\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\common\\behaviors\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.api\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|solutionrelative:epraksa.api\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.api\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|solutionrelative:epraksa.api\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|solutionrelative:epraksa.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.application\\modules\\internships\\commands\\create\\createinternshipcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\internships\\commands\\create\\createinternshipcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.domain\\entities\\internships\\internship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|solutionrelative:epraksa.domain\\entities\\internships\\internship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.domain\\entities\\internships\\companyprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|solutionrelative:epraksa.domain\\entities\\internships\\companyprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\aisa redzic\\desktop\\1.11.2026\\epraksa\\backend\\epraksa.application\\modules\\cities\\queries\\getall\\getallcitiesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\cities\\queries\\getall\\getallcitiesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\queries\\getall\\getallstudentprofilesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\queries\\getall\\getallstudentprofilesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\queries\\getbyid\\getstudentprofilebyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\queries\\getbyid\\getstudentprofilebyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\uploadcv\\uploadstudentcvcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\uploadcv\\uploadstudentcvcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\uploadcv\\uploadstudentcvcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\uploadcv\\uploadstudentcvcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\uploadcv\\uploadstudentcvcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\uploadcv\\uploadstudentcvcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.api\\controllers\\studentprofilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1F8EDA9-8DE6-4273-AE6F-050AD5E1205F}|ePraksa.API\\ePraksa.API.csproj|solutionrelative:epraksa.api\\controllers\\studentprofilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\queries\\getcurrent\\getcurrentstudentprofilequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\queries\\getcurrent\\getcurrentstudentprofilequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\queries\\getcurrent\\getcurrentstudentprofilequeryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\queries\\getcurrent\\getcurrentstudentprofilequeryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.application\\modules\\cities\\dtos\\citydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\cities\\dtos\\citydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\update\\updatestudentprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\update\\updatestudentprofilecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\update\\updatestudentprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\update\\updatestudentprofilecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\commands\\update\\updatestudentprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\commands\\update\\updatestudentprofilecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.application\\modules\\studentprofile\\dtos\\studentprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EADBF014-BCDB-4D43-9E49-02DB418F4834}|ePraksa.Application\\ePraksa.Application.csproj|solutionrelative:epraksa.application\\modules\\studentprofile\\dtos\\studentprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|c:\\users\\meho\\onedrive - faculty of information technologies\\desktop\\epraksa_cv_upload\\epraksa\\backend\\epraksa.domain\\entities\\students\\studentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38B39B3A-A209-4CBA-A139-76C6E4057A69}|ePraksa.Domain\\ePraksa.Domain.csproj|solutionrelative:epraksa.domain\\entities\\students\\studentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -78,236 +62,174 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 4,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetAllCitiesQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Modules\\Cities\\Queries\\GetAll\\GetAllCitiesQuery.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Cities\\Queries\\GetAll\\GetAllCitiesQuery.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Modules\\Cities\\Queries\\GetAll\\GetAllCitiesQuery.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Cities\\Queries\\GetAll\\GetAllCitiesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T18:36:20.882Z",
+              "IsPinned": true
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "GetAllStudentProfilesQueryHandler.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetAll\\GetAllStudentProfilesQueryHandler.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetAll\\GetAllStudentProfilesQueryHandler.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetAll\\GetAllStudentProfilesQueryHandler.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetAll\\GetAllStudentProfilesQueryHandler.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCkAAAAAAAAAAAAAAA==",
+              "Title": "ePraksaExceptionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\Common\\ePraksaExceptionHandler.cs",
+              "RelativeDocumentMoniker": "ePraksa.Infrastructure\\Common\\ePraksaExceptionHandler.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\Common\\ePraksaExceptionHandler.cs",
+              "RelativeToolTip": "ePraksa.Infrastructure\\Common\\ePraksaExceptionHandler.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAwFQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:42:24.236Z",
+              "WhenOpened": "2026-01-14T11:27:35.553Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "GetStudentProfileByIdQueryHandler.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQueryHandler.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQueryHandler.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQueryHandler.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetById\\GetStudentProfileByIdQueryHandler.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAgwC0AAAAAAAAAAAAAAA==",
+              "Title": "ValidationBehavior.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Common\\Behaviors\\ValidationBehavior.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Common\\Behaviors\\ValidationBehavior.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Common\\Behaviors\\ValidationBehavior.cs",
+              "RelativeToolTip": "ePraksa.Application\\Common\\Behaviors\\ValidationBehavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:42:14.049Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "UploadStudentCvCommandValidator.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\UploadCv\\UploadStudentCvCommandValidator.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\UploadCv\\UploadStudentCvCommandValidator.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\UploadCv\\UploadStudentCvCommandValidator.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\UploadCv\\UploadStudentCvCommandValidator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:41:53.211Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "UploadStudentCvCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\UploadCv\\UploadStudentCvCommandHandler.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\UploadCv\\UploadStudentCvCommandHandler.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\UploadCv\\UploadStudentCvCommandHandler.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\UploadCv\\UploadStudentCvCommandHandler.cs",
-              "ViewState": "AgIAAEQAAAAAAAAAAAAgwGAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:41:34.274Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CitiesController.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.API\\Controllers\\CitiesController.cs",
-              "RelativeDocumentMoniker": "ePraksa.API\\Controllers\\CitiesController.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.API\\Controllers\\CitiesController.cs",
-              "RelativeToolTip": "ePraksa.API\\Controllers\\CitiesController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:37:14.816Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "GetAllCitiesQuery.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\Cities\\Queries\\GetAll\\GetAllCitiesQuery.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Cities\\Queries\\GetAll\\GetAllCitiesQuery.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\Cities\\Queries\\GetAll\\GetAllCitiesQuery.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\Cities\\Queries\\GetAll\\GetAllCitiesQuery.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:36:20.882Z",
+              "WhenOpened": "2026-01-14T11:26:39.226Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "GetAllCitiesQueryHandler.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\Cities\\Queries\\GetAll\\GetAllCitiesQueryHandler.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Cities\\Queries\\GetAll\\GetAllCitiesQueryHandler.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\Cities\\Queries\\GetAll\\GetAllCitiesQueryHandler.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\Cities\\Queries\\GetAll\\GetAllCitiesQueryHandler.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAgwB4AAAAAAAAAAAAAAA==",
+              "Title": "CreateInternshipCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Modules\\Internships\\Commands\\Create\\CreateInternshipCommandValidator.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Internships\\Commands\\Create\\CreateInternshipCommandValidator.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Modules\\Internships\\Commands\\Create\\CreateInternshipCommandValidator.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Internships\\Commands\\Create\\CreateInternshipCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:36:37.425Z",
+              "WhenOpened": "2026-01-14T11:20:19.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateInternshipCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Modules\\Internships\\Commands\\Create\\CreateInternshipCommandHandler.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Internships\\Commands\\Create\\CreateInternshipCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Modules\\Internships\\Commands\\Create\\CreateInternshipCommandHandler.cs*",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Internships\\Commands\\Create\\CreateInternshipCommandHandler.cs*",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAwD4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T00:25:37.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ePraksa.Application",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj",
+              "RelativeDocumentMoniker": "ePraksa.Application\\ePraksa.Application.csproj",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj",
+              "RelativeToolTip": "ePraksa.Application\\ePraksa.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-14T11:31:38.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "ePraksa.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T11:25:23.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "ePraksa.API\\GlobalUsings.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\GlobalUsings.cs",
+              "RelativeToolTip": "ePraksa.API\\GlobalUsings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T11:24:02.353Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "UploadStudentCvCommand.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\UploadCv\\UploadStudentCvCommand.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\UploadCv\\UploadStudentCvCommand.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\UploadCv\\UploadStudentCvCommand.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\UploadCv\\UploadStudentCvCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "ePraksa.API\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\DependencyInjection.cs",
+              "RelativeToolTip": "ePraksa.API\\DependencyInjection.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwAAAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:41:09.859Z",
+              "WhenOpened": "2026-01-14T11:22:54.224Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "StudentProfileController.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.API\\Controllers\\StudentProfileController.cs",
-              "RelativeDocumentMoniker": "ePraksa.API\\Controllers\\StudentProfileController.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.API\\Controllers\\StudentProfileController.cs",
-              "RelativeToolTip": "ePraksa.API\\Controllers\\StudentProfileController.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAywG4AAAAAAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\Program.cs",
+              "RelativeDocumentMoniker": "ePraksa.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\Program.cs",
+              "RelativeToolTip": "ePraksa.API\\Program.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAwHAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:40:19.625Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "GetCurrentStudentProfileQueryHandler.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetCurrent\\GetCurrentStudentProfileQueryHandler.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetCurrent\\GetCurrentStudentProfileQueryHandler.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetCurrent\\GetCurrentStudentProfileQueryHandler.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetCurrent\\GetCurrentStudentProfileQueryHandler.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAgwDEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:40:03.293Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "GetCurrentStudentProfileQuery.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetCurrent\\GetCurrentStudentProfileQuery.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetCurrent\\GetCurrentStudentProfileQuery.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetCurrent\\GetCurrentStudentProfileQuery.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Queries\\GetCurrent\\GetCurrentStudentProfileQuery.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:39:34.064Z",
+              "WhenOpened": "2026-01-14T11:22:16.868Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "CityDto.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\Cities\\Dtos\\CityDto.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Cities\\Dtos\\CityDto.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\Cities\\Dtos\\CityDto.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\Cities\\Dtos\\CityDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Title": "CompanyProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Internships\\CompanyProfile.cs",
+              "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Internships\\CompanyProfile.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Internships\\CompanyProfile.cs",
+              "RelativeToolTip": "ePraksa.Domain\\Entities\\Internships\\CompanyProfile.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:35:29.485Z",
+              "WhenOpened": "2026-01-14T00:14:16.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateInternshipCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Modules\\Internships\\Commands\\Create\\CreateInternshipCommand.cs",
+              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\Internships\\Commands\\Create\\CreateInternshipCommand.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\Modules\\Internships\\Commands\\Create\\CreateInternshipCommand.cs",
+              "RelativeToolTip": "ePraksa.Application\\Modules\\Internships\\Commands\\Create\\CreateInternshipCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T23:12:33.971Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "UpdateStudentProfileCommandValidator.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandValidator.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandValidator.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandValidator.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandValidator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "Internship.cs",
+              "DocumentMoniker": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Internships\\Internship.cs",
+              "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Internships\\Internship.cs",
+              "ToolTip": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Internships\\Internship.cs",
+              "RelativeToolTip": "ePraksa.Domain\\Entities\\Internships\\Internship.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:34:51.487Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "UpdateStudentProfileCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandHandler.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandHandler.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandHandler.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommandHandler.cs",
-              "ViewState": "AgIAAEAAAAAAAAAAAAAgwFwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:34:43.086Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "UpdateStudentProfileCommand.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommand.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommand.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommand.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Commands\\Update\\UpdateStudentProfileCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:34:33.221Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "StudentProfileDto.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Dtos\\StudentProfileDto.cs",
-              "RelativeDocumentMoniker": "ePraksa.Application\\Modules\\StudentProfile\\Dtos\\StudentProfileDto.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\Modules\\StudentProfile\\Dtos\\StudentProfileDto.cs",
-              "RelativeToolTip": "ePraksa.Application\\Modules\\StudentProfile\\Dtos\\StudentProfileDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:34:09.593Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "StudentProfile.cs",
-              "DocumentMoniker": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Students\\StudentProfile.cs",
-              "RelativeDocumentMoniker": "ePraksa.Domain\\Entities\\Students\\StudentProfile.cs",
-              "ToolTip": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Domain\\Entities\\Students\\StudentProfile.cs",
-              "RelativeToolTip": "ePraksa.Domain\\Entities\\Students\\StudentProfile.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T18:33:31Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-14T00:24:21.487Z"
             }
           ]
         }

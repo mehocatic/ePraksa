@@ -1,0 +1,44 @@
+<div class="content" *ngIf="internship$ | async as i">
+  <!-- PLAIN DIV - SAMO GRADIENT -->
+  <div class="internship-full-gradient">
+    
+    <!-- HEADER -->
+    <div class="header-section">
+      <h1 class="title">{{ 'INTERNSHIPS.TITLE' | translate }}</h1>
+      <p class="subtitle">{{ 'COMPANY_INTERNSHIP_VIEW.SUBTITLE' | translate }}</p>
+    </div>
+
+    <!-- INFO GRID -->
+    <div class="info-grid">
+      <div class="info-row">
+        <span class="label">{{ 'COMPANY_INTERNSHIPS.LOCATION' | translate }}</span>
+        <span class="value">{{ i.location }}</span>
+      </div>
+      
+      <div class="info-row">
+        <span class="label">{{ 'INTERNSHIPS.TABLE.DURATION' | translate }}</span>
+        <span class="value">{{ i.durationMonths }} </span>
+      </div>
+      
+      <div class="info-row">
+        <span class="label">{{ 'COMMON.STATUS' | translate }}</span>
+        <span class="value status" [ngClass]="i.isActive ? 'status-active' : 'status-inactive'">
+          {{ i.isActive ? ('COMMON.ACTIVE' | translate) : ('COMMON.INACTIVE' | translate) }}
+        </span>
+      </div>
+    </div>
+
+    <!-- DESCRIPTION -->
+    <div class="description-section">
+      <h3 class="description-title">{{ 'COMMON.DESCRIPTION' | translate }}</h3>
+      <div class="description-box">{{ i.description }}</div>
+    </div>
+
+    <!-- BACK BUTTON -->
+    <div class="actions">
+      <button mat-raised-button color="primary" (click)="back()">
+        {{ 'COMMON.BACK' | translate }}
+      </button>
+    </div>
+  </div>
+</div>

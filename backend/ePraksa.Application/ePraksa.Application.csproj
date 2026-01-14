@@ -20,4 +20,8 @@
     <ProjectReference Include="..\ePraksa.Shared\ePraksa.Shared.csproj" />
   </ItemGroup>
 
+	<ItemGroup>
+		<FrameworkReference Include="Microsoft.AspNetCore.App" />
+	</ItemGroup>
+
 </Project>

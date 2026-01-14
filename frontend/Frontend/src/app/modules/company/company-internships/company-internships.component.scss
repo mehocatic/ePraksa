@@ -1,0 +1,94 @@
+$panel: rgba(255, 255, 255, 0.04);
+$border: rgba(255, 255, 255, 0.08);
+$muted: rgba(255, 255, 255, 0.65);
+
+.company-internships {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: #fff;
+}
+
+.topbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+
+  h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--dash-accent, #f5d28a);
+  }
+
+  p {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: $muted;
+  }
+
+  .actions {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .create-btn {
+    padding: 10px 14px;
+    border-radius: 12px;
+  }
+}
+
+.filters {
+  background: $panel;
+  border: 1px solid $border;
+  border-radius: 16px;
+  padding: 12px 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(320px, 1fr));
+  gap: 14px;
+
+  @media (max-width: 1100px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid $border;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.main {
+  .name { font-weight: 800; }
+  .meta { display: flex; align-items: center; gap: 6px; margin-top: 6px; color: $muted; }
+}
+
+.no-data {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: $muted;
+}
+.actions, .create-btn {
+  pointer-events: auto;
+}
