@@ -1,0 +1,154 @@
+<div class="profile-container">
+    <header class="profile-header">
+        <div class="header-content">
+            <h1 class="title">{{ 'STUDENT_PROFILE.TITLE' | translate }}</h1>
+            <p class="subtitle">{{ 'STUDENT_PROFILE.SUBTITLE' | translate }}</p>
+        </div>
+        <div class="header-actions">
+            <button mat-flat-button color="primary" class="save-btn" (click)="save()"
+                [disabled]="profileForm.invalid || isSaving">
+                <mat-icon *ngIf="!isSaving">save</mat-icon>
+                <mat-spinner *ngIf="isSaving" diameter="20"></mat-spinner>
+                <span>{{ 'STUDENT_PROFILE.SAVE_CHANGES' | translate }}</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="profile-grid" *ngIf="profile; else loading">
+        <!-- Main Info Section -->
+        <section class="profile-section main-info">
+            <div class="section-header">
+                <mat-icon>person</mat-icon>
+                <h2>{{ 'STUDENT_PROFILE.PERSONAL_INFO' | translate }}</h2>
+            </div>
+            <form [formGroup]="profileForm" class="form-grid">
+                <mat-form-field appearance="outline">
+                    <mat-label>{{ 'STUDENT_PROFILE.FIRST_NAME' | translate }}</mat-label>
+                    <input matInput formControlName="firstName">
+                    <mat-error *ngIf="profileForm.get('firstName')?.hasError('required')">{{ 'VALIDATION.REQUIRED' |
+                        translate }}</mat-error>
+                </mat-form-field>
+
+                <mat-form-field appearance="outline">
+                    <mat-label>{{ 'STUDENT_PROFILE.LAST_NAME' | translate }}</mat-label>
+                    <input matInput formControlName="lastName">
+                    <mat-error *ngIf="profileForm.get('lastName')?.hasError('required')">{{ 'VALIDATION.REQUIRED' |
+                        translate }}</mat-error>
+                </mat-form-field>
+
+                <mat-form-field appearance="outline">
+                    <mat-label>{{ 'STUDENT_PROFILE.BIRTH_DATE' | translate }}</mat-label>
+                    <input matInput [matDatepicker]="picker" formControlName="birthDate">
+                    <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+                    <mat-datepicker #picker></mat-datepicker>
+                </mat-form-field>
+
+                <mat-form-field appearance="outline">
+                    <mat-label>{{ 'STUDENT_PROFILE.CITY' | translate }}</mat-label>
+                    <mat-select formControlName="cityId">
+                        <mat-option *ngFor="let city of cities" [value]="city.id">
+                            {{ city.name }}
+                        </mat-option>
+                    </mat-select>
+                </mat-form-field>
+
+                <mat-form-field appearance="outline" class="full-width">
+                    <mat-label>{{ 'STUDENT_PROFILE.FACULTY' | translate }}</mat-label>
+                    <input matInput formControlName="faculty">
+                </mat-form-field>
+
+                <div class="tech-selection full-width">
+                    <span class="selection-label">{{ 'STUDENT_PROFILE.POPULAR_TECHS' | translate }}</span>
+                    <div class="tech-chips">
+                        <div *ngFor="let tech of predefinedTechnologies" class="tech-chip"
+                            [class.selected]="isTechSelected(tech)" [class.loading]="isSaving"
+                            (click)="toggleTechnology(tech)">
+                            {{ tech }}
+                        </div>
+                    </div>
+
+                    <div class="manual-entry">
+                        <span class="selection-label">{{ 'STUDENT_PROFILE.OTHER_TECHS' | translate }}</span>
+
+                        <div class="manual-chips" *ngIf="getManualTechs().length > 0">
+                            <div *ngFor="let tech of getManualTechs()" class="tech-chip manual">
+                                {{ tech }}
+                                <mat-icon (click)="removeOtherTech(tech)">close</mat-icon>
+                            </div>
+                        </div>
+
+                        <div class="add-tech-box">
+                            <mat-form-field appearance="outline">
+                                <mat-label>{{ 'STUDENT_PROFILE.ADD_CUSTOM_TECH' | translate }}</mat-label>
+                                <input matInput [(ngModel)]="otherTechInput" [ngModelOptions]="{standalone: true}"
+                                    (keyup.enter)="addOtherTech()" [placeholder]="'e.g. AWS, GraphQL...'">
+                                <button mat-icon-button matSuffix (click)="addOtherTech()"
+                                    [disabled]="!otherTechInput.trim()">
+                                    <mat-icon>add</mat-icon>
+                                </button>
+                            </mat-form-field>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </section>
+
+        <!-- Sidebar Section: CV Management -->
+        <aside class="profile-sidebar">
+            <div class="profile-section cv-management">
+                <div class="section-header">
+                    <mat-icon>description</mat-icon>
+                    <h2>{{ 'STUDENT_PROFILE.CV_TITLE' | translate }}</h2>
+                </div>
+
+                <!-- Drag and Drop Zone -->
+                <div class="cv-drop-zone" [class.dragging]="isDragging" [class.has-file]="profile.cvFilePath"
+                    (dragover)="onDragOver($event)" (dragleave)="onDragLeave($event)" (drop)="onDrop($event)"
+                    (click)="fileInput.click()">
+
+                    <div class="drop-zone-content">
+                        <ng-container *ngIf="!profile.cvFilePath; else cvPreview">
+                            <mat-icon class="upload-icon">{{ isUploading ? 'sync' : 'cloud_upload' }}</mat-icon>
+                            <p>{{ 'STUDENT_PROFILE.CV_DROP_ZONE' | translate }}</p>
+                        </ng-container>
+                        <ng-template #cvPreview>
+                            <mat-icon class="upload-icon">picture_as_pdf</mat-icon>
+                            <p class="file-name">{{ getCvFileName() }}</p>
+                            <span class="change-hint">{{ 'STUDENT_PROFILE.CV_UPDATE' | translate }}</span>
+                        </ng-template>
+                        <mat-progress-bar mode="indeterminate" *ngIf="isUploading"></mat-progress-bar>
+                    </div>
+                    <input type="file" #fileInput (change)="onFileSelected($event)" accept=".pdf" style="display: none">
+                </div>
+
+                <div class="cv-status-info" *ngIf="profile.cvFilePath">
+                    <div class="status-row">
+                        <div class="status-badge">
+                            <mat-icon>check_circle</mat-icon>
+                            <span>{{ 'STUDENT_PROFILE.CV_UPLOADED' | translate }}</span>
+                        </div>
+                        <button mat-icon-button class="mini-download" (click)="downloadCv($event)"
+                            [title]="'STUDENT_PROFILE.CV_DOWNLOAD' | translate">
+                            <mat-icon>download</mat-icon>
+                        </button>
+                    </div>
+                    <p class="upload-date" *ngIf="profile.cvUploadDate">
+                        {{ 'STUDENT_PROFILE.CV_UPDATED_AT' | translate }}: {{ profile.cvUploadDate | date:'dd.MM.yyyy
+                        HH:mm' }}
+                    </p>
+                </div>
+
+                <div class="cv-no-file" *ngIf="!profile.cvFilePath">
+                    <p>{{ 'STUDENT_PROFILE.CV_HINT' | translate }}</p>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <ng-template #loading>
+        <div class="loading-state">
+            <mat-spinner diameter="50"></mat-spinner>
+            <p>{{ 'COMMON.LOADING' | translate }}</p>
+        </div>
+    </ng-template>
+</div>

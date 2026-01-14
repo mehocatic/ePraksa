@@ -41,6 +41,7 @@ public sealed class GetCurrentStudentProfileQueryHandler
             CityId = entity.CityId,
             Technologies = entity.StudentTechnologies.Select(st => st.Technology.Name).ToList(),
             CvFilePath = entity.CvFilePath,
+            CvFileName = entity.CvFileName,
             CvUploadDate = !string.IsNullOrEmpty(entity.CvFilePath) && System.IO.File.Exists(entity.CvFilePath)
                 ? System.IO.File.GetCreationTime(entity.CvFilePath)
                 : null

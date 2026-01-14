@@ -724,6 +724,12 @@ namespace ePraksa.Infrastructure.Migrations
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime2");
 
+                    b.Property<string>("CvFileName")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("CvFilePath")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("Faculty")
                         .HasMaxLength(150)
                         .HasColumnType("nvarchar(150)")
@@ -782,11 +788,16 @@ namespace ePraksa.Infrastructure.Migrations
                         .HasColumnType("int")
                         .HasColumnName("profile_id");
 
+                    b.Property<int?>("StudentProfileId")
+                        .HasColumnType("int");
+
                     b.Property<int>("TechnologyId")
                         .HasColumnType("int")
                         .HasColumnName("technology_id");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("StudentProfileId");
 
                     b.HasIndex("TechnologyId");
 
@@ -993,6 +1004,10 @@ namespace ePraksa.Infrastructure.Migrations
                         .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
+                    b.HasOne("ePraksa.Domain.Entities.Students.StudentProfile", null)
+                        .WithMany("StudentTechnologies")
+                        .HasForeignKey("StudentProfileId");
+
                     b.HasOne("ePraksa.Domain.Entities.Shared.Technology", "Technology")
                         .WithMany()
                         .HasForeignKey("TechnologyId")
@@ -1033,6 +1048,11 @@ namespace ePraksa.Infrastructure.Migrations
             modelBuilder.Entity("ePraksa.Domain.Entities.Shared.Technology", b =>
                 {
                     b.Navigation("InternshipTechnologies");
+                });
+
+            modelBuilder.Entity("ePraksa.Domain.Entities.Students.StudentProfile", b =>
+                {
+                    b.Navigation("StudentTechnologies");
                 });
 #pragma warning restore 612, 618
         }

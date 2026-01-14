@@ -39,7 +39,8 @@ public sealed class GetStudentProfileByIdQueryHandler
             Faculty = entity.Faculty,
             CityId = entity.CityId,
             Technologies = entity.StudentTechnologies.Select(st => st.Technology.Name).ToList(),
-            CvFilePath = entity.CvFilePath
+            CvFilePath = entity.CvFilePath,
+            CvFileName = entity.CvFileName
         };
     }
 }
