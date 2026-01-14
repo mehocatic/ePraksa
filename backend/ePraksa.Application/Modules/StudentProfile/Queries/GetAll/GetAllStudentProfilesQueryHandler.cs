@@ -34,7 +34,8 @@ public sealed class GetAllStudentProfilesQueryHandler
          Faculty = x.Faculty,
          CityId = x.CityId,
          Technologies = x.StudentTechnologies.Select(st => st.Technology.Name).ToList(),
-         CvFilePath = x.CvFilePath
+         CvFilePath = x.CvFilePath,
+         CvFileName = x.CvFileName
      })
      .ToListAsync(ct);
     }

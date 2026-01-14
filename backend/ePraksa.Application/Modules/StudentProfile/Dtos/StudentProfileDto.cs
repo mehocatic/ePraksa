@@ -11,5 +11,6 @@ public sealed class StudentProfileDto
     public int? CityId { get; set; }
     public List<string> Technologies { get; set; } = new();
     public string? CvFilePath { get; set; }
+    public string? CvFileName { get; set; }
     public DateTime? CvUploadDate { get; set; }
 }

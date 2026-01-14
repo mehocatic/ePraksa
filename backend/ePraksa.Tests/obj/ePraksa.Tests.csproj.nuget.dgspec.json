@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Tests\\ePraksa.Tests.csproj": {}
+    "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Tests\\ePraksa.Tests.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\ePraksa.API.csproj": {
+    "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.API\\ePraksa.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\ePraksa.API.csproj",
+        "projectUniqueName": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.API\\ePraksa.API.csproj",
         "projectName": "ePraksa.API",
-        "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\ePraksa.API.csproj",
-        "packagesPath": "C:\\Users\\Aisa Redzic\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\obj\\",
+        "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.API\\ePraksa.API.csproj",
+        "packagesPath": "C:\\Users\\meho\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Aisa Redzic\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\meho\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,21 +26,20 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj": {
-                "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj"
+              "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj": {
+                "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj"
               },
-              "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj"
+              "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj"
               },
-              "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
-                "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj"
+              "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
+                "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj"
               }
             }
           }
@@ -127,24 +126,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj": {
+    "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj",
+        "projectUniqueName": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj",
         "projectName": "ePraksa.Application",
-        "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj",
-        "packagesPath": "C:\\Users\\Aisa Redzic\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\obj\\",
+        "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj",
+        "packagesPath": "C:\\Users\\meho\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Aisa Redzic\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\meho\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -153,18 +152,17 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj": {
-                "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj"
+              "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj": {
+                "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj"
               },
-              "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
-                "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj"
+              "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
+                "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj"
               }
             }
           }
@@ -229,24 +227,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj": {
+    "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj",
         "projectName": "ePraksa.Domain",
-        "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj",
-        "packagesPath": "C:\\Users\\Aisa Redzic\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\obj\\",
+        "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj",
+        "packagesPath": "C:\\Users\\meho\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Aisa Redzic\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\meho\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -255,7 +253,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -301,24 +298,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj": {
+    "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
         "projectName": "ePraksa.Infrastructure",
-        "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
-        "packagesPath": "C:\\Users\\Aisa Redzic\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Infrastructure\\obj\\",
+        "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Infrastructure\\ePraksa.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\meho\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Aisa Redzic\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\meho\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -327,21 +324,20 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj": {
-                "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj"
+              "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj": {
+                "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj"
               },
-              "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj": {
-                "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj"
+              "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj": {
+                "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Domain\\ePraksa.Domain.csproj"
               },
-              "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
-                "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj"
+              "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
+                "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj"
               }
             }
           }
@@ -414,24 +410,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
+    "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj",
+        "projectUniqueName": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj",
         "projectName": "ePraksa.Shared",
-        "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj",
-        "packagesPath": "C:\\Users\\Aisa Redzic\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Shared\\obj\\",
+        "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj",
+        "packagesPath": "C:\\Users\\meho\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Aisa Redzic\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\meho\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -440,7 +436,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -486,24 +481,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Tests\\ePraksa.Tests.csproj": {
+    "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Tests\\ePraksa.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Tests\\ePraksa.Tests.csproj",
+        "projectUniqueName": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Tests\\ePraksa.Tests.csproj",
         "projectName": "ePraksa.Tests",
-        "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Tests\\ePraksa.Tests.csproj",
-        "packagesPath": "C:\\Users\\Aisa Redzic\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Tests\\obj\\",
+        "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Tests\\ePraksa.Tests.csproj",
+        "packagesPath": "C:\\Users\\meho\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Aisa Redzic\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\meho\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -512,21 +507,20 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\ePraksa.API.csproj": {
-                "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.API\\ePraksa.API.csproj"
+              "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.API\\ePraksa.API.csproj": {
+                "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.API\\ePraksa.API.csproj"
               },
-              "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj": {
-                "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj"
+              "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj": {
+                "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Application\\ePraksa.Application.csproj"
               },
-              "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
-                "projectPath": "C:\\Users\\Aisa Redzic\\Desktop\\1.11.2026\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj"
+              "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj": {
+                "projectPath": "C:\\Users\\meho\\OneDrive - Faculty of Information Technologies\\Desktop\\ePraksa_CV_Upload\\ePraksa\\backend\\ePraksa.Shared\\ePraksa.Shared.csproj"
               }
             }
           }
@@ -596,7 +590,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

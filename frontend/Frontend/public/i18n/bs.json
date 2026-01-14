@@ -72,7 +72,6 @@
     }
   },
   "COMMON": {
-    "MONTH": "mjeseci",
     "YES": "Da",
     "NO": "Ne",
     "ITEMS": "stavki",
@@ -143,9 +142,7 @@
     "N_A": "N/D",
     "OPTIONAL": "Opciono",
     "REQUIRED": "Obavezno",
-    "NO_DATA": "Nema podataka" 
-    
-    
+    "NO_DATA": "Nema podataka"
   },
   "DIALOGS": {
     "TYPES": {
@@ -275,73 +272,71 @@
     "NO_RESULTS_HINT": "Označite prakse kao omiljene da biste ih vidjeli ovdje",
     "BROWSE_INTERNSHIPS": "Pregledaj Prakse"
   },
-    "COMPANY_PANEL":{
+  "COMPANY_PANEL": {
     "TITLE": "Company Panel",
     "MENU": {
       "DASHBOARD": "Dashboard",
       "INTERNSHIPS": "Moje Prakse",
       "APPLICATIONS": "Prijave",
-"ANALYTICS": "Analitika",
+      "ANALYTICS": "Analitika",
       "PROFILE": "Profil",
       "LOGOUT": "Odjava"
     }
-  } ,
-  "COMPANY_DASHBOARD":
-   {
-    "ONLY_ACTIVE":"Samo Aktivne",
+  },
+  "COMPANY_DASHBOARD": {
+    "ONLY_ACTIVE": "Samo Aktivne",
     "TITLE": "Dobrodošli na portal vaše kompanije",
     "SUBTITLE": "Upravljajte praksama, pregledajte prijave i proširite svoj tim",
-
     "EDIT_DASHBOARD": "Uredi dashboard",
     "SAVE_LAYOUT": "Sačuvaj raspored",
     "ADD_WIDGET": "Dodaj widget",
-
     "STATS": {
       "TOTAL_INTERNSHIPS": "Ukupno praksi",
       "ACTIVE_APPLICATIONS": "Aktivne prijave",
       "PENDING_APPLICATIONS": "Prijave na čekanju",
       "HIRED_CANDIDATES": "Zaposleni kandidati"
     },
-
     "VIEW_ALL_INTERNSHIPS": "Pogledaj sve prakse",
     "APPLICATIONS_COUNT": "{{count}} prijava",
-
     "APPEARANCE": {
       "ACCENT_COLOR": "Akcent boja",
       "BIG_TITLES": "Veliki naslovi"
     },
-
     "WIDGETS": {
       "STATS_TITLE": "Statistika",
       "ACTIVE_INTERNSHIPS_TITLE": "Aktivne prakse",
       "APPEARANCE_TITLE": "Izgled"
     }
-   
   },
-  "COMPANY_INTERNSHIPS": {
-    "TITLE": "Prakse",
-    "SUBTITLE": "Upravljajte praksama i kreirajte nove.",
-    "CREATE_NEW": "Kreiraj novu praksu",
-    "ONLY_ACTIVE": "Samo aktivne",
-    "LOCATION":"Lokacija"
-  },
-  "COMPANY_INTERNSHIP_CREATE": {
-    "TITLE": "Kreiraj praksu",
-    "SUBTITLE": "Popuni detalje i sačuvaj.",
-    "FIELDS": {
-      "NAME": "Ime",
-      "LOCATION : ": "Lokacija",
-      "DURATION_MONTHS": "Trajanje(mjeseci)",
-      "DESCRIPTION": "Opis",
-      "IS_ACTIVE": "Aktina"
-    }
-  },
-"COMPANY_INTERNSHIP_VIEW": {
-  "SUBTITLE": "Pogledajte detalje prakse"
+  "STUDENT_PROFILE": {
+    "TITLE": "Moj Profil",
+    "SUBTITLE": "Upravljajte svojim ličnim podacima i biografijom",
+    "SAVE_CHANGES": "Sačuvaj izmjene",
+    "PERSONAL_INFO": "Lični podaci",
+    "FIRST_NAME": "Ime",
+    "LAST_NAME": "Prezime",
+    "BIRTH_DATE": "Datum rođenja",
+    "CITY": "Grad",
+    "FACULTY": "Fakultet",
+    "TECHNOLOGIES": "Tehnologije",
+    "POPULAR_TECHS": "Popularne Tehnologije",
+    "OTHER_TECHS": "Ostale Tehnologije",
+    "TECHNOLOGIES_HINT": "Unesite dodatne tehnologije (odvojene zarezom)",
+    "ADD_CUSTOM_TECH": "Dodaj novu vještinu...",
+    "CV_TITLE": "Biografija (CV)",
+    "CV_UPLOADED": "CV je postavljen",
+    "CV_NOT_UPLOADED": "CV nije postavljen",
+    "CV_UPDATED_AT": "Ažurirano",
+    "CV_UPDATE": "Promijeni CV",
+    "CV_UPLOAD": "Otpremi CV",
+    "CV_DOWNLOAD": "Preuzmi moj CV",
+    "CV_HINT": "Postavite svoj CV u PDF formatu da biste bili primijećeni.",
+    "CV_DROP_ZONE": "Prevucite i pustite CV ovdje ili kliknite za odabir",
+    "SUCCESS_UPDATE": "Profil uspješno ažuriran.",
+    "ERROR_UPDATE": "Greška pri čuvanju izmjena.",
+    "SUCCESS_CV": "CV uspješno učitan.",
+    "ERROR_CV": "Greška pri učitavanju CV-a.",
+    "ERROR_CV_TYPE": "Dozvoljeni su samo PDF fajlovi.",
+    "ERROR_CV_SIZE": "Maksimalna veličina fajla je 5MB."
+  }
 }
-
-}
-
-
-
-

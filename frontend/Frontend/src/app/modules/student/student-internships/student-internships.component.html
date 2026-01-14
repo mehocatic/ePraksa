@@ -65,7 +65,7 @@
         <div class="internship-grid" *ngIf="items.length > 0 && !isLoading" @fadeIn>
             <div class="internship-card" *ngFor="let item of items" @cardAnimation>
                 <div class="card-header">
-                    <div class="company-logo">{{ item.companyName?.charAt(0) || 'C' }}</div>
+                    <div class="company-logo">{{ item.companyName.charAt(0) || 'C' }}</div>
                     <div class="header-info">
                         <h4>{{ item.name }}</h4>
                         <span class="company-name">{{ item.companyName }}</span>

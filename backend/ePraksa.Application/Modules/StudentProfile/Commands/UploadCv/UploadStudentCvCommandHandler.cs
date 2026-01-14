@@ -75,8 +75,9 @@ public sealed class UploadStudentCvCommandHandler
             await request.FileStream.CopyToAsync(stream, ct);
         }
 
-        // Update entity with relative path
+        // Update entity with relative path and original name
         entity.CvFilePath = $"/uploads/cvs/{fileName}";
+        entity.CvFileName = request.FileName;
         await _ctx.SaveChangesAsync(ct);
 
         return new StudentProfileDto
@@ -90,6 +91,7 @@ public sealed class UploadStudentCvCommandHandler
             CityId = entity.CityId,
             Technologies = entity.StudentTechnologies.Select(st => st.Technology.Name).ToList(),
             CvFilePath = entity.CvFilePath,
+            CvFileName = entity.CvFileName,
             CvUploadDate = File.Exists(filePath) ? File.GetCreationTime(filePath) : null
         };
     }

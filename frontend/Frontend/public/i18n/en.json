@@ -267,7 +267,7 @@
     "NO_RESULTS": "No internships found",
     "NO_RESULTS_HINT": "Try adjusting your search filters"
   },
-    "STUDENT_FAVORITES": {
+  "STUDENT_FAVORITES": {
     "NO_RESULTS": "No favorites yet",
     "NO_RESULTS_HINT": "Mark internships as favorite to see them here",
     "BROWSE_INTERNSHIPS": "Browse Internships"
@@ -308,28 +308,35 @@
       "APPEARANCE_TITLE": "Appearance"
     }
   },
-  
-  "COMPANY_INTERNSHIPS": {
-    "TITLE": "Internships",
-    "SUBTITLE": "Manage your internships and create new ones.",
-    "CREATE_NEW": "Create new internship",
-    "ONLY_ACTIVE": "Only active"
-  },
-  
-    "COMPANY_INTERNSHIP_CREATE": {
-    "TITLE": "Create internship",
-    "SUBTITLE": "Fill in the details and save.",
-    "FIELDS": {
-      "NAME": "Name",
-      "LOCATION": "Location",
-      "DURATION_MONTHS": "Duration (months)",
-      "DESCRIPTION": "Description",
-      "IS_ACTIVE": "Active"
-    }},
-   "COMPANY_INTERNSHIP_VIEW": {
-  "SUBTITLE": "View internship details"
-}
-
-
-
+  "STUDENT_PROFILE": {
+    "TITLE": "My Profile",
+    "SUBTITLE": "Manage your personal data and CV",
+    "SAVE_CHANGES": "Save Changes",
+    "PERSONAL_INFO": "Personal Info",
+    "FIRST_NAME": "First Name",
+    "LAST_NAME": "Last Name",
+    "BIRTH_DATE": "Birth Date",
+    "CITY": "City",
+    "FACULTY": "Faculty",
+    "TECHNOLOGIES": "Technologies",
+    "POPULAR_TECHS": "Popular Technologies",
+    "OTHER_TECHS": "Other Technologies",
+    "TECHNOLOGIES_HINT": "Enter additional technologies (comma-separated)",
+    "ADD_CUSTOM_TECH": "Add new skill...",
+    "CV_TITLE": "Biography (CV)",
+    "CV_UPLOADED": "CV Uploaded",
+    "CV_NOT_UPLOADED": "CV Not Uploaded",
+    "CV_UPDATED_AT": "Updated",
+    "CV_UPDATE": "Update CV",
+    "CV_UPLOAD": "Upload CV",
+    "CV_DOWNLOAD": "Download my CV",
+    "CV_HINT": "Upload your CV in PDF format to be noticed.",
+    "CV_DROP_ZONE": "Drag and drop CV here or click to select",
+    "SUCCESS_UPDATE": "Profile updated successfully.",
+    "ERROR_UPDATE": "Error saving changes.",
+    "SUCCESS_CV": "CV uploaded successfully.",
+    "ERROR_CV": "Error uploading CV.",
+    "ERROR_CV_TYPE": "Only PDF files are allowed.",
+    "ERROR_CV_SIZE": "Maximum file size is 5MB."
+  }
 }

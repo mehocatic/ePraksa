@@ -1535,6 +1535,10 @@
             "type": "string",
             "nullable": true
           },
+          "cvFileName": {
+            "type": "string",
+            "nullable": true
+          },
           "cvUploadDate": {
             "type": "string",
             "format": "date-time",

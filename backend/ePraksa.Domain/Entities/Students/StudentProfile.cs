@@ -13,6 +13,7 @@ namespace ePraksa.Domain.Entities.Students
         public string? Faculty { get; set; }
         public int? CityId { get; set; }
         public string? CvFilePath { get; set; }
+        public string? CvFileName { get; set; }
 
         // Navigation properties
         public User? User { get; set; }

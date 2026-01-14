@@ -20,6 +20,10 @@ export interface StudentProfileDto {
     birthDate?: string;
     faculty?: string;
     cityId?: number;
+    technologies: string[];
+    cvFilePath?: string;
+    cvFileName?: string;
+    cvUploadDate?: string;
 }
 
 @Injectable({
@@ -33,6 +37,10 @@ export class StudentProfilesApi {
         return this.http.get<StudentProfileDto[]>(this.baseUrl);
     }
 
+    getCurrent(): Observable<StudentProfileDto> {
+        return this.http.get<StudentProfileDto>(`${this.baseUrl}/current`);
+    }
+
     getById(id: number): Observable<StudentProfileDto> {
         return this.http.get<StudentProfileDto>(`${this.baseUrl}/${id}`);
     }
@@ -41,7 +49,21 @@ export class StudentProfilesApi {
         return this.http.post<StudentProfileDto>(this.baseUrl, command);
     }
 
+    update(id: number, command: any): Observable<StudentProfileDto> {
+        return this.http.put<StudentProfileDto>(`${this.baseUrl}/${id}`, command);
+    }
+
     delete(id: number): Observable<void> {
         return this.http.delete<void>(`${this.baseUrl}/${id}`);
+    }
+
+    uploadCv(file: File): Observable<StudentProfileDto> {
+        const formData = new FormData();
+        formData.append('file', file);
+        return this.http.post<StudentProfileDto>(`${this.baseUrl}/current/cv`, formData);
+    }
+
+    downloadCv(): Observable<Blob> {
+        return this.http.get(`${this.baseUrl}/current/cv`, { responseType: 'blob' });
     }
 }
