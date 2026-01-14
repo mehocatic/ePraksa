@@ -1,0 +1,75 @@
+.internship-full-gradient {
+  background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 50%, #1e3a8a 100%);
+  border-radius: 16px;
+  padding: 2.5rem;
+  color: white;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  max-width: 900px;
+  margin: 2rem auto;
+  
+  * {
+    color: white;
+  }
+}
+
+.header-section {
+  margin-bottom: 2.5rem;
+  
+  .title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 0 0.5rem 0;
+  }
+  
+  .subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin: 0;
+  }
+}
+
+.info-grid {
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  
+  .info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    .label {
+      font-weight: 700;
+      font-size: 1.1rem;
+      min-width: 150px;
+    }
+    
+    .value {
+      font-weight: 500;
+    }
+  }
+}
+
+.status-active { color: #10b981 !important; }
+.status-inactive { color: #ef4444 !important; }
+
+.description-title {
+  color: #dbeafe;
+  margin: 0 0 1rem 0;
+  font-size: 1.4rem;
+}
+
+.description-box {
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  
+  button {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+  }
+}

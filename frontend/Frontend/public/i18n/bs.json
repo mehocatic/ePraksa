@@ -72,6 +72,7 @@
     }
   },
   "COMMON": {
+    "MONTH": "mjeseci",
     "YES": "Da",
     "NO": "Ne",
     "ITEMS": "stavki",
@@ -142,7 +143,9 @@
     "N_A": "N/D",
     "OPTIONAL": "Opciono",
     "REQUIRED": "Obavezno",
-    "NO_DATA": "Nema podataka"
+    "NO_DATA": "Nema podataka" 
+    
+    
   },
   "DIALOGS": {
     "TYPES": {
@@ -283,7 +286,8 @@
       "LOGOUT": "Odjava"
     }
   } ,
-  "COMPANY_DASHBOARD": {
+  "COMPANY_DASHBOARD":
+   {
     "ONLY_ACTIVE":"Samo Aktivne",
     "TITLE": "Dobrodošli na portal vaše kompanije",
     "SUBTITLE": "Upravljajte praksama, pregledajte prijave i proširite svoj tim",
@@ -313,7 +317,31 @@
       "APPEARANCE_TITLE": "Izgled"
     }
    
-  }
+  },
+  "COMPANY_INTERNSHIPS": {
+    "TITLE": "Prakse",
+    "SUBTITLE": "Upravljajte praksama i kreirajte nove.",
+    "CREATE_NEW": "Kreiraj novu praksu",
+    "ONLY_ACTIVE": "Samo aktivne",
+    "LOCATION":"Lokacija"
+  },
+  "COMPANY_INTERNSHIP_CREATE": {
+    "TITLE": "Kreiraj praksu",
+    "SUBTITLE": "Popuni detalje i sačuvaj.",
+    "FIELDS": {
+      "NAME": "Ime",
+      "LOCATION : ": "Lokacija",
+      "DURATION_MONTHS": "Trajanje(mjeseci)",
+      "DESCRIPTION": "Opis",
+      "IS_ACTIVE": "Aktina"
+    }
+  },
+"COMPANY_INTERNSHIP_VIEW": {
+  "SUBTITLE": "Pogledajte detalje prakse"
 }
+
+}
+
+
 
 

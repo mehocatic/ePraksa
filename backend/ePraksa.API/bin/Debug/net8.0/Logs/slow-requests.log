@@ -90,3 +90,16 @@
 2026-01-13 18:49:15Z | /api/StudentProfiles/current/cv | 1915 ms
 2026-01-13 18:50:08Z | /api/auth/login | 743 ms
 2026-01-13 18:50:47Z | /api/StudentProfiles/current/cv | 543 ms
+2026-01-13 22:04:02Z | /api/auth/login | 788 ms
+2026-01-13 22:09:38Z | /api/auth/login | 967 ms
+2026-01-13 22:09:39Z | /api/Internships | 694 ms
+2026-01-13 22:34:48Z | /api/auth/login | 514 ms
+2026-01-13 22:53:30Z | /api/auth/login | 614 ms
+2026-01-13 23:17:48Z | /api/auth/login | 681 ms
+2026-01-13 23:41:23Z | /api/auth/refresh | 558 ms
+2026-01-13 23:44:55Z | /api/Internships | 766 ms
+2026-01-14 11:17:14Z | /api/auth/login | 509 ms
+2026-01-14 11:35:24Z | /api/auth/login | 884 ms
+2026-01-14 11:36:13Z | /api/Internships | 401 ms
+2026-01-14 11:40:25Z | /api/Internships | 820 ms
+2026-01-14 11:45:25Z | /api/auth/login | 675 ms

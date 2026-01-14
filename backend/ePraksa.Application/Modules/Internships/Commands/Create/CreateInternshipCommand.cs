@@ -2,7 +2,7 @@
 
 namespace ePraksa.Application.Modules.Internships.Commands.Create
 {
-    // IRequest<int> znači da ova komanda vraća int (ID nove prakse)
+
     public class CreateInternshipCommand : IRequest<int>
     {
         public int CompanyId { get; set; }
