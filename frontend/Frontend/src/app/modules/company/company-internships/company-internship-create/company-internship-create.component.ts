@@ -1,6 +1,6 @@
-import { Component, inject } from '@angular/core';
+import { Component, OnInit, inject } from '@angular/core';
 import { FormBuilder, Validators } from '@angular/forms';
-import { Router } from '@angular/router';
+import { ActivatedRoute, Router } from '@angular/router';
 import { finalize } from 'rxjs/operators';
 
 import { InternshipsApiService } from '../../../../api-services/internships/internships-api.service';
@@ -19,12 +19,15 @@ type CreateInternshipPayload = {
   standalone: false,
   styleUrls: ['./company-internship-create.component.scss'],
 })
-export class CompanyInternshipCreateComponent {
+export class CompanyInternshipCreateComponent implements OnInit {
   private fb = inject(FormBuilder);
   private router = inject(Router);
+  private route = inject(ActivatedRoute);
   private internshipsApi = inject(InternshipsApiService);
 
   saving = false;
+  internshipId: number | null = null;
+  isEditMode = false;
 
   form = this.fb.group({
     name: ['', [Validators.required, Validators.maxLength(100)]],
@@ -34,6 +37,32 @@ export class CompanyInternshipCreateComponent {
     isActive: [true, [Validators.required]],
   });
 
+  ngOnInit(): void {
+    const idParam = this.route.snapshot.paramMap.get('id');
+    if (idParam) {
+      this.internshipId = Number(idParam);
+      this.isEditMode = true;
+      this.loadInternship(this.internshipId);
+    }
+  }
+
+  private loadInternship(id: number): void {
+    this.internshipsApi.getById(id).subscribe({
+      next: (data) => {
+        this.form.patchValue({
+          name: data.name,
+          description: data.description,
+          durationMonths: data.durationMonths,
+          location: data.location,
+          isActive: data.isActive,
+        });
+      },
+      error: (err) => {
+        console.error('Failed to load internship:', err);
+      }
+    });
+  }
+
   submit(): void {
     if (this.form.invalid || this.saving) {
       this.form.markAllAsTouched();
@@ -42,27 +71,43 @@ export class CompanyInternshipCreateComponent {
 
     const v = this.form.getRawValue();
 
-    const payload: CreateInternshipPayload = {
+    const payload: any = {
       name: v.name ?? '',
       description: v.description ?? '',
       durationMonths: Number(v.durationMonths ?? 1),
       location: v.location ?? '',
       isActive: !!v.isActive,
+      technologyIds: [], // Not yet fully implemented in UI, but expected by backend
     };
 
     this.saving = true;
 
-    this.internshipsApi.create(payload)
-      .pipe(finalize(() => (this.saving = false)))
-      .subscribe({
-        next: (newId) => {
-          console.log('Created internship id:', newId);
-          this.router.navigate(['/company/internships']);
-        },
-        error: (err) => {
-          console.error('Create internship failed:', err);
-        }
-      });
+    if (this.isEditMode && this.internshipId) {
+      payload.id = this.internshipId;
+      this.internshipsApi.update(this.internshipId, payload)
+        .pipe(finalize(() => (this.saving = false)))
+        .subscribe({
+          next: () => {
+            console.log('Updated internship');
+            this.router.navigate(['/company/internships']);
+          },
+          error: (err) => {
+            console.error('Update internship failed:', err);
+          }
+        });
+    } else {
+      this.internshipsApi.create(payload)
+        .pipe(finalize(() => (this.saving = false)))
+        .subscribe({
+          next: (newId) => {
+            console.log('Created internship id:', newId);
+            this.router.navigate(['/company/internships']);
+          },
+          error: (err) => {
+            console.error('Create internship failed:', err);
+          }
+        });
+    }
   }
 
   cancel(): void {

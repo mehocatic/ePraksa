@@ -4758,3 +4758,4 @@ C:\Users\Aisa Redzic\Desktop\1.11.2026\ePraksa\backend\ePraksa.API\obj\Debug\net
 C:\Users\Aisa Redzic\Desktop\1.11.2026\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.pdb
 C:\Users\Aisa Redzic\Desktop\1.11.2026\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.genruntimeconfig.cache
 C:\Users\Aisa Redzic\Desktop\1.11.2026\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ref\ePraksa.API.dll
+C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

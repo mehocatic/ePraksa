@@ -308,6 +308,25 @@
       "APPEARANCE_TITLE": "Izgled"
     }
   },
+  "COMPANY_INTERNSHIPS": {
+    "TITLE": "Moje Prakse",
+    "SUBTITLE": "Upravljajte i pratite vaše objave za praksu",
+    "CREATE_NEW": "Dodaj novu praksu",
+    "ONLY_ACTIVE": "Samo aktivne"
+  },
+  "COMPANY_INTERNSHIP_CREATE": {
+    "TITLE": "Kreiraj Praksu",
+    "TITLE_EDIT": "Uredi Praksu",
+    "SUBTITLE": "Popunite detalje za objavu nove prilike za praksu",
+    "SUBTITLE_EDIT": "Ažurirajte detalje prakse",
+    "FIELDS": {
+      "NAME": "Naziv pozicije*",
+      "LOCATION": "Lokacija*",
+      "DURATION_MONTHS": "Trajanje (mjeseci)*",
+      "DESCRIPTION": "Opis*",
+      "IS_ACTIVE": "Aktivna"
+    }
+  },
   "STUDENT_PROFILE": {
     "TITLE": "Moj Profil",
     "SUBTITLE": "Upravljajte svojim ličnim podacima i biografijom",

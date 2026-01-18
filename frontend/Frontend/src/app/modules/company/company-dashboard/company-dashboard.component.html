@@ -17,10 +17,7 @@
       </button>
 
       <mat-menu #addMenu="matMenu">
-        <button
-          mat-menu-item
-          *ngFor="let w of availableWidgetsToAdd()"
-          (click)="addWidget(w.key)">
+        <button mat-menu-item *ngFor="let w of availableWidgetsToAdd()" (click)="addWidget(w.key)">
           <mat-icon>add_circle</mat-icon>
           {{ w.labelKey | translate }}
         </button>
@@ -42,10 +39,7 @@
       <div class="row">
         <span>{{ 'COMPANY_DASHBOARD.APPEARANCE.ACCENT_COLOR' | translate }}</span>
 
-        <mat-button-toggle-group
-          [value]="selectedTheme"
-          (change)="setTheme($event.value)"
-          aria-label="Accent color">
+        <mat-button-toggle-group [value]="selectedTheme" (change)="setTheme($event.value)" aria-label="Accent color">
           <mat-button-toggle *ngFor="let t of themes" [value]="t.key">
             <span class="swatch" [style.background]="t.accent"></span>
           </mat-button-toggle>
@@ -54,34 +48,21 @@
 
       <div class="row">
         <span>{{ 'COMPANY_DASHBOARD.APPEARANCE.BIG_TITLES' | translate }}</span>
-        <mat-slide-toggle
-          [checked]="prefs.bigTitles"
-          (change)="setBigTitles($event.checked)">
+        <mat-slide-toggle [checked]="prefs.bigTitles" (change)="setBigTitles($event.checked)">
         </mat-slide-toggle>
       </div>
     </div>
   </section>
 
-  <div
-    class="widgets-grid"
-    cdkDropList
-    (cdkDropListDropped)="drop($event)"
-    [cdkDropListDisabled]="!editMode">
+  <div class="widgets-grid" cdkDropList (cdkDropListDropped)="drop($event)" [cdkDropListDisabled]="!editMode">
 
     <ng-container *ngFor="let w of widgets">
-      <section
-        class="widget"
-        [class.editable]="editMode"
-        cdkDrag
-        [cdkDragDisabled]="!editMode">
+      <section class="widget" [class.editable]="editMode" cdkDrag [cdkDragDisabled]="!editMode">
 
         <div class="widget-header" cdkDragHandle>
           <h2 class="widget-title">{{ w.titleKey | translate }}</h2>
 
-          <button
-            mat-icon-button
-            *ngIf="editMode"
-            (click)="removeWidget(w.key)"
+          <button mat-icon-button *ngIf="editMode" (click)="removeWidget(w.key)"
             [attr.aria-label]="'COMMON.REMOVE' | translate">
             <mat-icon>close</mat-icon>
           </button>
@@ -128,12 +109,9 @@
         <ng-container *ngIf="w.key === 'activeInternships'">
           <div class="panel-header">
             <!-- Toggle: show all vs only active -->
-          <mat-slide-toggle
-  class="only-active-toggle"
-  [checked]="onlyActive"
-  (change)="setOnlyActive($event)">
-  {{ 'COMPANY_DASHBOARD.ONLY_ACTIVE' | translate }}
-</mat-slide-toggle>
+            <mat-slide-toggle class="only-active-toggle" [checked]="onlyActive" (change)="setOnlyActive($event)">
+              {{ 'COMPANY_DASHBOARD.ONLY_ACTIVE' | translate }}
+            </mat-slide-toggle>
 
 
             <!-- Link disabled for now (route not added yet) -->
@@ -163,11 +141,15 @@
               </div>
 
               <div class="internship-actions">
-                <button mat-icon-button [attr.aria-label]="'COMMON.EDIT' | translate">
+                <button mat-icon-button (click)="onEditClick(item.id)" [attr.aria-label]="'COMMON.EDIT' | translate">
                   <mat-icon>edit</mat-icon>
                 </button>
-                <button mat-icon-button [attr.aria-label]="'COMMON.VIEW' | translate">
+                <button mat-icon-button (click)="onViewClick(item.id)" [attr.aria-label]="'COMMON.VIEW' | translate">
                   <mat-icon>visibility</mat-icon>
+                </button>
+                <button mat-icon-button color="warn" (click)="onDeleteClick(item)"
+                  [attr.aria-label]="'COMMON.DELETE' | translate">
+                  <mat-icon>delete_outline</mat-icon>
                 </button>
               </div>
             </article>

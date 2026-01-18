@@ -1,9 +1,13 @@
 import { Component, OnInit, inject } from '@angular/core';
 import { CdkDragDrop, moveItemInArray } from '@angular/cdk/drag-drop';
 import { MatSlideToggleChange } from '@angular/material/slide-toggle';
+import { Router } from '@angular/router';
+import { MatDialog } from '@angular/material/dialog';
 
 import { InternshipsApiService } from '../../../api-services/internships/internships-api.service';
 import { GetAllInternshipsQuery } from '../../../api-services/internships/internships-api.model';
+import { FitConfirmDialogComponent } from '../../shared/components/fit-confirm-dialog/fit-confirm-dialog.component';
+import { DialogButton, DialogType } from '../../shared/models/dialog-config.model';
 
 type WidgetKey = 'stats' | 'activeInternships';
 
@@ -31,6 +35,8 @@ const LS_THEME_KEY = 'company.dashboard.theme.v1';
 })
 export class CompanyDashboardComponent implements OnInit {
   private internshipsApi = inject(InternshipsApiService);
+  private router = inject(Router);
+  private dialog = inject(MatDialog);
 
   editMode = false;
 
@@ -38,7 +44,7 @@ export class CompanyDashboardComponent implements OnInit {
   onlyActive = false;
 
   // Data for the cards in the dashboard list (same shape as your demo)
-  internships: { title: string; location: string; applications: number }[] = [];
+  internships: { id: number; title: string; location: string; applications: number }[] = [];
 
   // Widgets config
   allWidgets: Widget[] = [
@@ -66,7 +72,7 @@ export class CompanyDashboardComponent implements OnInit {
   ];
 
   selectedTheme: DashThemeKey = 'sand';
-totalInternships = 0;
+  totalInternships = 0;
 
   ngOnInit(): void {
     this.loadState();
@@ -83,21 +89,22 @@ totalInternships = 0;
     req.paging.pageSize = 6;
     req.onlyActive = this.onlyActive;
 
-    
+
     // IMPORTANT: do NOT set req.companyId here.
     // Backend will set CompanyId automatically based on logged-in company user.
     this.internshipsApi.list(req).subscribe({
       next: (res) => {
         const items = (res?.items ?? []);
-          this.totalInternships = res?.totalItems ?? items.length; 
+        this.totalInternships = res?.totalItems ?? items.length;
 
         // Map InternshipDto -> your dashboard card model
         this.internships = items.map(x => ({
+          id: x.id,
           title: x.name,
           location: x.location ?? '',
           applications: 0, // keep 0 until you add ApplicationsCount to DTO
 
-          
+
         }));
       },
       error: () => {
@@ -109,6 +116,42 @@ totalInternships = 0;
   setOnlyActive(event: MatSlideToggleChange): void {
     this.onlyActive = event.checked;
     this.loadInternships();
+  }
+
+  onEditClick(id: number): void {
+    this.router.navigate(['/company/internships', id, 'edit']);
+  }
+
+  onViewClick(id: number): void {
+    this.router.navigate(['/company/internships', id, 'view']);
+  }
+
+  onDeleteClick(item: any): void {
+    const dialogRef = this.dialog.open(FitConfirmDialogComponent, {
+      data: {
+        titleKey: 'DIALOGS.TITLES.CONFIRM_DELETE',
+        messageKey: 'DIALOGS.MESSAGES.DELETE_CONFIRM',
+        messageParams: { name: item.title },
+        type: DialogType.WARNING,
+        buttons: [
+          { type: DialogButton.CANCEL },
+          { type: DialogButton.DELETE, color: 'warn' }
+        ]
+      }
+    });
+
+    dialogRef.afterClosed().subscribe(result => {
+      if (result?.button === DialogButton.DELETE) {
+        this.internshipsApi.delete(item.id).subscribe({
+          next: () => {
+            this.loadInternships();
+          },
+          error: (err) => {
+            console.error('Delete failed:', err);
+          }
+        });
+      }
+    });
   }
 
   // ---- Layout editing ----

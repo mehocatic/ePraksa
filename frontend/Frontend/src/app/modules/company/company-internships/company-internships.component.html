@@ -6,22 +6,16 @@
     </div>
 
     <div class="actions">
-      <button
-        mat-raised-button
-        color="primary"
-        class="create-btn"
-        (click)="onCreateClick()">
+      <button mat-raised-button color="primary" class="create-btn" (click)="onCreateClick()">
         <mat-icon>add</mat-icon>
         {{ 'COMPANY_INTERNSHIPS.CREATE_NEW' | translate }}
       </button>
     </div>
   </div>
-  
+
 
   <div class="filters">
-    <mat-slide-toggle
-      [checked]="onlyActive"
-      (change)="setOnlyActive($event)">
+    <mat-slide-toggle [checked]="onlyActive" (change)="setOnlyActive($event)">
       {{ 'COMPANY_INTERNSHIPS.ONLY_ACTIVE' | translate }}
     </mat-slide-toggle>
   </div>
@@ -32,19 +26,23 @@
 
       <div class="main">
         <div class="name">{{ item.title }}</div>
-        
-       <div class="meta">
+
+        <div class="meta">
           <mat-icon>location_on</mat-icon>
           <span>{{ item.location }}</span>
         </div>
       </div>
 
       <div class="card-actions">
-        <button mat-icon-button [attr.aria-label]="'COMMON.EDIT' | translate">
+        <button mat-icon-button (click)="onEditClick(item.id)" [attr.aria-label]="'COMMON.EDIT' | translate">
           <mat-icon>edit</mat-icon>
         </button>
-       <button mat-icon-button (click)="onViewClick(item.id)">
+        <button mat-icon-button (click)="onViewClick(item.id)">
           <mat-icon>visibility</mat-icon>
+        </button>
+        <button mat-icon-button color="warn" (click)="onDeleteClick(item)"
+          [attr.aria-label]="'COMMON.DELETE' | translate">
+          <mat-icon>delete_outline</mat-icon>
         </button>
       </div>
     </article>
