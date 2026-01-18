@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ePraksa.Shared")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+932c50503f622910c4c25d0fefe11844bea5662e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+79d1435af3fd7c919765025b4a94ff8f7a93e456")]
 [assembly: System.Reflection.AssemblyProductAttribute("ePraksa.Shared")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ePraksa.Shared")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
