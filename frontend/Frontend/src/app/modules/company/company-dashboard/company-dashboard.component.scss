@@ -74,8 +74,13 @@ $muted: rgba(255, 255, 255, 0.65);
   grid-template-columns: repeat(4, minmax(180px, 1fr));
   gap: 14px;
 
-  @media (max-width: 1200px) { grid-template-columns: repeat(2, minmax(180px, 1fr)); }
-  @media (max-width: 720px) { grid-template-columns: 1fr; }
+  @media (max-width: 1200px) {
+    grid-template-columns: repeat(2, minmax(180px, 1fr));
+  }
+
+  @media (max-width: 720px) {
+    grid-template-columns: 1fr;
+  }
 }
 
 .stat-card {
@@ -87,19 +92,45 @@ $muted: rgba(255, 255, 255, 0.65);
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid $border;
 
-  .stat-value { font-size: 20px; font-weight: 900; }
-  .stat-label { font-size: 12px; color: $muted; }
+  .stat-value {
+    font-size: 20px;
+    font-weight: 900;
+  }
+
+  .stat-label {
+    font-size: 12px;
+    color: $muted;
+  }
 }
 
 .stat-icon {
-  width: 40px; height: 40px; border-radius: 12px;
-  display: flex; align-items: center; justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border: 1px solid rgba(255, 255, 255, 0.12);
 
-  &.blue { background: rgba(59, 130, 246, 0.12); color: #60a5fa; }
-  &.green { background: rgba(16, 185, 129, 0.12); color: #34d399; }
-  &.amber { background: rgba(245, 158, 11, 0.12); color: #fbbf24; }
-  &.cyan { background: rgba(34, 211, 238, 0.12); color: #22d3ee; }
+  &.blue {
+    background: rgba(59, 130, 246, 0.12);
+    color: #60a5fa;
+  }
+
+  &.green {
+    background: rgba(16, 185, 129, 0.12);
+    color: #34d399;
+  }
+
+  &.amber {
+    background: rgba(245, 158, 11, 0.12);
+    color: #fbbf24;
+  }
+
+  &.cyan {
+    background: rgba(34, 211, 238, 0.12);
+    color: #22d3ee;
+  }
 }
 
 /* internships list */
@@ -113,7 +144,9 @@ $muted: rgba(255, 255, 255, 0.65);
     color: rgba(96, 165, 250, 0.95);
     text-decoration: none;
 
-    &:hover { text-decoration: underline; }
+    &:hover {
+      text-decoration: underline;
+    }
   }
 }
 
@@ -122,7 +155,9 @@ $muted: rgba(255, 255, 255, 0.65);
   grid-template-columns: repeat(2, minmax(320px, 1fr));
   gap: 14px;
 
-  @media (max-width: 1100px) { grid-template-columns: 1fr; }
+  @media (max-width: 1100px) {
+    grid-template-columns: 1fr;
+  }
 
   .no-data {
     grid-column: 1 / -1;
@@ -155,7 +190,10 @@ $muted: rgba(255, 255, 255, 0.65);
     justify-content: space-between;
     gap: 10px;
 
-    span { color: $muted; font-size: 13px; }
+    span {
+      color: $muted;
+      font-size: 13px;
+    }
   }
 
   input[type="color"] {
@@ -166,13 +204,16 @@ $muted: rgba(255, 255, 255, 0.65);
     border-radius: 10px;
     padding: 0;
   }
+
   .swatch {
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  display: inline-block;
-  border: 1px solid rgba(255, 255, 255, 0.25);
-}}
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+  }
+}
+
 /* internships list header (toggle) */
 
 .panel-header {
@@ -196,14 +237,8 @@ $muted: rgba(255, 255, 255, 0.65);
 }
 
 
-:host ::ng-deep .only-active-toggle .mdc-form-field > label {
+:host ::ng-deep .only-active-toggle .mdc-form-field>label {
   white-space: nowrap;
   margin: 0;
+  color: #fff !important;
 }
-
-
-
-
-
-
-

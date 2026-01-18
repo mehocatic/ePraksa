@@ -1,8 +1,10 @@
 <div class="create-internship">
   <div class="topbar">
     <div class="title">
-      <h1>{{ 'COMPANY_INTERNSHIP_CREATE.TITLE' | translate }}</h1>
-      <p>{{ 'COMPANY_INTERNSHIP_CREATE.SUBTITLE' | translate }}</p>
+      <h1 *ngIf="!isEditMode">{{ 'COMPANY_INTERNSHIP_CREATE.TITLE' | translate }}</h1>
+      <h1 *ngIf="isEditMode">{{ 'COMPANY_INTERNSHIP_CREATE.TITLE_EDIT' | translate }}</h1>
+      <p *ngIf="!isEditMode">{{ 'COMPANY_INTERNSHIP_CREATE.SUBTITLE' | translate }}</p>
+      <p *ngIf="isEditMode">{{ 'COMPANY_INTERNSHIP_CREATE.SUBTITLE_EDIT' | translate }}</p>
     </div>
 
     <div class="actions">

@@ -69,7 +69,7 @@ export class StudentApplicationsComponent implements OnInit {
   onCancel(app: StudentInternshipDto): void {
     const dialogRef = this.dialog.open(FitConfirmDialogComponent, {
       data: {
-        title: 'Stožiraj prijavu',
+        title: 'Povuci prijavu',
         message: `Da li ste sigurni da želite otkazati prijavu za "${app.internshipName}"?`,
         type: DialogType.WARNING,
         buttons: [

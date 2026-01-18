@@ -14,10 +14,9 @@ const routes: Routes = [
       { path: '', redirectTo: 'dashboard', pathMatch: 'full' },
       { path: 'dashboard', component: CompanyDashboardComponent },
       { path: 'internships/create', component: CompanyInternshipCreateComponent },
-       { path: 'internships', component: CompanyInternshipsComponent },
-{ path: 'internships/:id/view', component: CompanyInternshipViewComponent }
-
-//{ path: 'company/internships/:id/edit', component: CompanyInternshipEditComponent },
+      { path: 'internships', component: CompanyInternshipsComponent },
+      { path: 'internships/:id/view', component: CompanyInternshipViewComponent },
+      { path: 'internships/:id/edit', component: CompanyInternshipCreateComponent },
 
       // { path: 'applications', component: CompanyApplicationsComponent },
       // { path: 'profile', component: CompanyProfileComponent },
@@ -30,4 +29,4 @@ const routes: Routes = [
   imports: [RouterModule.forChild(routes)],
   exports: [RouterModule]
 })
-export class CompanyRoutingModule {}
+export class CompanyRoutingModule { }

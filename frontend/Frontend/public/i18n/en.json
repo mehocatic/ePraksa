@@ -308,6 +308,25 @@
       "APPEARANCE_TITLE": "Appearance"
     }
   },
+  "COMPANY_INTERNSHIPS": {
+    "TITLE": "My Internships",
+    "SUBTITLE": "Manage and track your internship postings",
+    "CREATE_NEW": "Add New Internship",
+    "ONLY_ACTIVE": "Only Active"
+  },
+  "COMPANY_INTERNSHIP_CREATE": {
+    "TITLE": "Create Internship",
+    "TITLE_EDIT": "Edit Internship",
+    "SUBTITLE": "Fill in the details to post a new internship opportunity",
+    "SUBTITLE_EDIT": "Update internship details",
+    "FIELDS": {
+      "NAME": "Position Name*",
+      "LOCATION": "Location*",
+      "DURATION_MONTHS": "Duration (Months)*",
+      "DESCRIPTION": "Description*",
+      "IS_ACTIVE": "Is Active"
+    }
+  },
   "STUDENT_PROFILE": {
     "TITLE": "My Profile",
     "SUBTITLE": "Manage your personal data and CV",
