@@ -60192,3 +60192,71 @@ startxref
   Status: 401
   Duration: 0 ms
 
+[][2026-01-18 16:53:37 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 401
+  Duration: 17 ms
+
+[][2026-01-18 16:53:37 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 401
+  Duration: 11 ms
+
+[][2026-01-18 16:53:37 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 401
+  Duration: 8 ms
+
+[][2026-01-18 16:53:37 INF] HTTP Request/Response Log:
+  Path: /api/auth/refresh
+  Method: POST
+  Status: 200
+  Duration: 203 ms
+  Request Body: {"refreshToken":"q-h6zLzNUoYLNj7lE7P-dDUa8XeMBrK6qb-f41dPmsKkqGnuSRiQAmbaeYT6hvR9Ervwu_3-Qew5gmZhM6O0Og","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiI2IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoibWVoby5jYXRpY0BlZHUuZml0LmJhIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJ0cnVlIiwiaWF0IjoxNzY4NzUxNjE3LCJqdGkiOiIwYjg5Njk5MTcwMGY0Y2Q4YjE1NWI1OTcxYTJiODZkOSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODc1MTYxNywiZXhwIjoxNzY4NzUyODE3LCJpc3MiOiJlUHJha3NhLkFwaSJ9.PwNBTy58EzIRjSdQLQjlIsvdQeupXQ2-eF3Jfq2DXLI","refreshToken":"QQmof9WzHgBGv6mk9p3k5uBaUDZ3aOcIKD2UAUbFj5vo60SbtOrR0jYXIxXLK05qbDD_MJPraNyvMVzunetmng","accessTokenExpiresAtUtc":"2026-01-18T16:13:37.7948845Z","refreshTokenExpiresAtUtc":"2026-02-01T15:53:37.7948845Z"}
+
+[][2026-01-18 16:53:37 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 48 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":false,"companyId":1,"companyName":"Company Test","technologyNames":[]},{"id":2,"name":"Backend Java Intern","description":"Junior Java Developer","durationMonths":2,"location":"Sanski Most","datePosted":"2026-01-17T18:55:43.9787031","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]},{"id":3,"name":"SQL Intern","description":"Junior SQL Developer","durationMonths":2,"location":"Remote","datePosted":"2026-01-18T09:25:30.0793705","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]},{"id":5,"name":"Webflow Developer","description":"Webflow Developer.\nSkills: JS, Spline, Superbase","durationMonths":3,"location":"Remote","datePosted":"2026-01-18T10:07:15.1714037","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]},{"id":4,"name":"Software Engineer Intern","description":"Senior Engineer","durationMonths":3,"location":"Sarajevo","datePosted":"2026-01-18T10:06:07.7788001","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]}]
+
+[][2026-01-18 16:53:37 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 75 ms
+  Response Body: [{"id":1,"name":"Company Test","description":"","website":"","cityId":null,"cityName":null,"userId":4,"userEmail":"companytest@gmail.com"},{"id":2,"name":"Gat Technology","description":"","website":"","cityId":null,"cityName":null,"userId":7,"userEmail":"gat@gmail.com"},{"id":3,"name":"Code Nova","description":"","website":"","cityId":null,"cityName":null,"userId":8,"userEmail":"codenova@gmail.com"}]
+
+[][2026-01-18 16:53:37 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 80 ms
+  Response Body: {"totalItems":6,"items":[{"id":2,"name":"Backend Java Intern","description":"Junior Java Developer","durationMonths":2,"location":"Sanski Most","datePosted":"2026-01-17T18:55:43.9787031","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]},{"id":3,"name":"SQL Intern","description":"Junior SQL Developer","durationMonths":2,"location":"Remote","datePosted":"2026-01-18T09:25:30.0793705","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]},{"id":4,"name":"Software Engineer Intern","description":"Senior Engineer","durationMonths":3,"location":"Sarajevo","datePosted":"2026-01-18T10:06:07.7788001","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]},{"id":5,"name":"Webflow Developer","description":"Webflow Developer.\nSkills: JS, Spline, Superbase","durationMonths":3,"location":"Remote","datePosted":"2026-01-18T10:07:15.1714037","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]},{"id":6,"name":"PHP Developer Intern","description":"Junior/Medior PHP Developer","durationMonths":5,"location":"Mostar","datePosted":"2026-01-18T11:32:40.6909691","dateEnd":null,"isActive":true,"companyId":3,"companyName":"Code Nova","technologyNames":[]},{"id":7,"name":"Flutter Developer","description":"Senior Flutter Intern Developer","durationMonths":4,"location":"Mostar","datePosted":"2026-01-18T11:33:21.7295331","dateEnd":null,"isActive":true,"companyId":3,"companyName":"Code Nova","technologyNames":[]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-18 16:55:31 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 9 ms
+  Response Body: [{"id":1,"name":"Company Test","description":"","website":"","cityId":null,"cityName":null,"userId":4,"userEmail":"companytest@gmail.com"},{"id":2,"name":"Gat Technology","description":"","website":"","cityId":null,"cityName":null,"userId":7,"userEmail":"gat@gmail.com"},{"id":3,"name":"Code Nova","description":"","website":"","cityId":null,"cityName":null,"userId":8,"userEmail":"codenova@gmail.com"}]
+
+[][2026-01-18 16:55:31 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 16 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":false,"companyId":1,"companyName":"Company Test","technologyNames":[]},{"id":2,"name":"Backend Java Intern","description":"Junior Java Developer","durationMonths":2,"location":"Sanski Most","datePosted":"2026-01-17T18:55:43.9787031","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]},{"id":3,"name":"SQL Intern","description":"Junior SQL Developer","durationMonths":2,"location":"Remote","datePosted":"2026-01-18T09:25:30.0793705","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]},{"id":5,"name":"Webflow Developer","description":"Webflow Developer.\nSkills: JS, Spline, Superbase","durationMonths":3,"location":"Remote","datePosted":"2026-01-18T10:07:15.1714037","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]},{"id":4,"name":"Software Engineer Intern","description":"Senior Engineer","durationMonths":3,"location":"Sarajevo","datePosted":"2026-01-18T10:06:07.7788001","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]}]
+
+[][2026-01-18 16:55:31 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 17 ms
+  Response Body: {"totalItems":6,"items":[{"id":2,"name":"Backend Java Intern","description":"Junior Java Developer","durationMonths":2,"location":"Sanski Most","datePosted":"2026-01-17T18:55:43.9787031","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]},{"id":3,"name":"SQL Intern","description":"Junior SQL Developer","durationMonths":2,"location":"Remote","datePosted":"2026-01-18T09:25:30.0793705","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]},{"id":4,"name":"Software Engineer Intern","description":"Senior Engineer","durationMonths":3,"location":"Sarajevo","datePosted":"2026-01-18T10:06:07.7788001","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]},{"id":5,"name":"Webflow Developer","description":"Webflow Developer.\nSkills: JS, Spline, Superbase","durationMonths":3,"location":"Remote","datePosted":"2026-01-18T10:07:15.1714037","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]},{"id":6,"name":"PHP Developer Intern","description":"Junior/Medior PHP Developer","durationMonths":5,"location":"Mostar","datePosted":"2026-01-18T11:32:40.6909691","dateEnd":null,"isActive":true,"companyId":3,"companyName":"Code Nova","technologyNames":[]},{"id":7,"name":"Flutter Developer","description":"Senior Flutter Intern Developer","durationMonths":4,"location":"Mostar","datePosted":"2026-01-18T11:33:21.7295331","dateEnd":null,"isActive":true,"companyId":3,"companyName":"Code Nova","technologyNames":[]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
