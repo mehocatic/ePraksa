@@ -4281,7 +4281,6 @@ C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_
 C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa..EADE3D3A.Up2Date
 C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ePraksa.API.genruntimeconfig.cache
 C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\obj\Debug\net8.0\ref\ePraksa.API.dll

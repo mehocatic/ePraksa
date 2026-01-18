@@ -1,0 +1,61 @@
+<div class="apply-modal-advanced">
+    <div class="modal-header">
+        <div class="icon-container">
+            <mat-icon class="main-icon">{{ data.isEdit ? 'edit_note' : 'assignment' }}</mat-icon>
+        </div>
+        <h2 class="modal-title">{{ data.isEdit ? 'Izmjena prijave' : 'Prijava za praksu' }}</h2>
+    </div>
+
+    <mat-dialog-content>
+        <!-- Internship Info -->
+        <div class="internship-info">
+            <h3 class="internship-name">{{ data.internship.name }}</h3>
+            <p class="company-name">{{ data.internship.companyName }}</p>
+        </div>
+
+        <!-- Instructions -->
+        <p class="instructions">
+            {{ data.isEdit
+            ? 'Možete izmijeniti svoje motivaciono pismo prije nego što kompanija pregleda vašu prijavu.'
+            : 'Napišite kratko motivaciono pismo kako biste povećali svoje šanse za prijem.'
+            }}
+        </p>
+
+        <!-- Form -->
+        <form [formGroup]="applyForm" class="apply-form">
+            <div class="form-field-group">
+                <div class="label-row">
+                    <label class="field-label"
+                        [class.field-error]="motivationLetter?.invalid && motivationLetter?.touched">
+                        Motivaciono pismo*
+                    </label>
+                    <span class="char-counter" [class.limit-reached]="characterCount >= 2000">
+                        {{ characterCount }}/2000
+                    </span>
+                </div>
+
+                <div class="textarea-wrapper"
+                    [class.error-wrapper]="motivationLetter?.invalid && motivationLetter?.touched">
+                    <textarea formControlName="motivationLetter" placeholder="Zašto ste baš vi idealan kandidat?"
+                        rows="6"></textarea>
+                </div>
+
+                <div class="error-container">
+                    <span class="error-message"
+                        *ngIf="motivationLetter?.invalid && (motivationLetter?.dirty || motivationLetter?.touched)">
+                        <span *ngIf="motivationLetter?.hasError('required')">Motivaciono pismo je obavezno.</span>
+                        <span *ngIf="motivationLetter?.hasError('minlength')">Minimalno 10 karaktera je potrebno.</span>
+                    </span>
+                </div>
+            </div>
+        </form>
+    </mat-dialog-content>
+
+    <mat-dialog-actions align="center" class="modal-actions">
+        <button class="btn-cancel" (click)="onCancel()" [disabled]="isSubmitting">Odustani</button>
+        <button class="btn-submit" (click)="onSubmit()" [disabled]="applyForm.invalid || isSubmitting">
+            <mat-spinner diameter="18" *ngIf="isSubmitting"></mat-spinner>
+            <span>{{ isSubmitting ? 'Čuvanje...' : (data.isEdit ? 'Sačuvaj izmjene' : 'Pošalji prijavu') }}</span>
+        </button>
+    </mat-dialog-actions>
+</div>

@@ -28,7 +28,7 @@ export class AuthFacadeService {
 
   private _currentUser = signal<CurrentUserDto | null>(null);
 
- 
+
   currentUser = this._currentUser.asReadonly();
 
   isAuthenticated = computed(() => !!this._currentUser());
@@ -37,7 +37,7 @@ export class AuthFacadeService {
   isStudent = computed(() => this._currentUser()?.isStudent ?? false);
 
   constructor() {
-  
+
     this.initializeFromToken();
   }
 
@@ -55,29 +55,32 @@ export class AuthFacadeService {
   logout(): Observable<void> {
     const refreshToken = this.storage.getRefreshToken();
 
-    
-    this.clearUserState();
-
-    
     if (!refreshToken) {
+      this.clearUserState();
       return of(void 0);
     }
 
     const payload: LogoutCommand = { refreshToken };
 
-    return this.api.logout(payload).pipe(catchError(() => of(void 0)));
+    return this.api.logout(payload).pipe(
+      tap(() => this.clearUserState()),
+      catchError(() => {
+        this.clearUserState();
+        return of(void 0);
+      })
+    );
   }
 
   refresh(payload: RefreshTokenCommand): Observable<RefreshTokenCommandDto> {
     return this.api.refresh(payload).pipe(
       tap((response: RefreshTokenCommandDto) => {
-        this.storage.saveRefresh(response);        
-        this.decodeAndSetUser(response.accessToken);  
+        this.storage.saveRefresh(response);
+        this.decodeAndSetUser(response.accessToken);
       })
     );
   }
 
- 
+
   redirectToLogin(): void {
     this.clearUserState();
     this.router.navigate(['/login']);
@@ -87,7 +90,7 @@ export class AuthFacadeService {
     return this.storage.getAccessToken();
   }
 
- 
+
   getRefreshToken(): string | null {
     return this.storage.getRefreshToken();
   }

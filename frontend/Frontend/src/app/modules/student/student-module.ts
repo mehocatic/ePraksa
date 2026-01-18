@@ -8,6 +8,8 @@ import { StudentInternshipsComponent } from './student-internships/student-inter
 import { StudentApplicationsComponent } from './student-applications/student-applications.component';
 import { StudentProfileComponent } from './student-profile/student-profile.component';
 import { StudentFavoritesComponent } from './student-favorites/student-favorites.component';
+import { ApplyModalComponent } from './apply-modal/apply-modal.component';
+import { InternshipDetailsComponent } from './internship-details/internship-details.component';
 
 @NgModule({
     declarations: [
@@ -16,7 +18,9 @@ import { StudentFavoritesComponent } from './student-favorites/student-favorites
         StudentInternshipsComponent,
         StudentApplicationsComponent,
         StudentProfileComponent,
-        StudentFavoritesComponent
+        StudentFavoritesComponent,
+        ApplyModalComponent,
+        InternshipDetailsComponent
     ],
     imports: [
         CommonModule,
