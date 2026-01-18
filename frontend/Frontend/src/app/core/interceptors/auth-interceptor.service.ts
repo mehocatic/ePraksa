@@ -22,8 +22,8 @@ const refreshTokenSubject = new BehaviorSubject<string | null>(null);
 export const authInterceptor: HttpInterceptorFn = (req, next) => {
     const auth = inject(AuthFacadeService);
 
-    // 1) Skip auth endpoints (login/refresh/logout)
-    if (isAuthEndpoint(req.url)) {
+    // 1) Skip auth endpoints that don't need tokens (login/refresh)
+    if (isSkipAuthEndpoint(req.url)) {
         return next(req);
     }
 
@@ -52,9 +52,11 @@ export const authInterceptor: HttpInterceptorFn = (req, next) => {
 
 /**
  * Check if URL is an auth endpoint that should not be intercepted.
+ * Login and Refresh should skip token, but Logout needs it.
  */
-function isAuthEndpoint(url: string): boolean {
-    return url.includes('/Auth/');
+function isSkipAuthEndpoint(url: string): boolean {
+    const lowerUrl = url.toLowerCase();
+    return lowerUrl.includes('/auth/login') || lowerUrl.includes('/auth/refresh');
 }
 
 /**

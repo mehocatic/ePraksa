@@ -1,0 +1,69 @@
+<div class="applications-container">
+    <header class="page-header">
+        <h1>My Applications</h1>
+        <p>Track your internship applications and their status</p>
+    </header>
+
+    <div class="loading-state" *ngIf="isLoading">
+        <mat-spinner diameter="48"></mat-spinner>
+        <p>Loading applications...</p>
+    </div>
+
+    <div class="applications-grid" *ngIf="!isLoading && applications.length > 0">
+        <div class="application-card" *ngFor="let app of applications">
+            <div class="card-header">
+                <div class="company-logo">{{ app.companyName.charAt(0) }}</div>
+                <div class="header-info">
+                    <h3>{{ app.internshipName }}</h3>
+                    <p class="company">{{ app.companyName }}</p>
+                </div>
+                <div class="status-badge" [class]="app.statusName?.toLowerCase()">
+                    {{ app.statusName || 'Pending' }}
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="meta-row">
+                    <div class="meta-item">
+                        <mat-icon>place</mat-icon>
+                        <span>{{ app.location }}</span>
+                    </div>
+                    <div class="meta-item">
+                        <mat-icon>schedule</mat-icon>
+                        <span>{{ app.durationMonths }} months</span>
+                    </div>
+                    <div class="meta-item">
+                        <mat-icon>event</mat-icon>
+                        <span>Applied {{ app.applicationDate | date:'mediumDate' }}</span>
+                    </div>
+                </div>
+
+                <div class="motivation-preview" *ngIf="app.motivationLetter">
+                    <h4>Cover Letter</h4>
+                    <p>{{ app.motivationLetter | slice:0:150 }}{{ app.motivationLetter.length > 150 ? '...' : '' }}</p>
+                </div>
+
+                <div class="card-actions"
+                    *ngIf="app.statusId === 1 || app.statusName?.toLowerCase() === 'pending' || !app.statusName">
+                    <button mat-flat-button color="primary" class="btn-edit" (click)="onEdit(app)">
+                        <mat-icon>edit</mat-icon>
+                        Izmijeni
+                    </button>
+                    <button mat-stroked-button color="warn" class="btn-cancel" (click)="onCancel(app)">
+                        <mat-icon>close</mat-icon>
+                        Otkaži
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="no-data-state" *ngIf="!isLoading && applications.length === 0">
+        <mat-icon>assignment</mat-icon>
+        <h3>No Applications Yet</h3>
+        <p>You haven't applied to any internships yet. Browse available internships and start applying!</p>
+        <button mat-flat-button color="primary" routerLink="/student/internships">
+            Browse Internships
+        </button>
+    </div>
+</div>

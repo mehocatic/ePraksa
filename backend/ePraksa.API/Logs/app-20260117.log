@@ -1,0 +1,1086 @@
+[][2026-01-17 18:40:43 INF] ePraksa API started successfully.
+[][2026-01-17 18:40:43 INF] Now listening on: http://localhost:5177
+[][2026-01-17 18:40:43 INF] Application started. Press Ctrl+C to shut down.
+[][2026-01-17 18:40:43 INF] Hosting environment: Development
+[][2026-01-17 18:40:43 INF] Content root path: C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API
+[][2026-01-17 18:40:51 WRN] Failed to determine the https port for redirect.
+[][2026-01-17 18:40:51 INF] HTTP Request/Response Log:
+  Path: /
+  Method: GET
+  Status: 401
+  Duration: 79 ms
+
+[][2026-01-17 18:47:51 INF] HTTP Request/Response Log:
+  Path: /
+  Method: GET
+  Status: 401
+  Duration: 5 ms
+
+[][2026-01-17 18:52:06 INF] ePraksa API started successfully.
+[][2026-01-17 18:52:06 INF] Now listening on: http://localhost:5177
+[][2026-01-17 18:52:06 INF] Application started. Press Ctrl+C to shut down.
+[][2026-01-17 18:52:06 INF] Hosting environment: Development
+[][2026-01-17 18:52:06 INF] Content root path: C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API
+[][2026-01-17 18:53:16 WRN] Failed to determine the https port for redirect.
+[][2026-01-17 18:53:17 WRN] [SLOW REQUEST] /api/auth/login took 549 ms
+[][2026-01-17 18:53:17 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 549 ms
+  Request Body: {
+  "email": "meho.catic@edu.fit.ba",
+  "password": "Meho123!",
+  "fingerprint": "local"
+}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiI2IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoibWVoby5jYXRpY0BlZHUuZml0LmJhIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJ0cnVlIiwiaWF0IjoxNzY4NjcyMzk2LCJqdGkiOiIxODQ3YjljNDJhZWU0ODkwYTc5OGFlYWM0ZTZlODMyOSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODY3MjM5NiwiZXhwIjoxNzY4NjczNTk2LCJpc3MiOiJlUHJha3NhLkFwaSJ9.sxoIJTsQEPEiuil3Ch_N-5dlrJqXUhSsjDQjNk6qicU","refreshToken":"cV243z79hqt1qRYa9yww6qiMMklTaQpjKLgvGyIa1UQqTbRUA_enVw8M_hAbjTOHNkDktiq-ZVTHcaHtwz7Nfg","expiresAtUtc":"2026-01-31T17:53:16.8530271Z"}
+
+[][2026-01-17 18:53:31 INF] HTTP Request/Response Log:
+  Path: /api/Cities
+  Method: GET
+  Status: 200
+  Duration: 109 ms
+  Response Body: [{"id":4,"name":"Banja Luka"},{"id":2,"name":"Mostar"},{"id":6,"name":"Sanski Most"},{"id":1,"name":"Sarajevo"},{"id":3,"name":"Tuzla"},{"id":5,"name":"Zenica"}]
+
+[][2026-01-17 18:53:43 INF] HTTP Request/Response Log:
+  Path: /api/StudentInternships
+  Method: POST
+  Status: 200
+  Duration: 66 ms
+  Request Body: {
+  "internshipId": 0,
+  "motivationLetter": "string"
+}
+
+[][2026-01-17 18:53:43 ERR] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: Internship with ID 0 not found.
+   at ePraksa.Application.Modules.StudentInternships.Commands.Create.CreateStudentInternshipCommandHandler.Handle(CreateStudentInternshipCommand request, CancellationToken cancellationToken) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Modules\StudentInternships\Commands\Create\CreateStudentInternshipCommandHandler.cs:line 37
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.StudentInternshipsController.Create(CreateStudentInternshipCommand command) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\StudentInternshipsController.cs:line 24
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 18:53:43 ERR] Unhandled exception. Path: /api/StudentInternships, Method: POST, TraceId: 00-0d1f8165b4c1137513e08b61136c7a23-74cbf7d7a4061f77-00, User: anonymous
+System.Collections.Generic.KeyNotFoundException: Internship with ID 0 not found.
+   at ePraksa.Application.Modules.StudentInternships.Commands.Create.CreateStudentInternshipCommandHandler.Handle(CreateStudentInternshipCommand request, CancellationToken cancellationToken) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Modules\StudentInternships\Commands\Create\CreateStudentInternshipCommandHandler.cs:line 37
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.StudentInternshipsController.Create(CreateStudentInternshipCommand command) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\StudentInternshipsController.cs:line 24
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 18:53:48 INF] HTTP Request/Response Log:
+  Path: /api/StudentInternships
+  Method: GET
+  Status: 200
+  Duration: 78 ms
+  Response Body: [{"id":20,"internshipId":1,"internshipName":"Backend Intern","companyName":"Company Test","location":"Sanski Most","durationMonths":3,"applicationDate":"2026-01-16T10:03:50.9059797","statusName":"Pending","motivationLetter":"asjuaksaks"}]
+
+[][2026-01-17 18:53:57 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: POST
+  Status: 200
+  Duration: 36 ms
+  Request Body: {
+  "userId": 0,
+  "firstName": "string",
+  "lastName": "string",
+  "birthDate": "2026-01-17T17:53:56.789Z",
+  "faculty": "string",
+  "cityId": 0
+}
+
+[][2026-01-17 18:53:57 ERR] An unhandled exception has occurred while executing the request.
+FluentValidation.ValidationException: Validation failed: 
+ -- UserId: User ID is required. Severity: Error
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 17
+   at ePraksa.API.Controllers.StudentProfilesController.Create(CreateStudentProfileCommand command, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\StudentProfileController.cs:line 55
+   at lambda_method381(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 18:53:57 ERR] Unhandled exception. Path: /api/StudentProfiles, Method: POST, TraceId: 00-a98447a90df89812d0272c4daa6f11b1-39e547e031cdd636-00, User: anonymous
+FluentValidation.ValidationException: Validation failed: 
+ -- UserId: User ID is required. Severity: Error
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 17
+   at ePraksa.API.Controllers.StudentProfilesController.Create(CreateStudentProfileCommand command, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\StudentProfileController.cs:line 55
+   at lambda_method381(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 18:53:59 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: POST
+  Status: 200
+  Duration: 2 ms
+  Request Body: {
+  "userId": 0,
+  "firstName": "string",
+  "lastName": "string",
+  "birthDate": "2026-01-17T17:53:56.789Z",
+  "faculty": "string",
+  "cityId": 0
+}
+
+[][2026-01-17 18:53:59 ERR] An unhandled exception has occurred while executing the request.
+FluentValidation.ValidationException: Validation failed: 
+ -- UserId: User ID is required. Severity: Error
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 17
+   at ePraksa.API.Controllers.StudentProfilesController.Create(CreateStudentProfileCommand command, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\StudentProfileController.cs:line 55
+   at lambda_method381(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 18:53:59 ERR] Unhandled exception. Path: /api/StudentProfiles, Method: POST, TraceId: 00-2faba9fb674db6d7b09d8579cb68730c-cfa064c200fdae5e-00, User: anonymous
+FluentValidation.ValidationException: Validation failed: 
+ -- UserId: User ID is required. Severity: Error
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 17
+   at ePraksa.API.Controllers.StudentProfilesController.Create(CreateStudentProfileCommand command, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\StudentProfileController.cs:line 55
+   at lambda_method381(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 18:54:04 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: GET
+  Status: 200
+  Duration: 100 ms
+  Response Body: [{"id":1,"userId":5,"firstName":"Student","lastName":"Test","birthDate":"2004-06-15T22:00:00","faculty":"FIT Mostar","cityId":4,"technologies":[],"cvFilePath":null,"cvFileName":null,"cvUploadDate":null},{"id":2,"userId":6,"firstName":"Meho","lastName":"Catic","birthDate":null,"faculty":"","cityId":null,"technologies":[],"cvFilePath":null,"cvFileName":null,"cvUploadDate":null}]
+
+[][2026-01-17 19:26:32 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: GET
+  Status: 401
+  Duration: 11 ms
+
+[][2026-01-17 19:31:10 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 184 ms
+  Request Body: {"email":"meho.catic@edu.fit.ba","password":"Meho123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiI2IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoibWVoby5jYXRpY0BlZHUuZml0LmJhIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJ0cnVlIiwiaWF0IjoxNzY4Njc0NjcwLCJqdGkiOiIyM2RkNjhmOGRjZTA0NTZlYTY5MWJjYjY4NmFmZWU4ZCIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODY3NDY3MCwiZXhwIjoxNzY4Njc1ODcwLCJpc3MiOiJlUHJha3NhLkFwaSJ9.DnVzSx85zg_BufTdpBdH0aSZ4-EYZw4_hbP3uMnJds0","refreshToken":"uQZ76xHqvU4c29u1HKhzJJnY22NLSmZu8XbAb702uRlceUUnFtf6GN9TEclSR4f2ue8hcEw3aPkp0rINT1TVPg","expiresAtUtc":"2026-01-31T18:31:10.5319432Z"}
+
+[][2026-01-17 19:32:43 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 42 ms
+  Response Body: [{"id":1,"name":"Company Test","description":"","website":"","cityId":null,"cityName":null,"userId":4,"userEmail":"companytest@gmail.com"}]
+
+[][2026-01-17 19:32:43 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 72 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}]
+
+[][2026-01-17 19:32:43 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-17 19:32:43 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-17 19:32:43 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 132 ms
+  Response Body: {"totalItems":1,"items":[{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-17 19:40:47 INF] HTTP Request/Response Log:
+  Path: /api/StudentInternships
+  Method: POST
+  Status: 200
+  Duration: 171 ms
+  Request Body: {"internshipId":1,"motivationLetter":"I am very interested in this Backend Intern position. I have strong skills in .NET and Angular, and I believe I would be a great fit for your team at Company Test. Thank you for considering my application."}
+
+[][2026-01-17 19:40:47 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: You have already applied to this internship.
+   at ePraksa.Application.Modules.StudentInternships.Commands.Create.CreateStudentInternshipCommandHandler.Handle(CreateStudentInternshipCommand request, CancellationToken cancellationToken) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Modules\StudentInternships\Commands\Create\CreateStudentInternshipCommandHandler.cs:line 45
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.StudentInternshipsController.Create(CreateStudentInternshipCommand command) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\StudentInternshipsController.cs:line 24
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 19:40:47 ERR] Unhandled exception. Path: /api/StudentInternships, Method: POST, TraceId: 00-f42436734dd77d46e2cdbcc053958bd2-26ce63525f5e53d2-00, User: anonymous
+System.InvalidOperationException: You have already applied to this internship.
+   at ePraksa.Application.Modules.StudentInternships.Commands.Create.CreateStudentInternshipCommandHandler.Handle(CreateStudentInternshipCommand request, CancellationToken cancellationToken) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Modules\StudentInternships\Commands\Create\CreateStudentInternshipCommandHandler.cs:line 45
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.StudentInternshipsController.Create(CreateStudentInternshipCommand command) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\StudentInternshipsController.cs:line 24
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 19:42:01 INF] HTTP Request/Response Log:
+  Path: /api/StudentInternships
+  Method: POST
+  Status: 200
+  Duration: 27 ms
+  Request Body: {"internshipId":1,"motivationLetter":"I am very interested in this Backend Intern position. I have strong skills in .NET and Angular, and I believe I would be a great fit for your team at Company Test. Thank you for considering my application."}
+
+[][2026-01-17 19:42:01 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: You have already applied to this internship.
+   at ePraksa.Application.Modules.StudentInternships.Commands.Create.CreateStudentInternshipCommandHandler.Handle(CreateStudentInternshipCommand request, CancellationToken cancellationToken) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Modules\StudentInternships\Commands\Create\CreateStudentInternshipCommandHandler.cs:line 45
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.StudentInternshipsController.Create(CreateStudentInternshipCommand command) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\StudentInternshipsController.cs:line 24
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 19:42:01 ERR] Unhandled exception. Path: /api/StudentInternships, Method: POST, TraceId: 00-83b3054ebed4261e1ad2c7d706e51b69-71b5d513cc682872-00, User: anonymous
+System.InvalidOperationException: You have already applied to this internship.
+   at ePraksa.Application.Modules.StudentInternships.Commands.Create.CreateStudentInternshipCommandHandler.Handle(CreateStudentInternshipCommand request, CancellationToken cancellationToken) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Modules\StudentInternships\Commands\Create\CreateStudentInternshipCommandHandler.cs:line 45
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.StudentInternshipsController.Create(CreateStudentInternshipCommand command) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\StudentInternshipsController.cs:line 24
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 19:47:05 INF] HTTP Request/Response Log:
+  Path: /api/StudentInternships
+  Method: GET
+  Status: 200
+  Duration: 59 ms
+  Response Body: [{"id":20,"internshipId":1,"internshipName":"Backend Intern","companyName":"Company Test","location":"Sanski Most","durationMonths":3,"applicationDate":"2026-01-16T10:03:50.9059797","statusName":"Pending","motivationLetter":"asjuaksaks"}]
+
+[][2026-01-17 19:48:18 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 58 ms
+  Response Body: [{"id":1,"name":"Company Test","description":"","website":"","cityId":null,"cityName":null,"userId":4,"userEmail":"companytest@gmail.com"}]
+
+[][2026-01-17 19:48:18 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 76 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}]
+
+[][2026-01-17 19:48:18 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 92 ms
+  Response Body: {"totalItems":1,"items":[{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-17 19:48:23 INF] HTTP Request/Response Log:
+  Path: /api/StudentInternships
+  Method: POST
+  Status: 200
+  Duration: 13 ms
+  Request Body: {"internshipId":1,"motivationLetter":"assssssssssssssssssssssssssssssssssssssssssssssssssssssssssss"}
+
+[][2026-01-17 19:48:23 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: You have already applied to this internship.
+   at ePraksa.Application.Modules.StudentInternships.Commands.Create.CreateStudentInternshipCommandHandler.Handle(CreateStudentInternshipCommand request, CancellationToken cancellationToken) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Modules\StudentInternships\Commands\Create\CreateStudentInternshipCommandHandler.cs:line 45
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.StudentInternshipsController.Create(CreateStudentInternshipCommand command) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\StudentInternshipsController.cs:line 24
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 19:48:23 ERR] Unhandled exception. Path: /api/StudentInternships, Method: POST, TraceId: 00-a248988da9f3d75cf61fd8dc98029e41-0be14ddbf4e79f76-00, User: anonymous
+System.InvalidOperationException: You have already applied to this internship.
+   at ePraksa.Application.Modules.StudentInternships.Commands.Create.CreateStudentInternshipCommandHandler.Handle(CreateStudentInternshipCommand request, CancellationToken cancellationToken) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Modules\StudentInternships\Commands\Create\CreateStudentInternshipCommandHandler.cs:line 45
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at ePraksa.API.Controllers.StudentInternshipsController.Create(CreateStudentInternshipCommand command) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\StudentInternshipsController.cs:line 24
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 19:48:27 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 21 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}]
+
+[][2026-01-17 19:48:27 INF] HTTP Request/Response Log:
+  Path: /api/Internships/1
+  Method: GET
+  Status: 200
+  Duration: 145 ms
+  Response Body: {"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}
+
+[][2026-01-17 19:48:29 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships/1
+  Method: DELETE
+  Status: 204
+  Duration: 87 ms
+
+[][2026-01-17 19:48:30 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 50 ms
+  Request Body: {"internshipId":1}
+  Response Body: 2
+
+[][2026-01-17 19:49:22 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 14 ms
+  Response Body: [{"id":1,"name":"Company Test","description":"","website":"","cityId":null,"cityName":null,"userId":4,"userEmail":"companytest@gmail.com"}]
+
+[][2026-01-17 19:49:22 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 35 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}]
+
+[][2026-01-17 19:49:22 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 42 ms
+  Response Body: {"totalItems":1,"items":[{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-17 19:51:36 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 401
+  Duration: 5 ms
+
+[][2026-01-17 19:51:36 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 401
+  Duration: 0 ms
+
+[][2026-01-17 19:51:36 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 401
+  Duration: 1 ms
+
+[][2026-01-17 19:51:36 INF] HTTP Request/Response Log:
+  Path: /api/auth/refresh
+  Method: POST
+  Status: 200
+  Duration: 93 ms
+  Request Body: {"refreshToken":"uQZ76xHqvU4c29u1HKhzJJnY22NLSmZu8XbAb702uRlceUUnFtf6GN9TEclSR4f2ue8hcEw3aPkp0rINT1TVPg","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiI2IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoibWVoby5jYXRpY0BlZHUuZml0LmJhIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJ0cnVlIiwiaWF0IjoxNzY4Njc1ODk2LCJqdGkiOiI0YWQyNDQyYWM0NzA0MzM4YTkxYzJmZDEyNGVlN2QxOCIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODY3NTg5NiwiZXhwIjoxNzY4Njc3MDk2LCJpc3MiOiJlUHJha3NhLkFwaSJ9.YjArLmkyUyo8A2aFcpSfSFnUoH5vBjw0ABiD8JloOS8","refreshToken":"mrxKiv7YN3FF9_ksXXQYeDZYIydDFAtbRJU4dj3djC_q03JEZ3lS1QefTmY-9vWMutaaaz_YOPqfZ14o-eJoFA","accessTokenExpiresAtUtc":"2026-01-17T19:11:36.2705734Z","refreshTokenExpiresAtUtc":"2026-01-31T18:51:36.2705734Z"}
+
+[][2026-01-17 19:51:36 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 8 ms
+  Response Body: [{"id":1,"name":"Company Test","description":"","website":"","cityId":null,"cityName":null,"userId":4,"userEmail":"companytest@gmail.com"}]
+
+[][2026-01-17 19:51:36 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 16 ms
+  Response Body: {"totalItems":1,"items":[{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-17 19:51:36 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 16 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}]
+
+[][2026-01-17 19:51:53 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 7 ms
+  Response Body: [{"id":1,"name":"Company Test","description":"","website":"","cityId":null,"cityName":null,"userId":4,"userEmail":"companytest@gmail.com"}]
+
+[][2026-01-17 19:51:53 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 16 ms
+  Response Body: {"totalItems":1,"items":[{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-17 19:51:53 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 18 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}]
+
+[][2026-01-17 19:52:06 INF] HTTP Request/Response Log:
+  Path: /api/Internships/1
+  Method: GET
+  Status: 401
+  Duration: 1 ms
+
+[][2026-01-17 19:52:06 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 401
+  Duration: 53 ms
+
+[][2026-01-17 19:52:06 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 401
+  Duration: 17 ms
+
+[][2026-01-17 19:52:06 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 401
+  Duration: 15 ms
+
+[][2026-01-17 19:52:06 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 401
+  Duration: 0 ms
+
+[][2026-01-17 19:52:39 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 78 ms
+  Request Body: {"email":"admin@epraksa.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoidHJ1ZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODY3NTk1OSwianRpIjoiYzM2OWIyYTI4M2Y3NDdlYWFlODc5ZmFiNmYyZjI0OWEiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3Njg2NzU5NTksImV4cCI6MTc2ODY3NzE1OSwiaXNzIjoiZVByYWtzYS5BcGkifQ.Sswq5AU7DSWdle-mjGPY7zcYUW_MJ_2peVf52XeWvlw","refreshToken":"bWBJqk6i3thzJPgeehsUbUbfML_h31a-WjcGosl0H_zVP_jGmu4jYs7EtADlZvRD6aNngJRF8F3mQ48ewDBuCA","expiresAtUtc":"2026-01-31T18:52:39.385341Z"}
+
+[][2026-01-17 19:52:39 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: GET
+  Status: 200
+  Duration: 15 ms
+  Response Body: [{"id":6,"email":"meho.catic@edu.fit.ba","userType":"Student","isEnabled":true},{"id":5,"email":"studenttest@gmail.com","userType":"Student","isEnabled":true},{"id":4,"email":"companytest@gmail.com","userType":"Company","isEnabled":true},{"id":3,"email":"student@epraksa.local","userType":"student","isEnabled":true},{"id":2,"email":"company@epraksa.local","userType":"company","isEnabled":true},{"id":1,"email":"admin@epraksa.local","userType":"admin","isEnabled":true}]
+
+[][2026-01-17 19:52:40 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: GET
+  Status: 200
+  Duration: 8 ms
+  Response Body: [{"id":1,"userId":5,"firstName":"Student","lastName":"Test","birthDate":"2004-06-15T22:00:00","faculty":"FIT Mostar","cityId":4,"technologies":[],"cvFilePath":null,"cvFileName":null,"cvUploadDate":null},{"id":2,"userId":6,"firstName":"Meho","lastName":"Catic","birthDate":null,"faculty":"","cityId":null,"technologies":[],"cvFilePath":null,"cvFileName":null,"cvUploadDate":null}]
+
+[][2026-01-17 19:52:40 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: GET
+  Status: 200
+  Duration: 3 ms
+  Response Body: [{"id":1,"userId":5,"firstName":"Student","lastName":"Test","birthDate":"2004-06-15T22:00:00","faculty":"FIT Mostar","cityId":4,"technologies":[],"cvFilePath":null,"cvFileName":null,"cvUploadDate":null},{"id":2,"userId":6,"firstName":"Meho","lastName":"Catic","birthDate":null,"faculty":"","cityId":null,"technologies":[],"cvFilePath":null,"cvFileName":null,"cvUploadDate":null}]
+
+[][2026-01-17 19:52:41 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-17 19:52:41 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-17 19:52:41 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 30 ms
+  Response Body: {"totalItems":1,"items":[{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-17 19:52:47 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 6 ms
+  Response Body: [{"id":1,"name":"Company Test","description":"","website":"","cityId":null,"cityName":null,"userId":4,"userEmail":"companytest@gmail.com"}]
+
+[][2026-01-17 19:52:47 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 4 ms
+  Response Body: [{"id":1,"name":"Company Test","description":"","website":"","cityId":null,"cityName":null,"userId":4,"userEmail":"companytest@gmail.com"}]
+
+[][2026-01-17 19:52:47 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: GET
+  Status: 200
+  Duration: 4 ms
+  Response Body: [{"id":1,"userId":5,"firstName":"Student","lastName":"Test","birthDate":"2004-06-15T22:00:00","faculty":"FIT Mostar","cityId":4,"technologies":[],"cvFilePath":null,"cvFileName":null,"cvUploadDate":null},{"id":2,"userId":6,"firstName":"Meho","lastName":"Catic","birthDate":null,"faculty":"","cityId":null,"technologies":[],"cvFilePath":null,"cvFileName":null,"cvUploadDate":null}]
+
+[][2026-01-17 19:52:47 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles
+  Method: GET
+  Status: 200
+  Duration: 2 ms
+  Response Body: [{"id":1,"userId":5,"firstName":"Student","lastName":"Test","birthDate":"2004-06-15T22:00:00","faculty":"FIT Mostar","cityId":4,"technologies":[],"cvFilePath":null,"cvFileName":null,"cvUploadDate":null},{"id":2,"userId":6,"firstName":"Meho","lastName":"Catic","birthDate":null,"faculty":"","cityId":null,"technologies":[],"cvFilePath":null,"cvFileName":null,"cvUploadDate":null}]
+
+[][2026-01-17 19:52:49 INF] HTTP Request/Response Log:
+  Path: /api/auth/logout
+  Method: POST
+  Status: 401
+  Duration: 0 ms
+  Request Body: {"refreshToken":"bWBJqk6i3thzJPgeehsUbUbfML_h31a-WjcGosl0H_zVP_jGmu4jYs7EtADlZvRD6aNngJRF8F3mQ48ewDBuCA"}
+
+[][2026-01-17 19:53:07 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 5 ms
+  Request Body: {"email":"gat@gmail.com","password":"Gaz123!","fingerprint":null}
+
+[][2026-01-17 19:53:07 ERR] An unhandled exception has occurred while executing the request.
+ePraksa.Application.Common.Exceptions.ePraksaNotFoundException: Korisnik nije pronaðen ili je onemoguæen.
+   at LoginCommandHandler.Handle(LoginCommand request, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Modules\Auth\Commands\Login\LoginCommandHandler.cs:line 13
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Login(LoginCommand command, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\AuthController.cs:line 13
+   at lambda_method12(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 19:53:07 ERR] Unhandled exception. Path: /api/auth/login, Method: POST, TraceId: 00-4426dab16d34c9c47641a8a2b389d287-04c6f1ba99d7f59a-00, User: anonymous
+ePraksa.Application.Common.Exceptions.ePraksaNotFoundException: Korisnik nije pronaðen ili je onemoguæen.
+   at LoginCommandHandler.Handle(LoginCommand request, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Modules\Auth\Commands\Login\LoginCommandHandler.cs:line 13
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Login(LoginCommand command, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\AuthController.cs:line 13
+   at lambda_method12(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 19:53:10 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 4 ms
+  Request Body: {"email":"gat@gmail.com","password":"Gat123!","fingerprint":null}
+
+[][2026-01-17 19:53:10 ERR] An unhandled exception has occurred while executing the request.
+ePraksa.Application.Common.Exceptions.ePraksaNotFoundException: Korisnik nije pronaðen ili je onemoguæen.
+   at LoginCommandHandler.Handle(LoginCommand request, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Modules\Auth\Commands\Login\LoginCommandHandler.cs:line 13
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Login(LoginCommand command, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\AuthController.cs:line 13
+   at lambda_method12(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 19:53:10 ERR] Unhandled exception. Path: /api/auth/login, Method: POST, TraceId: 00-fb0209eb068fabb3a7b59468f0c76af8-f94d0fc98da13f02-00, User: anonymous
+ePraksa.Application.Common.Exceptions.ePraksaNotFoundException: Korisnik nije pronaðen ili je onemoguæen.
+   at LoginCommandHandler.Handle(LoginCommand request, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Modules\Auth\Commands\Login\LoginCommandHandler.cs:line 13
+   at ePraksa.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Login(LoginCommand command, CancellationToken ct) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Controllers\AuthController.cs:line 13
+   at lambda_method12(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at ePraksa.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\meho\OneDrive - Faculty of Information Technologies\Desktop\ePraksa_CV_Upload\ePraksa\backend\ePraksa.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-01-17 19:53:28 INF] HTTP Request/Response Log:
+  Path: /api/users
+  Method: POST
+  Status: 200
+  Duration: 116 ms
+  Request Body: {"email":"gat@gmail.com","password":"Gat123!","userType":"Company"}
+  Response Body: {"id":7,"email":"gat@gmail.com","userType":"Company"}
+
+[][2026-01-17 19:53:29 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 72 ms
+  Request Body: {"email":"gat@gmail.com","password":"Gat123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI3IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiI3IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiZ2F0QGdtYWlsLmNvbSIsImlzX2FkbWluIjoiZmFsc2UiLCJpc19jb21wYW55IjoidHJ1ZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODY3NjAwOSwianRpIjoiZTFhODZjODNiZTFiNGM4Mjg4NTExNmNjNjVkOTBmMzQiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3Njg2NzYwMDksImV4cCI6MTc2ODY3NzIwOSwiaXNzIjoiZVByYWtzYS5BcGkifQ.3xp_P3rxpHJhM6K0Wmx5rI5IJAXiO539MisqQf9zoWc","refreshToken":"zE0_YkNJzsvrNAWXLsJK1m6uxcRwE6r3h2RAGLV0RcQRYO2sAt_ItUybXUXyFQEtSXDBmbZKI236VAbpgvdGtw","expiresAtUtc":"2026-01-31T18:53:29.0434075Z"}
+
+[][2026-01-17 19:53:29 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: POST
+  Status: 200
+  Duration: 42 ms
+  Request Body: {"userId":7,"name":"Gat Technology","website":"","description":""}
+  Response Body: {"id":2,"name":"Gat Technology","description":"","website":"","cityId":null,"cityName":null,"userId":7,"userEmail":"gat@gmail.com"}
+
+[][2026-01-17 19:53:29 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-17 19:53:29 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-17 19:53:29 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 42 ms
+  Response Body: {"totalItems":0,"items":[],"totalPages":0,"pageSize":6,"currentPage":1}
+
+[][2026-01-17 19:53:32 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 5 ms
+  Response Body: {"totalItems":0,"items":[],"totalPages":0,"pageSize":12,"currentPage":1}
+
+[][2026-01-17 19:53:34 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 6 ms
+  Response Body: {"totalItems":0,"items":[],"totalPages":0,"pageSize":12,"currentPage":1}
+
+[][2026-01-17 19:53:55 INF] HTTP Request/Response Log:
+  Path: /api/auth/logout
+  Method: POST
+  Status: 401
+  Duration: 0 ms
+  Request Body: {"refreshToken":"zE0_YkNJzsvrNAWXLsJK1m6uxcRwE6r3h2RAGLV0RcQRYO2sAt_ItUybXUXyFQEtSXDBmbZKI236VAbpgvdGtw"}
+
+[][2026-01-17 19:54:10 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 72 ms
+  Request Body: {"email":"meho.catic@edu.fit.ba","password":"Meho123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiI2IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoibWVoby5jYXRpY0BlZHUuZml0LmJhIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJ0cnVlIiwiaWF0IjoxNzY4Njc2MDUwLCJqdGkiOiIyMWU0NmQzYTM2NmU0ZDQxOWEzOTkwMzhlNjQyYjA0YSIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODY3NjA1MCwiZXhwIjoxNzY4Njc3MjUwLCJpc3MiOiJlUHJha3NhLkFwaSJ9.CTOdNFUTvcrgZFWhvr5C_uXoEbtjrHcd8ogDau9A5vc","refreshToken":"xvBa5X6SoxvbhO_POVFpk-uBnCJbwPUl3Z0i4uyAETKsAfILiNKPY9AHk-CAjqm9Tb0AUfaAJN6ifHWGFagMNA","expiresAtUtc":"2026-01-31T18:54:10.6236793Z"}
+
+[][2026-01-17 19:54:17 INF] HTTP Request/Response Log:
+  Path: /api/cities
+  Method: GET
+  Status: 200
+  Duration: 9 ms
+  Response Body: [{"id":4,"name":"Banja Luka"},{"id":2,"name":"Mostar"},{"id":6,"name":"Sanski Most"},{"id":1,"name":"Sarajevo"},{"id":3,"name":"Tuzla"},{"id":5,"name":"Zenica"}]
+
+[][2026-01-17 19:54:17 INF] HTTP Request/Response Log:
+  Path: /api/StudentProfiles/current
+  Method: GET
+  Status: 200
+  Duration: 43 ms
+  Response Body: {"id":2,"userId":6,"firstName":"Meho","lastName":"Catic","birthDate":null,"faculty":"","cityId":null,"technologies":[],"cvFilePath":null,"cvFileName":null,"cvUploadDate":null}
+
+[][2026-01-17 19:54:42 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 16 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}]
+
+[][2026-01-17 19:54:43 INF] HTTP Request/Response Log:
+  Path: /api/StudentInternships
+  Method: GET
+  Status: 200
+  Duration: 13 ms
+  Response Body: [{"id":20,"internshipId":1,"internshipName":"Backend Intern","companyName":"Company Test","location":"Sanski Most","durationMonths":3,"applicationDate":"2026-01-16T10:03:50.9059797","statusName":"Pending","motivationLetter":"asjuaksaks"}]
+
+[][2026-01-17 19:54:43 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 4 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}]
+
+[][2026-01-17 19:54:44 INF] HTTP Request/Response Log:
+  Path: /api/StudentInternships
+  Method: GET
+  Status: 200
+  Duration: 5 ms
+  Response Body: [{"id":20,"internshipId":1,"internshipName":"Backend Intern","companyName":"Company Test","location":"Sanski Most","durationMonths":3,"applicationDate":"2026-01-16T10:03:50.9059797","statusName":"Pending","motivationLetter":"asjuaksaks"}]
+
+[][2026-01-17 19:54:47 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 7 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}]
+
+[][2026-01-17 19:54:47 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 14 ms
+  Response Body: [{"id":1,"name":"Company Test","description":"","website":"","cityId":null,"cityName":null,"userId":4,"userEmail":"companytest@gmail.com"},{"id":2,"name":"Gat Technology","description":"","website":"","cityId":null,"cityName":null,"userId":7,"userEmail":"gat@gmail.com"}]
+
+[][2026-01-17 19:54:47 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 21 ms
+  Response Body: {"totalItems":1,"items":[{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-17 19:54:56 INF] HTTP Request/Response Log:
+  Path: /api/auth/logout
+  Method: POST
+  Status: 401
+  Duration: 0 ms
+  Request Body: {"refreshToken":"xvBa5X6SoxvbhO_POVFpk-uBnCJbwPUl3Z0i4uyAETKsAfILiNKPY9AHk-CAjqm9Tb0AUfaAJN6ifHWGFagMNA"}
+
+[][2026-01-17 19:55:05 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 69 ms
+  Request Body: {"email":"gat@gmail.com","password":"Gat123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI3IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiI3IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiZ2F0QGdtYWlsLmNvbSIsImlzX2FkbWluIjoiZmFsc2UiLCJpc19jb21wYW55IjoidHJ1ZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODY3NjEwNSwianRpIjoiYmIzNmJhMGZkODExNGIyMjgwYWRmYTE0NWZlMTIwOGMiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3Njg2NzYxMDUsImV4cCI6MTc2ODY3NzMwNSwiaXNzIjoiZVByYWtzYS5BcGkifQ.7AterL_6sSxw2Frr5b3jlZFtPmT7mF0OP8M-peDel_s","refreshToken":"pLbL4I5KMn7MPGCtlHhLjnJc1gLGQ532rX37ssRjYFNG_QTSEOO-X-V2jKiV4wjFZ7kEUPzt4myjpm9TLnipnw","expiresAtUtc":"2026-01-31T18:55:05.9227464Z"}
+
+[][2026-01-17 19:55:05 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 17 ms
+  Response Body: {"totalItems":0,"items":[],"totalPages":0,"pageSize":6,"currentPage":1}
+
+[][2026-01-17 19:55:11 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 16 ms
+  Response Body: {"totalItems":0,"items":[],"totalPages":0,"pageSize":12,"currentPage":1}
+
+[][2026-01-17 19:55:44 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: POST
+  Status: 201
+  Duration: 54 ms
+  Request Body: {"name":"Backend Java Intern","description":"Junior Java Developer","durationMonths":2,"location":"Sanski Most","isActive":true}
+  Response Body: 2
+
+[][2026-01-17 19:55:44 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 5 ms
+  Response Body: {"totalItems":1,"items":[{"id":2,"name":"Backend Java Intern","description":"Junior Java Developer","durationMonths":2,"location":"Sanski Most","datePosted":"2026-01-17T18:55:43.9787031","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]}],"totalPages":1,"pageSize":12,"currentPage":1}
+
+[][2026-01-17 19:55:47 INF] HTTP Request/Response Log:
+  Path: /api/Internships/2
+  Method: GET
+  Status: 200
+  Duration: 18 ms
+  Response Body: {"id":2,"name":"Backend Java Intern","description":"Junior Java Developer","durationMonths":2,"location":"Sanski Most","datePosted":"2026-01-17T18:55:43.9787031","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]}
+
+[][2026-01-17 19:55:48 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 4 ms
+  Response Body: {"totalItems":1,"items":[{"id":2,"name":"Backend Java Intern","description":"Junior Java Developer","durationMonths":2,"location":"Sanski Most","datePosted":"2026-01-17T18:55:43.9787031","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]}],"totalPages":1,"pageSize":12,"currentPage":1}
+
+[][2026-01-17 19:55:50 INF] HTTP Request/Response Log:
+  Path: /api/auth/logout
+  Method: POST
+  Status: 401
+  Duration: 0 ms
+  Request Body: {"refreshToken":"pLbL4I5KMn7MPGCtlHhLjnJc1gLGQ532rX37ssRjYFNG_QTSEOO-X-V2jKiV4wjFZ7kEUPzt4myjpm9TLnipnw"}
+
+[][2026-01-17 19:56:09 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 69 ms
+  Request Body: {"email":"meho.catic@edu.fit.ba","password":"Meho123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiI2IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoibWVoby5jYXRpY0BlZHUuZml0LmJhIiwiaXNfYWRtaW4iOiJmYWxzZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJ0cnVlIiwiaWF0IjoxNzY4Njc2MTY5LCJqdGkiOiI4OTMzOTQ3YThiMDE0MTI3OGFlZDNjNjY4ZDMyMGUzOCIsImF1ZCI6WyJlUHJha3NhLlNwYSIsImVQcmFrc2EuU3BhIl0sIm5iZiI6MTc2ODY3NjE2OSwiZXhwIjoxNzY4Njc3MzY5LCJpc3MiOiJlUHJha3NhLkFwaSJ9.Ul_GmKR_ly79fUYOidOJ4wkwgCu8P77_DR_iSED_oqg","refreshToken":"Zub4p-COmQVayz7SMMaDVBna8-fFOUUJmxbk3oVqaIJpBSaf7SsTJopTFrceZpjp2efLoTaNl262gsVD5HK61A","expiresAtUtc":"2026-01-31T18:56:09.0443456Z"}
+
+[][2026-01-17 19:56:10 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 19 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}]
+
+[][2026-01-17 19:56:10 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 20 ms
+  Response Body: [{"id":1,"name":"Company Test","description":"","website":"","cityId":null,"cityName":null,"userId":4,"userEmail":"companytest@gmail.com"},{"id":2,"name":"Gat Technology","description":"","website":"","cityId":null,"cityName":null,"userId":7,"userEmail":"gat@gmail.com"}]
+
+[][2026-01-17 19:56:10 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 54 ms
+  Response Body: {"totalItems":2,"items":[{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]},{"id":2,"name":"Backend Java Intern","description":"Junior Java Developer","durationMonths":2,"location":"Sanski Most","datePosted":"2026-01-17T18:55:43.9787031","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-17 19:56:54 INF] HTTP Request/Response Log:
+  Path: /api/StudentInternships
+  Method: POST
+  Status: 200
+  Duration: 30 ms
+  Request Body: {"internshipId":2,"motivationLetter":"I am very interested in this Backend Intern position. I have strong skills in Java, .NET and Angular, and I believe I would be a great fit for your team at Gat Technology. Thank you for considering my application."}
+  Response Body: 21
+
+[][2026-01-17 19:56:56 INF] HTTP Request/Response Log:
+  Path: /api/StudentInternships
+  Method: GET
+  Status: 200
+  Duration: 14 ms
+  Response Body: [{"id":21,"internshipId":2,"internshipName":"Backend Java Intern","companyName":"Gat Technology","location":"Sanski Most","durationMonths":2,"applicationDate":"2026-01-17T18:56:54.2567764","statusName":"Pending","motivationLetter":"I am very interested in this Backend Intern position. I have strong skills in Java, .NET and Angular, and I believe I would be a great fit for your team at Gat Technology. Thank you for considering my application."},{"id":20,"internshipId":1,"internshipName":"Backend Intern","companyName":"Company Test","location":"Sanski Most","durationMonths":3,"applicationDate":"2026-01-16T10:03:50.9059797","statusName":"Pending","motivationLetter":"asjuaksaks"}]
+
+[][2026-01-17 19:56:58 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 8 ms
+  Response Body: [{"id":1,"name":"Company Test","description":"","website":"","cityId":null,"cityName":null,"userId":4,"userEmail":"companytest@gmail.com"},{"id":2,"name":"Gat Technology","description":"","website":"","cityId":null,"cityName":null,"userId":7,"userEmail":"gat@gmail.com"}]
+
+[][2026-01-17 19:56:58 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 16 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]}]
+
+[][2026-01-17 19:56:58 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 19 ms
+  Response Body: {"totalItems":2,"items":[{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]},{"id":2,"name":"Backend Java Intern","description":"Junior Java Developer","durationMonths":2,"location":"Sanski Most","datePosted":"2026-01-17T18:55:43.9787031","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-17 19:57:00 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: POST
+  Status: 200
+  Duration: 12 ms
+  Request Body: {"internshipId":2}
+  Response Body: 3
+
+[][2026-01-17 19:57:01 INF] HTTP Request/Response Log:
+  Path: /api/StudentInternships
+  Method: GET
+  Status: 200
+  Duration: 3 ms
+  Response Body: [{"id":21,"internshipId":2,"internshipName":"Backend Java Intern","companyName":"Gat Technology","location":"Sanski Most","durationMonths":2,"applicationDate":"2026-01-17T18:56:54.2567764","statusName":"Pending","motivationLetter":"I am very interested in this Backend Intern position. I have strong skills in Java, .NET and Angular, and I believe I would be a great fit for your team at Gat Technology. Thank you for considering my application."},{"id":20,"internshipId":1,"internshipName":"Backend Intern","companyName":"Company Test","location":"Sanski Most","durationMonths":3,"applicationDate":"2026-01-16T10:03:50.9059797","statusName":"Pending","motivationLetter":"asjuaksaks"}]
+
+[][2026-01-17 19:57:02 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 3 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]},{"id":2,"name":"Backend Java Intern","description":"Junior Java Developer","durationMonths":2,"location":"Sanski Most","datePosted":"2026-01-17T18:55:43.9787031","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]}]
+
+[][2026-01-17 19:57:08 INF] HTTP Request/Response Log:
+  Path: /api/CompanyProfiles
+  Method: GET
+  Status: 200
+  Duration: 2 ms
+  Response Body: [{"id":1,"name":"Company Test","description":"","website":"","cityId":null,"cityName":null,"userId":4,"userEmail":"companytest@gmail.com"},{"id":2,"name":"Gat Technology","description":"","website":"","cityId":null,"cityName":null,"userId":7,"userEmail":"gat@gmail.com"}]
+
+[][2026-01-17 19:57:08 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 200
+  Duration: 2 ms
+  Response Body: [{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]},{"id":2,"name":"Backend Java Intern","description":"Junior Java Developer","durationMonths":2,"location":"Sanski Most","datePosted":"2026-01-17T18:55:43.9787031","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]}]
+
+[][2026-01-17 19:57:08 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 3 ms
+  Response Body: {"totalItems":2,"items":[{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]},{"id":2,"name":"Backend Java Intern","description":"Junior Java Developer","durationMonths":2,"location":"Sanski Most","datePosted":"2026-01-17T18:55:43.9787031","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-17 19:57:12 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-17 19:57:12 WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[][2026-01-17 19:57:12 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 30 ms
+  Response Body: {"totalItems":0,"items":[],"totalPages":0,"pageSize":6,"currentPage":1}
+
+[][2026-01-17 19:57:17 INF] HTTP Request/Response Log:
+  Path: /api/Internships
+  Method: GET
+  Status: 200
+  Duration: 15 ms
+  Response Body: {"totalItems":2,"items":[{"id":1,"name":"Backend Intern","description":"Junior Dev","durationMonths":3,"location":"Sanski Most","datePosted":"2026-01-14T22:53:08.1681987","dateEnd":null,"isActive":true,"companyId":1,"companyName":"Company Test","technologyNames":[]},{"id":2,"name":"Backend Java Intern","description":"Junior Java Developer","durationMonths":2,"location":"Sanski Most","datePosted":"2026-01-17T18:55:43.9787031","dateEnd":null,"isActive":true,"companyId":2,"companyName":"Gat Technology","technologyNames":[]}],"totalPages":1,"pageSize":6,"currentPage":1}
+
+[][2026-01-17 20:00:52 INF] HTTP Request/Response Log:
+  Path: /api/FavoriteInternships
+  Method: GET
+  Status: 401
+  Duration: 0 ms
+
+[][2026-01-17 20:16:36 INF] HTTP Request/Response Log:
+  Path: /favicon.ico
+  Method: GET
+  Status: 401
+  Duration: 0 ms
+
+[][2026-01-17 20:32:26 INF] HTTP Request/Response Log:
+  Path: /api/auth/login
+  Method: POST
+  Status: 200
+  Duration: 87 ms
+  Request Body: {
+  "email": "admin@epraksa.local",
+  "password": "Admin123!",
+  "fingerprint": "local"
+}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AZXByYWtzYS5sb2NhbCIsImlzX2FkbWluIjoidHJ1ZSIsImlzX2NvbXBhbnkiOiJmYWxzZSIsImlzX3N0dWRlbnQiOiJmYWxzZSIsImlhdCI6MTc2ODY3ODM0NiwianRpIjoiNzZlZjY3NDQ2YjAxNGI2MGFlY2RhN2VhOWVmYTg0ZmMiLCJhdWQiOlsiZVByYWtzYS5TcGEiLCJlUHJha3NhLlNwYSJdLCJuYmYiOjE3Njg2NzgzNDYsImV4cCI6MTc2ODY3OTU0NiwiaXNzIjoiZVByYWtzYS5BcGkifQ.yR6Si3Ww_6HE2eP9QRTYYoaFHLLF85pqvHKU2aaR9Kw","refreshToken":"_Ta3kuko4jhAYG8VSbYAHHQqrzqCSEtAFBH1RDoOu4EM5crnke5aGVMjjvvhWsXoC6UDLZO3oaqA7-iA7A-Sqw","expiresAtUtc":"2026-01-31T19:32:26.2745542Z"}
+

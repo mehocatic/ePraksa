@@ -104,3 +104,5 @@
 2026-01-14 11:40:25Z | /api/Internships | 820 ms
 2026-01-14 11:45:25Z | /api/auth/login | 675 ms
 2026-01-14 22:49:30Z | /api/auth/login | 429 ms
+2026-01-17 17:53:17Z | /api/auth/login | 549 ms
+2026-01-18 11:27:58Z | /api/auth/refresh | 842 ms

@@ -12,6 +12,7 @@ const routes: Routes = [
   },
   {
     path: 'auth',
+    canActivate: [myAuthGuard],
     loadChildren: () =>
       import('./modules/auth/auth-module').then(m => m.AuthModule)
   },
@@ -30,15 +31,17 @@ const routes: Routes = [
       import('./modules/student/student-module').then(m => m.StudentModule)
   },
   {
-  path: 'company',
-  canActivate: [myAuthGuard],
-  data: myAuthData({ requireAuth: true }),
-  loadChildren: () =>
-    import('./modules/company/company-module').then(m => m.CompanyModule)
-},
+    path: 'company',
+    canActivate: [myAuthGuard],
+    data: myAuthData({ requireAuth: true }),
+    loadChildren: () =>
+      import('./modules/company/company-module').then(m => m.CompanyModule)
+  },
 
   {
     path: '',
+    canActivate: [myAuthGuard],
+    data: myAuthData({ requireGuest: true }),
     loadChildren: () =>
       import('./modules/public/public-module').then(m => m.PublicModule)
   },

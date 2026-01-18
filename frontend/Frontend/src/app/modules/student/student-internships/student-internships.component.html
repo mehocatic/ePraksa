@@ -85,7 +85,7 @@
                 </div>
 
                 <div class="card-body">
-                    <p class="description">{{ (item.description || '') | slice:0:120 }}{{ (item.description?.length ||
+                    <p class="description">{{ (item.description || '') | slice:0:120 }}{{ (item.description.length ||
                         0) > 120 ? '...' : '' }}</p>
 
                     <div class="meta-info">
@@ -105,10 +105,10 @@
                 </div>
 
                 <div class="card-footer">
-                    <button mat-stroked-button color="primary" (click)="apply(item)">
+                    <button mat-stroked-button color="primary" (click)="viewDetails(item)">
                         {{ 'STUDENT_INTERNSHIPS.VIEW_DETAILS' | translate }}
                     </button>
-                    <button mat-flat-button color="primary" (click)="apply(item)">
+                    <button mat-flat-button color="primary" (click)="apply(item, $event)">
                         {{ 'STUDENT_INTERNSHIPS.APPLY_NOW' | translate }}
                     </button>
                 </div>

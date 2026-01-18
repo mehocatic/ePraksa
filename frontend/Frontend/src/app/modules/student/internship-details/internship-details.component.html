@@ -1,0 +1,78 @@
+<div class="details-container" *ngIf="!isLoading && internship">
+    <div class="details-header">
+        <button mat-icon-button (click)="goBack()" class="back-button">
+            <mat-icon>arrow_back</mat-icon>
+        </button>
+        <h1>{{ internship.name }}</h1>
+        <button mat-icon-button (click)="toggleFavorite()" class="favorite-button" [class.active]="isFavorite">
+            <mat-icon>{{ isFavorite ? 'favorite' : 'favorite_border' }}</mat-icon>
+        </button>
+    </div>
+
+    <div class="details-content">
+        <div class="company-section">
+            <div class="company-logo">{{ internship.companyName.charAt(0) }}</div>
+            <div class="company-info">
+                <h2>{{ internship.companyName }}</h2>
+                <div class="status-badge" [class.active]="internship.isActive">
+                    {{ internship.isActive ? 'Active' : 'Inactive' }}
+                </div>
+            </div>
+        </div>
+
+        <div class="meta-grid">
+            <div class="meta-card">
+                <mat-icon>place</mat-icon>
+                <div>
+                    <span class="label">Location</span>
+                    <span class="value">{{ internship.location }}</span>
+                </div>
+            </div>
+            <div class="meta-card">
+                <mat-icon>schedule</mat-icon>
+                <div>
+                    <span class="label">Duration</span>
+                    <span class="value">{{ internship.durationMonths }} months</span>
+                </div>
+            </div>
+            <div class="meta-card">
+                <mat-icon>event</mat-icon>
+                <div>
+                    <span class="label">Posted</span>
+                    <span class="value">{{ internship.datePosted | date:'mediumDate' }}</span>
+                </div>
+            </div>
+            <div class="meta-card" *ngIf="internship.dateEnd">
+                <mat-icon>event_available</mat-icon>
+                <div>
+                    <span class="label">Deadline</span>
+                    <span class="value">{{ internship.dateEnd | date:'mediumDate' }}</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="description-section">
+            <h3>About this Internship</h3>
+            <p>{{ internship.description }}</p>
+        </div>
+
+        <div class="technologies-section" *ngIf="internship.technologyNames && internship.technologyNames.length > 0">
+            <h3>Required Technologies</h3>
+            <div class="tech-chips">
+                <span class="tech-chip" *ngFor="let tech of internship.technologyNames">{{ tech }}</span>
+            </div>
+        </div>
+
+        <div class="actions-section">
+            <button mat-flat-button color="primary" (click)="openApplyModal()" [disabled]="!internship.isActive">
+                <mat-icon>send</mat-icon>
+                Apply Now
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="loading-state" *ngIf="isLoading">
+    <mat-spinner diameter="48"></mat-spinner>
+    <p>Loading internship details...</p>
+</div>

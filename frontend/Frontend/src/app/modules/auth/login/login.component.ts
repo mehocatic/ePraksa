@@ -21,8 +21,8 @@ export class LoginComponent extends BaseComponent {
   hidePassword = true;
 
   form = this.fb.group({
-    email: ['admin@epraksa.local', [Validators.required, Validators.email]],
-    password: ['Admin123!', [Validators.required]],
+    email: ['', [Validators.required, Validators.email]],
+    password: ['', [Validators.required]],
     rememberMe: [false],
   });
 
@@ -40,13 +40,13 @@ export class LoginComponent extends BaseComponent {
     this.auth.login(payload).subscribe({
       next: () => {
         this.stopLoading();
-        // Check for returnUrl
-        const returnUrl = this.route.snapshot.queryParams['returnUrl'];
-        const target = returnUrl || this.currentUser.getDefaultRoute();
-        
-        // If it's a full URL string, navigateByUrl might be better, but navigate works if it splits correctly
-        // Assuming simple paths for now.
-        this.router.navigateByUrl(target);
+
+        // Use setTimeout to ensure the user signal has been updated
+        setTimeout(() => {
+          const returnUrl = this.route.snapshot.queryParams['returnUrl'];
+          const target = returnUrl || this.currentUser.getDefaultRoute();
+          this.router.navigateByUrl(target);
+        }, 0);
       },
       error: (err) => {
         this.stopLoading('Invalid credentials. Please try again.');

@@ -18,7 +18,7 @@ export class CurrentUserService {
     return this.auth.currentUser();
   }
 
-  /** Route users based on their role: Admin → /admin/settings, Company → /dashboard/company, Student → /dashboard/student */
+  /** Route users based on their role: Admin → /admin/settings, Company → /company/dashboard, Student → /student/dashboard */
   getDefaultRoute(): string {
     const user = this.snapshot;
     if (!user) return '/auth/login';
@@ -27,8 +27,8 @@ export class CurrentUserService {
     if (user.isCompany) return '/company/dashboard';
     if (user.isStudent) return '/student/dashboard';
 
-    // Fallback
-    return '/auth/login';
+    // Fallback for authenticated users without specific roles
+    return '/';
   }
 
 }
